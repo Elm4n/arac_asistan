@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Araç Asistanı - Test</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; display: flex; height: 100vh; margin: 0; background-color: #f4f4f9; }
+        .sol-panel { width: 300px; padding: 20px; background: white; border-right: 1px solid #ddd; display: flex; flex-direction: column; gap: 10px; }
+        .sag-panel { flex: 1; padding: 20px; display: flex; flex-direction: column; }
+        .chat-kutusu { flex: 1; background: white; border: 1px solid #ddd; border-radius: 5px; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+        .mesaj { padding: 10px 15px; border-radius: 15px; max-width: 70%; line-height: 1.4; }
+        .mesaj.kullanici { align-self: flex-end; background-color: #007bff; color: white; }
+        .mesaj.bot { align-self: flex-start; background-color: #e9ecef; color: black; }
+        label { font-size: 14px; font-weight: bold; }
+        input, select, button { padding: 10px; font-size: 14px; border: 1px solid #ccc; border-radius: 5px; }
+        button { background-color: #28a745; color: white; cursor: pointer; border: none; font-weight: bold; margin-top: 10px; }
+        button:hover { background-color: #218838; }
+    </style>
+</head>
+<body>
+
+    <div class="sol-panel">
+        <h3>🚗 Araç Bilgileri</h3>
+        <label>Marka</label> <input type="text" id="marka" value="Renault">
+        <label>Model</label> <input type="text" id="model" value="Megane">
+        <label>Yıl</label> <input type="number" id="yil" value="2018">
+        <label>Kilometre</label> <input type="number" id="km" value="120000">
+        <label>Yakıt</label>
+        <select id="yakit"><option>Benzin</option><option>Dizel</option></select>
+        <label>Vites</label>
+        <select id="vites"><option>Otomatik</option><option>Manuel</option></select>
+        
+        <button onclick="tahminIste()">Fiyat ve Yorum İste</button>
+    </div>
+
+    <div class="sag-panel">
+        <div class="chat-kutusu" id="chatKutusu">
+            <div class="mesaj bot">
+                <strong>Sistem:</strong> ML Modeli ve Arayüz başarıyla bağlandı. Lütfen sol taraftan bir araç seçin.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const socket = io();
+        const chatKutusu = document.getElementById('chatKutusu');
+
+        function mesajiEkranaYaz(kim, metin) {
+            const div = document.createElement('div');
+            div.className = `mesaj ${kim}`;
+            div.innerHTML = metin;
+            chatKutusu.appendChild(div);
+            chatKutusu.scrollTop = chatKutusu.scrollHeight; // Otomatik aşağı kaydır
+        }
+
+        function tahminIste() {
+            const veri = {
+                marka: document.getElementById('marka').value,
+                model: document.getElementById('model').value,
+                yil: parseInt(document.getElementById('yil').value),
+                km: parseInt(document.getElementById('km').value),
+                yakit: document.getElementById('yakit').value,
+                vites: document.getElementById('vites').value
+            };
+
+            // Kullanıcının sorusunu ekrana bas
+            mesajiEkranaYaz('kullanici', `${veri.yil} model ${veri.marka} ${veri.model} (${veri.km} KM, ${veri.yakit}, ${veri.vites}) aracım ne kadar eder?`);
+            mesajiEkranaYaz('bot', '<i>ML Modeli hesaplıyor...</i>');
+
+            socket.emit('arac_bilgisi', veri);
+        }
+
+        socket.on('fiyat_tahmini', function(data) {
+            // "Hesaplanıyor" mesajını silmek için son elemanı kaldırıyoruz
+            chatKutusu.removeChild(chatKutusu.lastChild);
+
+            if (data.durum === 'basarili') {
+                // Hem Fiyatı Hem LLM Yorumunu Ekrana Bas
+                let botCevabi = `<strong>Tahmini Fiyat:</strong> <span style="color: #28a745; font-size: 18px;">${data.fiyat}</span><br><br>`;
+                botCevabi += `<strong>Uzman Yorumu:</strong><br>${data.yorum}`;
+                
+                mesajiEkranaYaz('bot', botCevabi);
+            } else {
+                mesajiEkranaYaz('bot', `<strong>Hata oluştu:</strong> ${data.mesaj}`);
+            }
+        });
+    </script>
+</body>
+</html>

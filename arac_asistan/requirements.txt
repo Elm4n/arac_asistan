@@ -1,0 +1,12 @@
+flask
+flask-socketio
+flask-cors
+eventlet
+pandas
+scikit-learn
+groq
+python-dotenv
+playwright
+playwright-stealth
+beautifulsoup4
+requests

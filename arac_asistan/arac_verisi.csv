@@ -1,0 +1,2022 @@
+﻿ilan_no,site,yil,marka,model,km,yakit,vites,fiyat,kaynak,veri_tipi
+d4c374e9,manuel_ekleme,2018,Ford,Focus,85000,Benzin,Manuel,650000,sentetik,ai_uretilen
+473b2a62,manuel_ekleme,2019,Ford,Focus,60000,Benzin,Manuel,720000,sentetik,ai_uretilen
+6842ba80,manuel_ekleme,2020,Ford,Focus,40000,Benzin,Otomatik,810000,sentetik,ai_uretilen
+211edc47,manuel_ekleme,2018,Toyota,Corolla,90000,Benzin,Otomatik,750000,sentetik,ai_uretilen
+95bb6b57,manuel_ekleme,2019,Toyota,Corolla,70000,Hibrit,Otomatik,920000,sentetik,ai_uretilen
+b48c2dbe,manuel_ekleme,2020,Toyota,Corolla,45000,Hibrit,Otomatik,1050000,sentetik,ai_uretilen
+c1a02391,manuel_ekleme,2018,Volkswagen,Polo,80000,Benzin,Manuel,580000,sentetik,ai_uretilen
+df377d2e,manuel_ekleme,2019,Volkswagen,Polo,55000,Benzin,Manuel,650000,sentetik,ai_uretilen
+63b6cec8,manuel_ekleme,2020,Volkswagen,Polo,30000,Benzin,Otomatik,740000,sentetik,ai_uretilen
+63ce3eb2,manuel_ekleme,2018,Renault,Clio,95000,Benzin,Manuel,480000,sentetik,ai_uretilen
+f4ae6b60,manuel_ekleme,2019,Renault,Clio,72000,Benzin,Manuel,550000,sentetik,ai_uretilen
+4b9df793,manuel_ekleme,2020,Renault,Clio,50000,Benzin,Otomatik,630000,sentetik,ai_uretilen
+86179270,manuel_ekleme,2018,Hyundai,i20,88000,Benzin,Manuel,500000,sentetik,ai_uretilen
+cdc36a40,manuel_ekleme,2019,Hyundai,i20,65000,Benzin,Manuel,570000,sentetik,ai_uretilen
+25121653,manuel_ekleme,2020,Hyundai,i20,42000,Benzin,Otomatik,660000,sentetik,ai_uretilen
+00d83f7c,manuel_ekleme,2018,BMW,3 Serisi,75000,Benzin,Otomatik,1200000,sentetik,ai_uretilen
+bbcd7b10,manuel_ekleme,2019,BMW,3 Serisi,50000,Benzin,Otomatik,1450000,sentetik,ai_uretilen
+731895ac,manuel_ekleme,2020,BMW,3 Serisi,30000,Dizel,Otomatik,1700000,sentetik,ai_uretilen
+417eb6f7,manuel_ekleme,2018,Mercedes,C Serisi,80000,Dizel,Otomatik,1300000,sentetik,ai_uretilen
+6313b181,manuel_ekleme,2019,Mercedes,C Serisi,55000,Dizel,Otomatik,1550000,sentetik,ai_uretilen
+de1f49c0,manuel_ekleme,2015,Ford,Focus,120000,Benzin,Manuel,420000,sentetik,ai_uretilen
+c76598e3,manuel_ekleme,2016,Ford,Focus,105000,Benzin,Manuel,460000,sentetik,ai_uretilen
+187a6d09,manuel_ekleme,2017,Ford,Focus,95000,Benzin,Otomatik,530000,sentetik,ai_uretilen
+97dfd88e,manuel_ekleme,2021,Ford,Focus,25000,Benzin,Otomatik,880000,sentetik,ai_uretilen
+ac0666fc,manuel_ekleme,2022,Ford,Focus,15000,Benzin,Otomatik,950000,sentetik,ai_uretilen
+822e5a75,manuel_ekleme,2016,Ford,Fiesta,110000,Benzin,Manuel,380000,sentetik,ai_uretilen
+48ff0b9b,manuel_ekleme,2018,Ford,Fiesta,80000,Benzin,Manuel,450000,sentetik,ai_uretilen
+fbcfa483,manuel_ekleme,2020,Ford,Fiesta,45000,Benzin,Manuel,560000,sentetik,ai_uretilen
+4d53af20,manuel_ekleme,2022,Ford,Fiesta,18000,Benzin,Otomatik,680000,sentetik,ai_uretilen
+5ba1dfef,manuel_ekleme,2015,Toyota,Corolla,130000,Benzin,Otomatik,580000,sentetik,ai_uretilen
+7c57282f,manuel_ekleme,2016,Toyota,Corolla,115000,Benzin,Otomatik,640000,sentetik,ai_uretilen
+c3a47a6e,manuel_ekleme,2017,Toyota,Corolla,100000,Hibrit,Otomatik,780000,sentetik,ai_uretilen
+9530449f,manuel_ekleme,2021,Toyota,Corolla,30000,Hibrit,Otomatik,1100000,sentetik,ai_uretilen
+847d6a46,manuel_ekleme,2022,Toyota,Corolla,18000,Hibrit,Otomatik,1200000,sentetik,ai_uretilen
+9af31304,manuel_ekleme,2023,Toyota,Corolla,8000,Hibrit,Otomatik,1350000,sentetik,ai_uretilen
+3b719461,manuel_ekleme,2016,Toyota,Yaris,105000,Benzin,Manuel,420000,sentetik,ai_uretilen
+7fa70890,manuel_ekleme,2018,Toyota,Yaris,78000,Benzin,Manuel,500000,sentetik,ai_uretilen
+450b5efc,manuel_ekleme,2020,Toyota,Yaris,42000,Benzin,Otomatik,630000,sentetik,ai_uretilen
+ffd49953,manuel_ekleme,2022,Toyota,Yaris,15000,Benzin,Otomatik,750000,sentetik,ai_uretilen
+6cf4593f,manuel_ekleme,2015,Volkswagen,Polo,125000,Benzin,Manuel,410000,sentetik,ai_uretilen
+65c4b29b,manuel_ekleme,2016,Volkswagen,Polo,110000,Benzin,Manuel,450000,sentetik,ai_uretilen
+6183f0c7,manuel_ekleme,2017,Volkswagen,Polo,95000,Dizel,Manuel,490000,sentetik,ai_uretilen
+3d82ee69,manuel_ekleme,2021,Volkswagen,Polo,28000,Benzin,Otomatik,800000,sentetik,ai_uretilen
+eda9319e,manuel_ekleme,2022,Volkswagen,Polo,14000,Benzin,Otomatik,880000,sentetik,ai_uretilen
+94173ae7,manuel_ekleme,2016,Volkswagen,Golf,108000,Dizel,Manuel,550000,sentetik,ai_uretilen
+52db59dc,manuel_ekleme,2018,Volkswagen,Golf,82000,Dizel,Otomatik,720000,sentetik,ai_uretilen
+af56de11,manuel_ekleme,2020,Volkswagen,Golf,48000,Benzin,Otomatik,890000,sentetik,ai_uretilen
+d085bbcc,manuel_ekleme,2022,Volkswagen,Golf,16000,Benzin,Otomatik,1050000,sentetik,ai_uretilen
+3ca1f807,manuel_ekleme,2015,Renault,Clio,130000,Benzin,Manuel,350000,sentetik,ai_uretilen
+1f77102f,manuel_ekleme,2016,Renault,Clio,115000,Benzin,Manuel,390000,sentetik,ai_uretilen
+88b2e56e,manuel_ekleme,2017,Renault,Clio,98000,Benzin,Manuel,430000,sentetik,ai_uretilen
+d1be1346,manuel_ekleme,2021,Renault,Clio,32000,Benzin,Otomatik,680000,sentetik,ai_uretilen
+d4f5295f,manuel_ekleme,2022,Renault,Clio,18000,Benzin,Otomatik,750000,sentetik,ai_uretilen
+7f359541,manuel_ekleme,2016,Renault,Megane,112000,Dizel,Manuel,460000,sentetik,ai_uretilen
+dd0c3d9d,manuel_ekleme,2018,Renault,Megane,85000,Dizel,Otomatik,580000,sentetik,ai_uretilen
+a2e74ad0,manuel_ekleme,2020,Renault,Megane,50000,Benzin,Otomatik,720000,sentetik,ai_uretilen
+d5d3db82,manuel_ekleme,2022,Renault,Megane,20000,Benzin,Otomatik,880000,sentetik,ai_uretilen
+23e12412,manuel_ekleme,2015,Hyundai,i20,125000,Benzin,Manuel,380000,sentetik,ai_uretilen
+f08718bd,manuel_ekleme,2016,Hyundai,i20,110000,Benzin,Manuel,420000,sentetik,ai_uretilen
+8b51fb3e,manuel_ekleme,2017,Hyundai,i20,95000,Benzin,Manuel,460000,sentetik,ai_uretilen
+26573f6e,manuel_ekleme,2021,Hyundai,i20,30000,Benzin,Otomatik,700000,sentetik,ai_uretilen
+0da1397c,manuel_ekleme,2022,Hyundai,i20,16000,Benzin,Otomatik,780000,sentetik,ai_uretilen
+4ee7f5b4,manuel_ekleme,2017,Hyundai,Tucson,92000,Dizel,Otomatik,820000,sentetik,ai_uretilen
+d2a700d5,manuel_ekleme,2019,Hyundai,Tucson,65000,Dizel,Otomatik,980000,sentetik,ai_uretilen
+8882cd16,manuel_ekleme,2021,Hyundai,Tucson,35000,Benzin,Otomatik,1200000,sentetik,ai_uretilen
+1e3d27be,manuel_ekleme,2023,Hyundai,Tucson,9000,Benzin,Otomatik,1450000,sentetik,ai_uretilen
+24508672,manuel_ekleme,2015,BMW,3 Serisi,110000,Dizel,Otomatik,980000,sentetik,ai_uretilen
+894d5a94,manuel_ekleme,2016,BMW,3 Serisi,95000,Dizel,Otomatik,1100000,sentetik,ai_uretilen
+31dff4c2,manuel_ekleme,2017,BMW,3 Serisi,85000,Benzin,Otomatik,1250000,sentetik,ai_uretilen
+3192e0ca,manuel_ekleme,2021,BMW,3 Serisi,32000,Benzin,Otomatik,1850000,sentetik,ai_uretilen
+e6cce483,manuel_ekleme,2022,BMW,3 Serisi,18000,Benzin,Otomatik,2100000,sentetik,ai_uretilen
+d7dbf6e9,manuel_ekleme,2017,BMW,5 Serisi,88000,Dizel,Otomatik,1450000,sentetik,ai_uretilen
+6900e36b,manuel_ekleme,2019,BMW,5 Serisi,62000,Dizel,Otomatik,1750000,sentetik,ai_uretilen
+2a2b384d,manuel_ekleme,2021,BMW,5 Serisi,35000,Benzin,Otomatik,2200000,sentetik,ai_uretilen
+8bcc3bc1,manuel_ekleme,2023,BMW,5 Serisi,7000,Benzin,Otomatik,2800000,sentetik,ai_uretilen
+b3ce467e,manuel_ekleme,2015,Mercedes,C Serisi,115000,Dizel,Otomatik,1050000,sentetik,ai_uretilen
+8a3f8f60,manuel_ekleme,2016,Mercedes,C Serisi,100000,Dizel,Otomatik,1150000,sentetik,ai_uretilen
+b394baa0,manuel_ekleme,2017,Mercedes,C Serisi,88000,Benzin,Otomatik,1300000,sentetik,ai_uretilen
+17e841f3,manuel_ekleme,2021,Mercedes,C Serisi,30000,Benzin,Otomatik,1900000,sentetik,ai_uretilen
+134338c4,manuel_ekleme,2022,Mercedes,C Serisi,16000,Benzin,Otomatik,2150000,sentetik,ai_uretilen
+e9e05af4,manuel_ekleme,2017,Mercedes,E Serisi,90000,Dizel,Otomatik,1650000,sentetik,ai_uretilen
+ac348f71,manuel_ekleme,2019,Mercedes,E Serisi,65000,Dizel,Otomatik,2050000,sentetik,ai_uretilen
+dc1bbc16,manuel_ekleme,2021,Mercedes,E Serisi,38000,Benzin,Otomatik,2600000,sentetik,ai_uretilen
+70253834,manuel_ekleme,2023,Mercedes,E Serisi,8000,Benzin,Otomatik,3200000,sentetik,ai_uretilen
+4879228e,manuel_ekleme,2016,Honda,Civic,108000,Benzin,Otomatik,580000,sentetik,ai_uretilen
+9c613f33,manuel_ekleme,2018,Honda,Civic,82000,Benzin,Otomatik,720000,sentetik,ai_uretilen
+1e1fd70d,manuel_ekleme,2020,Honda,Civic,48000,Benzin,Otomatik,880000,sentetik,ai_uretilen
+8943dd82,manuel_ekleme,2022,Honda,Civic,17000,Benzin,Otomatik,1050000,sentetik,ai_uretilen
+0f3a2dd2,manuel_ekleme,2023,Honda,Civic,6000,Benzin,Otomatik,1180000,sentetik,ai_uretilen
+cd248a15,manuel_ekleme,2015,Opel,Astra,128000,Dizel,Manuel,400000,sentetik,ai_uretilen
+dfde7d40,manuel_ekleme,2017,Opel,Astra,98000,Dizel,Manuel,480000,sentetik,ai_uretilen
+b0758678,manuel_ekleme,2019,Opel,Astra,68000,Benzin,Otomatik,620000,sentetik,ai_uretilen
+0f2494c3,manuel_ekleme,2021,Opel,Astra,32000,Benzin,Otomatik,780000,sentetik,ai_uretilen
+45dacabb,manuel_ekleme,2016,Skoda,Octavia,112000,Dizel,Manuel,520000,sentetik,ai_uretilen
+bf700954,manuel_ekleme,2018,Skoda,Octavia,85000,Dizel,Otomatik,680000,sentetik,ai_uretilen
+33b7deec,manuel_ekleme,2020,Skoda,Octavia,50000,Benzin,Otomatik,850000,sentetik,ai_uretilen
+ff6b3bab,manuel_ekleme,2022,Skoda,Octavia,18000,Benzin,Otomatik,1020000,sentetik,ai_uretilen
+88daddc6,manuel_ekleme,2016,Fiat,Egea,115000,Dizel,Manuel,420000,sentetik,ai_uretilen
+7a5e0289,manuel_ekleme,2018,Fiat,Egea,88000,Benzin,Manuel,490000,sentetik,ai_uretilen
+1c2d8c61,manuel_ekleme,2020,Fiat,Egea,52000,Benzin,Manuel,580000,sentetik,ai_uretilen
+bedb9e99,manuel_ekleme,2022,Fiat,Egea,20000,Benzin,Otomatik,720000,sentetik,ai_uretilen
+d5ed2a1d,manuel_ekleme,2016,Volkswagen,Passat,225000,Dizel,Otomatik,1599000,gercek,elle_girilmis
+d1bf7ce7,manuel_ekleme,2019,Renault,Megane,193000,Benzin,Manuel,899000,gercek,elle_girilmis
+baadef90,manuel_ekleme,2021,Renault,Clio,180000,Benzin,Otomatik,859000,gercek,elle_girilmis
+0e10ff1f,manuel_ekleme,2016,Volkswagen,Passat,217000,Benzin,Otomatik,1525000,gercek,elle_girilmis
+7c919a27,manuel_ekleme,2021,Ford,Focus,223000,Dizel,Otomatik,1149750,gercek,elle_girilmis
+bc598b36,manuel_ekleme,2017,Mercedes,C Serisi,193000,Dizel,Otomatik,1760000,gercek,elle_girilmis
+f4e3a63b,manuel_ekleme,2006,Audi,A4,325000,Benzin,Manuel,557000,gercek,elle_girilmis
+04d1b09b,manuel_ekleme,2016,Nissan,Pulsar,165000,Dizel,Manuel,795000,gercek,elle_girilmis
+93d5ca9f,manuel_ekleme,2018,Honda,Civic,121450,Benzin,Otomatik,1475000,gercek,elle_girilmis
+e3bd22d8,manuel_ekleme,2023,Opel,Astra,107000,Dizel,Otomatik,1285000,gercek,elle_girilmis
+77eabb98,manuel_ekleme,2013,Skoda,SuperB,225000,Dizel,Otomatik,1150000,gercek,elle_girilmis
+43036c30,manuel_ekleme,2022,Renault,Clio,87000,Benzin,Otomatik,970000,gercek,elle_girilmis
+d105ad84,manuel_ekleme,2011,Opel,Insignia,90000,Benzin,Manuel,750000,gercek,elle_girilmis
+32ed12a8,manuel_ekleme,2019,Ford,Focus,164000,Dizel,Otomatik,1065000,gercek,elle_girilmis
+0b22b0e9,manuel_ekleme,2015,Fiat,Linea,217000,Dizel,Manuel,430000,gercek,elle_girilmis
+fb662d4e,manuel_ekleme,2013,Renault,Fluence,236800,Dizel,Otomatik,778000,gercek,elle_girilmis
+d20c7012,manuel_ekleme,2017,Seat,Ibiza,118000,Benzin,Manuel,960000,gercek,elle_girilmis
+7c6ab3ea,manuel_ekleme,2019,Peugeot,301,235000,Dizel,Manuel,695000,gercek,elle_girilmis
+1622f6b5,manuel_ekleme,2015,Opel,Insignia,142000,Dizel,Otomatik,1049000,gercek,elle_girilmis
+da35a875,manuel_ekleme,2015,Kia,Rio,160000,Dizel,Manuel,755000,gercek,elle_girilmis
+71c44d01,manuel_ekleme,2016,Fiat,Egea,89000,Benzin,Manuel,849000,gercek,elle_girilmis
+498f9069,manuel_ekleme,2002,Volkswagen,Polo,244000,Benzin,Manuel,340000,gercek,elle_girilmis
+7903e59a,manuel_ekleme,2012,Toyota,Corolla,203000,Dizel,Manuel,555000,gercek,elle_girilmis
+ff608eec,manuel_ekleme,2012,Skoda,SuperB,268000,Dizel,Manuel,875000,gercek,elle_girilmis
+435b3aee,manuel_ekleme,2012,Peugeot,207,82000,Benzin,Otomatik,775000,gercek,elle_girilmis
+807e90d9,manuel_ekleme,2017,Dacia,Sandero,87000,Benzin,Manuel,775000,gercek,elle_girilmis
+9725ba46,manuel_ekleme,2019,Seat,Leon,180000,Dizel,Otomatik,1395000,gercek,elle_girilmis
+b974395b,manuel_ekleme,2020,Audi,A3,60000,Benzin,Otomatik,2105000,gercek,elle_girilmis
+5af6e5f8,manuel_ekleme,1998,BMW,3 Serisi,266000,Benzin,Otomatik,269750,gercek,elle_girilmis
+9fdf1943,manuel_ekleme,2013,Volkswagen,Golf,265000,Dizel,Manuel,765000,gercek,elle_girilmis
+32050192,manuel_ekleme,2022,Hyundai,i20,78500,Benzin,Manuel,995000,gercek,elle_girilmis
+435fdec9,manuel_ekleme,2008,Peugeot,308,193000,Benzin,Otomatik,650000,gercek,elle_girilmis
+29790468,manuel_ekleme,2013,Fiat,Linea,133000,Benzin,Manuel,575000,gercek,elle_girilmis
+c564e2ce,manuel_ekleme,2007,Opel,Corsa,205000,Dizel,Manuel,385000,gercek,elle_girilmis
+764987df,manuel_ekleme,2023,Skoda,Fabia,57000,Benzin,Otomatik,1415000,gercek,elle_girilmis
+8bd80b24,manuel_ekleme,2016,BMW,5 Serisi,165000,Benzin,Otomatik,1550000,gercek,elle_girilmis
+3033c0ea,manuel_ekleme,2018,Skoda,SuperB,187000,Dizel,Otomatik,1290000,gercek,elle_girilmis
+3f237961,manuel_ekleme,2013,Fiat,Punto,235000,Dizel,Manuel,450000,gercek,elle_girilmis
+653b1f89,manuel_ekleme,2016,Volkswagen,Jetta,159000,Benzin,Otomatik,1270000,gercek,elle_girilmis
+97fd10ce,manuel_ekleme,2021,Hyundai,i20,132000,Benzin,Otomatik,1175000,gercek,elle_girilmis
+4a885fc5,manuel_ekleme,2023,Opel,Corsa,30000,Benzin,Otomatik,1375000,gercek,elle_girilmis
+dda85d4c,manuel_ekleme,2020,BMW,5 Serisi,205000,Benzin,Otomatik,2800000,gercek,elle_girilmis
+07991691,manuel_ekleme,2010,Citroen,C5,285000,Dizel,Manuel,447000,gercek,elle_girilmis
+9ad36197,manuel_ekleme,2021,Honda,Civic,56000,Benzin,Otomatik,1880000,gercek,elle_girilmis
+0bebb737,manuel_ekleme,2016,Hyundai,i20,120000,Dizel,Manuel,965000,gercek,elle_girilmis
+e43b08f4,manuel_ekleme,2024,Opel,Corsa,17000,Benzin,Otomatik,1395000,gercek,elle_girilmis
+7d28d22b,manuel_ekleme,2012,Volkswagen,Polo,188000,Dizel,Manuel,740000,gercek,elle_girilmis
+86e47f60,manuel_ekleme,2018,Hyundai,Accent Blue,100000,Dizel,Otomatik,1059000,gercek,elle_girilmis
+deb674d8,manuel_ekleme,2023,Renault,Taliant,80000,Benzin,Otomatik,1000000,gercek,elle_girilmis
+f27ded8c,manuel_ekleme,2021,Seat,Leon,49000,Benzin,Otomatik,1409000,gercek,elle_girilmis
+41125027,arabam.com,2025,Opel,Corsa,27000,Benzin,Otomatik,1428000,gercek,scrape_edilmis
+40739564,arabam.com,2014,Renault,Clio,154000,Dizel,Otomatik,945000,gercek,scrape_edilmis
+40727893,arabam.com,2018,Renault,Clio,251000,Dizel,Manuel,685000,gercek,scrape_edilmis
+39641714,arabam.com,2012,Renault,Megane,256000,Dizel,Manuel,635000,gercek,scrape_edilmis
+40575497,arabam.com,2014,Volkswagen,Golf,87000,Benzin,Manuel,1145000,gercek,scrape_edilmis
+41266378,arabam.com,2023,Citroen,C3,19000,Benzin,Otomatik,1220000,gercek,scrape_edilmis
+41228414,arabam.com,2017,Mercedes - Benz,C,205000,Dizel,Otomatik,1900000,gercek,scrape_edilmis
+41262578,arabam.com,2017,Opel,Corsa,96000,Benzin,Otomatik,879000,gercek,scrape_edilmis
+41263724,arabam.com,2000,Renault,Clio,340000,Benzin,Manuel,269000,gercek,scrape_edilmis
+41001424,arabam.com,2008,Ford,Focus,275000,Benzin,Otomatik,445000,gercek,scrape_edilmis
+41172690,arabam.com,2008,Audi,A4,286000,Benzin,Manuel,699000,gercek,scrape_edilmis
+41260407,arabam.com,2013,Hyundai,i20,260000,Dizel,Manuel,485000,gercek,scrape_edilmis
+41260334,arabam.com,2016,Fiat,Egea,155000,Dizel,Manuel,715000,gercek,scrape_edilmis
+29223682,arabam.com,1996,Mercedes - Benz,C,275000,Benzin,Manuel,425000,gercek,scrape_edilmis
+40997060,arabam.com,2016,Audi,A3,257000,Dizel,Otomatik,1230000,gercek,scrape_edilmis
+40862346,arabam.com,2013,Volkswagen,Passat,232000,Benzin,Otomatik,895000,gercek,scrape_edilmis
+40845175,arabam.com,2021,Volkswagen,Passat,160000,Benzin,Otomatik,1697000,gercek,scrape_edilmis
+40841649,arabam.com,2020,Volkswagen,Golf,155000,Benzin,Otomatik,1360000,gercek,scrape_edilmis
+40745502,arabam.com,2020,Renault,Megane,200000,Dizel,Otomatik,1139000,gercek,scrape_edilmis
+40744933,arabam.com,2021,Renault,Clio,58000,Benzin,Otomatik,1145000,gercek,scrape_edilmis
+40614740,arabam.com,2016,Citroen,C-Elysée,252000,Dizel,Manuel,630000,gercek,scrape_edilmis
+40602798,arabam.com,2022,Fiat,Egea,152000,Benzin,Manuel,829900,gercek,scrape_edilmis
+41257811,arabam.com,2012,Toyota,Auris,182000,Dizel,Manuel,705000,gercek,scrape_edilmis
+40118019,arabam.com,2004,Renault,Megane,280000,Benzin,Manuel,475000,gercek,scrape_edilmis
+39682529,arabam.com,2024,Fiat,Egea,85000,Dizel,Otomatik,1165000,gercek,scrape_edilmis
+38789158,arabam.com,2015,Toyota,Corolla,77000,Benzin,Otomatik,1235000,gercek,scrape_edilmis
+34464190,arabam.com,2014,Citroen,C-Elysée,211500,Dizel,Manuel,649500,gercek,scrape_edilmis
+40111259,arabam.com,2005,Ford,Fiesta,110200,Benzin,Manuel,510000,gercek,scrape_edilmis
+40841892,arabam.com,2009,Fiat,Punto,135000,Benzin,Manuel,485000,gercek,scrape_edilmis
+40835036,arabam.com,2016,Volkswagen,Golf,169000,Benzin,Manuel,1095000,gercek,scrape_edilmis
+40588125,arabam.com,2025,Citroen,C4,20000,Benzin,Otomatik,1535000,gercek,scrape_edilmis
+40511970,arabam.com,2019,Volkswagen,Polo,120000,Benzin,Otomatik,1215000,gercek,scrape_edilmis
+40482839,arabam.com,2009,Mercedes - Benz,E,390000,Dizel,Otomatik,1399999,gercek,scrape_edilmis
+40394910,arabam.com,2021,Renault,Megane,141000,Dizel,Otomatik,1165000,gercek,scrape_edilmis
+40076979,arabam.com,2014,Dacia,Sandero,212000,Dizel,Manuel,690000,gercek,scrape_edilmis
+40007429,arabam.com,2018,Volkswagen,Polo,163000,Dizel,Otomatik,1175000,gercek,scrape_edilmis
+41255854,arabam.com,2001,Renault,Clio,277000,Benzin,Manuel,285000,gercek,scrape_edilmis
+41255706,arabam.com,2019,Renault,Megane,44300,Benzin,Manuel,1175000,gercek,scrape_edilmis
+41255648,arabam.com,2018,Dacia,Sandero,147000,Dizel,Manuel,915000,gercek,scrape_edilmis
+41255554,arabam.com,2016,Toyota,Yaris,112000,Benzin,Otomatik,1025000,gercek,scrape_edilmis
+41255352,arabam.com,2023,Renault,Clio,51000,Benzin,Otomatik,1249000,gercek,scrape_edilmis
+41254830,arabam.com,2019,Audi,A3,194000,Dizel,Otomatik,1720000,gercek,scrape_edilmis
+41253961,arabam.com,2014,BMW,5 Serisi,184000,Benzin,Otomatik,1495000,gercek,scrape_edilmis
+40935802,arabam.com,2024,Hyundai,i20,19000,Benzin,Otomatik,1425000,gercek,scrape_edilmis
+41250808,arabam.com,2006,Renault,Megane,294000,Benzin,Manuel,439000,gercek,scrape_edilmis
+41250798,arabam.com,2004,Renault,Clio,150000,Benzin,Manuel,409000,gercek,scrape_edilmis
+40824392,arabam.com,2015,Skoda,Octavia,230000,Dizel,Otomatik,1230000,gercek,scrape_edilmis
+40823369,arabam.com,2008,Volkswagen,Jetta,326000,Benzin,Otomatik,410000,gercek,scrape_edilmis
+40729508,arabam.com,2018,Renault,Symbol,239000,Dizel,Manuel,725000,gercek,scrape_edilmis
+41250272,arabam.com,2012,Fiat,Linea,163000,Dizel,Manuel,630000,gercek,scrape_edilmis
+40021020,arabam.com,2004,Nissan,Micra,95000,Benzin,Manuel,530000,gercek,scrape_edilmis
+41233825,arabam.com,2017,Renault,Megane,205000,Dizel,Otomatik,815000,gercek,scrape_edilmis
+39094649,arabam.com,2017,Ford,Focus,65000,Benzin,Manuel,1220000,gercek,scrape_edilmis
+41248852,arabam.com,2023,Peugeot,308,48000,Benzin,Otomatik,1470000,gercek,scrape_edilmis
+40530701,arabam.com,2016,Toyota,Corolla,157000,Benzin,Manuel,965000,gercek,scrape_edilmis
+40529505,arabam.com,2014,Volkswagen,VW CC,197000,Dizel,Otomatik,1090000,gercek,scrape_edilmis
+40527983,arabam.com,2012,Volkswagen,Passat,154000,Benzin,Otomatik,1247000,gercek,scrape_edilmis
+40523795,arabam.com,2020,Suzuki,Swift,110000,Benzin,Otomatik,1034750,gercek,scrape_edilmis
+40522417,arabam.com,2001,Renault,Clio,330000,Benzin,Manuel,249000,gercek,scrape_edilmis
+40518078,arabam.com,2010,Ford,Fiesta,191000,Dizel,Manuel,568000,gercek,scrape_edilmis
+41242942,arabam.com,2000,Volkswagen,Golf,347000,Benzin,Manuel,550000,gercek,scrape_edilmis
+41242389,arabam.com,2023,Peugeot,508,12000,Dizel,Otomatik,2300000,gercek,scrape_edilmis
+41240471,arabam.com,2017,Opel,Astra,130000,Benzin,Otomatik,1079000,gercek,scrape_edilmis
+41239744,arabam.com,2015,Volkswagen,Golf,224000,Dizel,Otomatik,1300000,gercek,scrape_edilmis
+41238414,arabam.com,2018,Renault,Megane,175000,Dizel,Otomatik,1099000,gercek,scrape_edilmis
+41238033,arabam.com,2019,Toyota,Corolla,72000,Hibrit,Otomatik,1420000,gercek,scrape_edilmis
+41230748,arabam.com,2015,BMW,4 Serisi,179000,Benzin,Otomatik,1675000,gercek,scrape_edilmis
+39624573,arabam.com,2012,Volkswagen,Golf,170000,Dizel,Otomatik,1159000,gercek,scrape_edilmis
+41237273,arabam.com,2017,Volkswagen,Passat,195000,Dizel,Otomatik,1349900,gercek,scrape_edilmis
+41237243,arabam.com,2007,Citroen,C3,135000,Benzin,Manuel,449900,gercek,scrape_edilmis
+41236567,arabam.com,2008,Renault,Symbol,192000,Benzin,Manuel,390000,gercek,scrape_edilmis
+41236786,arabam.com,2017,BMW,5 Serisi,123000,Benzin,Otomatik,2975000,gercek,scrape_edilmis
+1322361823,sahibinden.com,2003,Volkswagen,Bora,288000,Benzin,Otomatik,369000,gercek,scrape_edilmis
+1295650282,sahibinden.com,2014,Skoda,Superb,209000,Dizel,Otomatik,1350000,gercek,scrape_edilmis
+1321178061,sahibinden.com,2023,Renault,Clio,77000,Benzin,Manuel,865000,gercek,scrape_edilmis
+1307637807,sahibinden.com,2015,Hyundai,Accent Blue 1.4 D-CVVT,167000,Benzin,Manuel,789000,gercek,scrape_edilmis
+1322357905,sahibinden.com,2016,Toyota,Corolla,158000,Dizel,Otomatik,1175000,gercek,scrape_edilmis
+1311217422,sahibinden.com,2011,Ford,Focus,487000,Dizel,Manuel,370000,gercek,scrape_edilmis
+1321537016,sahibinden.com,2005,Honda,Civic,375000,Benzin,Otomatik,565000,gercek,scrape_edilmis
+1322361109,sahibinden.com,2017,Peugeot,308,168000,Dizel,Otomatik,975000,gercek,scrape_edilmis
+1322362852,sahibinden.com,1999,Opel,Astra,225000,Benzin,Manuel,375000,gercek,scrape_edilmis
+1321064652,sahibinden.com,2000,Audi,A3,264800,Benzin,Otomatik,347000,gercek,scrape_edilmis
+1322359184,sahibinden.com,2011,Opel,Insignia,328000,Dizel,Otomatik,495000,gercek,scrape_edilmis
+1316593378,sahibinden.com,2011,Volkswagen,Golf,165000,Benzin,Manuel,779999,gercek,scrape_edilmis
+1322362013,sahibinden.com,2022,Renault,Megane,125000,Benzin,Otomatik,1200000,gercek,scrape_edilmis
+1322358337,sahibinden.com,2013,Volkswagen,Golf,192000,Dizel,Otomatik,1200000,gercek,scrape_edilmis
+1322354905,sahibinden.com,2024,Renault,Megane,93000,Benzin,Otomatik,1460000,gercek,scrape_edilmis
+1322354127,sahibinden.com,2017,Renault,Megane,122000,Dizel,Otomatik,1290000,gercek,scrape_edilmis
+1322346354,sahibinden.com,2007,Volvo,C70,151000,Benzin,Otomatik,1275000,gercek,scrape_edilmis
+1316919944,sahibinden.com,2018,Opel,Corsa,101500,Benzin,Otomatik,1015000,gercek,scrape_edilmis
+1313982225,sahibinden.com,2020,BMW,5 Serisi,120000,Benzin,Otomatik,3270000,gercek,scrape_edilmis
+1322330219,sahibinden.com,2005,Alfa Romeo,147,208000,Benzin,Manuel,385000,gercek,scrape_edilmis
+1295952780,sahibinden.com,2022,Renault,Megane,88000,Benzin,Otomatik,1399999,gercek,scrape_edilmis
+1322346488,sahibinden.com,2012,Audi,A1,219000,Dizel,Otomatik,848000,gercek,scrape_edilmis
+1317087372,sahibinden.com,2019,Ford,Focus,143500,Dizel,Otomatik,1635000,gercek,scrape_edilmis
+1322342565,sahibinden.com,2012,BMW,3 Serisi,115000,Benzin,Otomatik,1249000,gercek,scrape_edilmis
+1322336015,sahibinden.com,2021,Toyota,Corolla,33000,Benzin,Otomatik,1595000,gercek,scrape_edilmis
+1319850055,sahibinden.com,2015,Toyota,Corolla,223000,Dizel,Manuel,980000,gercek,scrape_edilmis
+1322341041,sahibinden.com,2009,Renault,Clio,265000,Dizel,Manuel,395000,gercek,scrape_edilmis
+37752122,arabam.com,2011,Volkswagen,Polo,44000,Benzin,Otomatik,1099000,gercek,scrape_edilmis
+37520436,arabam.com,2015,Volkswagen,Golf,219000,Dizel,Otomatik,1149000,gercek,scrape_edilmis
+37137530,arabam.com,2018,Renault,Symbol,196000,Dizel,Manuel,760000,gercek,scrape_edilmis
+41048740,arabam.com,2020,Opel,Astra,40000,Benzin,Otomatik,1245000,gercek,scrape_edilmis
+41047576,arabam.com,2018,Opel,Astra,80000,Benzin,Otomatik,1245000,gercek,scrape_edilmis
+41170785,arabam.com,2015,Fiat,500 Ailesi,69500,Benzin,Otomatik,830000,gercek,scrape_edilmis
+41277422,arabam.com,1999,Fiat,Palio,310000,Benzin,Manuel,219750,gercek,scrape_edilmis
+41277254,arabam.com,1995,Fiat,Uno,248000,Benzin,Manuel,142500,gercek,scrape_edilmis
+41277111,arabam.com,2001,Fiat,Uno,208000,Benzin,Manuel,217500,gercek,scrape_edilmis
+40875931,arabam.com,2021,Hyundai,i20,41000,Benzin,Otomatik,1300000,gercek,scrape_edilmis
+41033927,arabam.com,2020,Opel,Insignia,149500,Dizel,Otomatik,1495000,gercek,scrape_edilmis
+41265258,arabam.com,2007,Opel,Corsa,207000,Benzin,Otomatik,629000,gercek,scrape_edilmis
+41273054,arabam.com,2016,Volvo,S60,194500,Benzin,Otomatik,1279000,gercek,scrape_edilmis
+41270858,arabam.com,2003,Nissan,Micra,226000,Benzin,Otomatik,540000,gercek,scrape_edilmis
+41269525,arabam.com,2024,Opel,Corsa,13700,Benzin,Otomatik,1395000,gercek,scrape_edilmis
+41267126,arabam.com,2023,Renault,Clio,12000,Benzin,Otomatik,1315000,gercek,scrape_edilmis
+40661089,arabam.com,2020,BMW,2 Serisi,194000,Dizel,Otomatik,1559999,gercek,scrape_edilmis
+40514169,arabam.com,2022,Renault,Megane,87400,Benzin,Otomatik,1300000,gercek,scrape_edilmis
+39669986,arabam.com,2013,Fiat,Linea,88000,Dizel,Manuel,735000,gercek,scrape_edilmis
+40068282,arabam.com,2021,Audi,A6,85000,Dizel,Otomatik,4800000,gercek,scrape_edilmis
+37603795,arabam.com,2017,Opel,Corsa,43000,Benzin,Otomatik,1058000,gercek,scrape_edilmis
+40962460,arabam.com,2022,Fiat,Egea,98000,Benzin,Manuel,850000,gercek,scrape_edilmis
+40106958,arabam.com,2020,Fiat,Egea,69850,Dizel,Manuel,995000,gercek,scrape_edilmis
+40110977,arabam.com,2017,Audi,A3,177000,Dizel,Otomatik,1419000,gercek,scrape_edilmis
+40105476,arabam.com,2013,Ford,Fiesta,98000,Benzin,Otomatik,899000,gercek,scrape_edilmis
+39690909,arabam.com,2018,Renault,Megane,186000,Dizel,Otomatik,1120000,gercek,scrape_edilmis
+40462128,arabam.com,2005,Citroen,C4,285000,Benzin,Manuel,280000,gercek,scrape_edilmis
+40454446,arabam.com,2011,Chevrolet,Cruze,285000,Benzin,Manuel,590000,gercek,scrape_edilmis
+40453486,arabam.com,2011,Opel,Corsa,260000,Dizel,Manuel,470000,gercek,scrape_edilmis
+39129000,arabam.com,2004,Ford,Fiesta,103000,Benzin,Manuel,535000,gercek,scrape_edilmis
+41232508,arabam.com,1994,Tofaş,Doğan,145000,Benzin,Manuel,215000,gercek,scrape_edilmis
+40901005,arabam.com,2006,Fiat,Albea,413000,Dizel,Manuel,315000,gercek,scrape_edilmis
+41229569,arabam.com,2024,Peugeot,308,44500,Benzin,Otomatik,1568000,gercek,scrape_edilmis
+41228710,arabam.com,2011,Chevrolet,Cruze,212000,Benzin,Manuel,465000,gercek,scrape_edilmis
+41228560,arabam.com,2005,Ford,Fiesta,235000,Dizel,Manuel,429500,gercek,scrape_edilmis
+41228430,arabam.com,2019,Peugeot,301,170000,Dizel,Manuel,729500,gercek,scrape_edilmis
+41226569,arabam.com,2013,Fiat,Linea,226400,Dizel,Manuel,510000,gercek,scrape_edilmis
+41140859,arabam.com,2016,Audi,A6,191000,Dizel,Otomatik,2395000,gercek,scrape_edilmis
+41225775,arabam.com,2002,Renault,Laguna,239000,Benzin,Manuel,420000,gercek,scrape_edilmis
+40922539,arabam.com,2012,Renault,Symbol,222900,Dizel,Manuel,445000,gercek,scrape_edilmis
+41224003,arabam.com,2015,Audi,A4,209000,Benzin,Otomatik,1599999,gercek,scrape_edilmis
+41104541,arabam.com,2017,Renault,Clio,205000,Dizel,Manuel,639950,gercek,scrape_edilmis
+41171565,arabam.com,2020,Renault,Megane,147000,Dizel,Otomatik,1099000,gercek,scrape_edilmis
+41220862,arabam.com,1993,Renault,R 9,168000,Benzin,Manuel,185000,gercek,scrape_edilmis
+41207876,arabam.com,2013,Volkswagen,Jetta,340000,Dizel,Otomatik,745000,gercek,scrape_edilmis
+41138441,arabam.com,2016,Nissan,Micra,152000,Benzin,Otomatik,815000,gercek,scrape_edilmis
+41218973,arabam.com,2012,Mercedes - Benz,B,106000,Dizel,Manuel,1000000,gercek,scrape_edilmis
+40938520,arabam.com,2012,Fiat,Linea,170000,Dizel,Manuel,635000,gercek,scrape_edilmis
+41217886,arabam.com,2021,Renault,Clio,107000,Benzin,Otomatik,1009000,gercek,scrape_edilmis
+41217605,arabam.com,2019,Kia,Picanto,19800,Benzin,Otomatik,935000,gercek,scrape_edilmis
+41217597,arabam.com,2016,Honda,Civic,144000,Benzin,Otomatik,1329000,gercek,scrape_edilmis
+41217082,arabam.com,2000,Hyundai,Accent,253000,Benzin,Manuel,374500,gercek,scrape_edilmis
+41025612,arabam.com,2012,Citroen,C4,190000,Dizel,Otomatik,779000,gercek,scrape_edilmis
+40714992,arabam.com,2023,Renault,Megane,96000,Dizel,Otomatik,1499000,gercek,scrape_edilmis
+41216241,arabam.com,2024,Citroen,C3,51000,Benzin,Otomatik,1168000,gercek,scrape_edilmis
+41215678,arabam.com,2010,Opel,Corsa,146000,Benzin,Otomatik,609000,gercek,scrape_edilmis
+41215170,arabam.com,2006,Renault,Clio,369000,Dizel,Manuel,279000,gercek,scrape_edilmis
+40320315,arabam.com,2011,Mercedes - Benz,C,142000,Benzin,Otomatik,1435000,gercek,scrape_edilmis
+41214990,arabam.com,2017,Volkswagen,Polo,72000,Benzin,Otomatik,1265000,gercek,scrape_edilmis
+41214199,arabam.com,2018,Honda,Civic,73500,Dizel,Manuel,1285000,gercek,scrape_edilmis
+41213966,arabam.com,2022,Renault,Clio,57200,Benzin,Otomatik,1029500,gercek,scrape_edilmis
+41210536,arabam.com,2022,Renault,Clio,117200,Benzin,Otomatik,1065000,gercek,scrape_edilmis
+40812094,arabam.com,2012,Renault,Megane,185000,Dizel,Otomatik,875000,gercek,scrape_edilmis
+40702330,arabam.com,2015,BMW,1 Serisi,237500,Dizel,Otomatik,1099000,gercek,scrape_edilmis
+40603671,arabam.com,2016,Volkswagen,Passat,247000,Dizel,Otomatik,1430000,gercek,scrape_edilmis
+40564852,arabam.com,2015,Opel,Corsa,121000,Benzin,Otomatik,690000,gercek,scrape_edilmis
+40550542,arabam.com,2013,Volkswagen,Polo,200000,Benzin,Manuel,667000,gercek,scrape_edilmis
+40532189,arabam.com,1994,Tofaş,Şahin,140000,Benzin,Manuel,195000,gercek,scrape_edilmis
+40524780,arabam.com,2021,Volkswagen,Passat,118000,Benzin,Otomatik,2510000,gercek,scrape_edilmis
+40522362,arabam.com,2017,Ford,Focus,137000,Dizel,Otomatik,1199000,gercek,scrape_edilmis
+40483263,arabam.com,2006,Hyundai,Getz,240000,Benzin,Manuel,425000,gercek,scrape_edilmis
+40110090,arabam.com,2014,BMW,3 Serisi,235000,Benzin,Otomatik,1400000,gercek,scrape_edilmis
+40106370,arabam.com,1993,Renault,R 12,93933,Benzin,Manuel,220000,gercek,scrape_edilmis
+40803591,arabam.com,2002,Mercedes - Benz,S,265000,Benzin,Otomatik,1385000,gercek,scrape_edilmis
+38167011,arabam.com,2015,Renault,Fluence,187000,Dizel,Otomatik,855000,gercek,scrape_edilmis
+40420515,arabam.com,2005,Volkswagen,Polo,223000,Benzin,Manuel,435000,gercek,scrape_edilmis
+40416691,arabam.com,2024,Ford,Focus,19500,Dizel,Otomatik,1850000,gercek,scrape_edilmis
+40413469,arabam.com,2001,Mercedes - Benz,C,329000,Benzin,Otomatik,749000,gercek,scrape_edilmis
+41180591,arabam.com,2011,Porsche,Panamera,210000,Benzin,Otomatik,5850000,gercek,scrape_edilmis
+41061168,arabam.com,2016,Volkswagen,Polo,148000,Dizel,Otomatik,925000,gercek,scrape_edilmis
+40625762,arabam.com,2013,Renault,Fluence,221000,Dizel,Otomatik,695000,gercek,scrape_edilmis
+41201169,arabam.com,2022,Renault,Megane,62000,Dizel,Otomatik,1729000,gercek,scrape_edilmis
+41199837,arabam.com,2007,Dacia,Logan,330000,Benzin,Manuel,295000,gercek,scrape_edilmis
+41199681,arabam.com,2023,Hyundai,i20,50500,Benzin,Otomatik,1169900,gercek,scrape_edilmis
+40394948,arabam.com,2016,Toyota,Corolla,166000,Dizel,Otomatik,1019000,gercek,scrape_edilmis
+41013408,arabam.com,2004,Hyundai,Getz,251000,Benzin,Manuel,359000,gercek,scrape_edilmis
+40194365,arabam.com,2019,Renault,Megane,190000,Dizel,Otomatik,1215000,gercek,scrape_edilmis
+41196456,arabam.com,2013,Renault,Clio,100000,Benzin,Manuel,725000,gercek,scrape_edilmis
+18567087,arabam.com,2004,Renault,Megane,276000,Benzin,Manuel,465000,gercek,scrape_edilmis
+32756923,arabam.com,2011,Audi,A8,450000,Dizel,Otomatik,2499000,gercek,scrape_edilmis
+41194904,arabam.com,2022,Volvo,S60,85000,Benzin,Otomatik,3075000,gercek,scrape_edilmis
+41189667,arabam.com,2012,Fiat,Linea,270000,Dizel,Manuel,405000,gercek,scrape_edilmis
+41193210,arabam.com,2005,Ford,Fiesta,304000,Dizel,Manuel,283000,gercek,scrape_edilmis
+40929933,arabam.com,2012,Peugeot,208,166500,Dizel,Otomatik,715000,gercek,scrape_edilmis
+41192925,arabam.com,2006,Fiat,Punto,315000,Dizel,Manuel,325000,gercek,scrape_edilmis
+41192712,arabam.com,2010,Peugeot,308,98000,Benzin,Otomatik,495000,gercek,scrape_edilmis
+40529585,arabam.com,2017,Volkswagen,Passat,199000,Dizel,Otomatik,1529000,gercek,scrape_edilmis
+41190923,arabam.com,2004,Renault,Clio,355000,Dizel,Manuel,250000,gercek,scrape_edilmis
+33170544,arabam.com,2022,Renault,Taliant,88306,Benzin,Otomatik,915000,gercek,scrape_edilmis
+41190696,arabam.com,2012,Volkswagen,Passat,338000,Dizel,Otomatik,965000,gercek,scrape_edilmis
+41190859,arabam.com,2024,Renault,Megane,27000,Benzin,Otomatik,1835000,gercek,scrape_edilmis
+41189400,arabam.com,2011,Toyota,Corolla,363000,Dizel,Manuel,515000,gercek,scrape_edilmis
+41188310,arabam.com,2006,Honda,Jazz,116000,Benzin,Manuel,480000,gercek,scrape_edilmis
+41186783,arabam.com,2015,Seat,Leon,156000,Benzin,Manuel,1260000,gercek,scrape_edilmis
+41183629,arabam.com,2020,Volkswagen,Polo,115000,Benzin,Otomatik,1370000,gercek,scrape_edilmis
+39669875,arabam.com,2016,Skoda,Rapid,135000,Dizel,Manuel,775000,gercek,scrape_edilmis
+40795417,arabam.com,2008,Opel,Vectra,185000,Benzin,Manuel,625000,gercek,scrape_edilmis
+40794767,arabam.com,2022,Hyundai,i10,43000,Benzin,Otomatik,1025000,gercek,scrape_edilmis
+40794165,arabam.com,2024,Fiat,Egea,67000,Dizel,Otomatik,1200000,gercek,scrape_edilmis
+40522144,arabam.com,2009,Hyundai,Getz,229000,Dizel,Manuel,259000,gercek,scrape_edilmis
+40522131,arabam.com,2006,Hyundai,Getz,183000,Dizel,Manuel,269000,gercek,scrape_edilmis
+40518225,arabam.com,2018,Opel,Astra,159000,Dizel,Otomatik,950000,gercek,scrape_edilmis
+40083211,arabam.com,2017,Volkswagen,Passat,163000,Dizel,Otomatik,1625000,gercek,scrape_edilmis
+38108448,arabam.com,2015,Volkswagen,Polo,144500,Dizel,Manuel,755000,gercek,scrape_edilmis
+40800085,arabam.com,2020,Dacia,Sandero,45700,Benzin,Otomatik,950000,gercek,scrape_edilmis
+40800036,arabam.com,2020,Volkswagen,Passat,78700,Benzin,Otomatik,1950000,gercek,scrape_edilmis
+40486445,arabam.com,2018,Nissan,Micra,20000,Benzin,Otomatik,989750,gercek,scrape_edilmis
+40484431,arabam.com,2016,Ford,Focus,167000,Dizel,Otomatik,1100000,gercek,scrape_edilmis
+40481973,arabam.com,2023,Ford,Focus,99000,Dizel,Otomatik,1465000,gercek,scrape_edilmis
+40475586,arabam.com,2024,Citroen,C4 X,16000,Benzin,Otomatik,1430000,gercek,scrape_edilmis
+40470858,arabam.com,2020,Audi,A3,117650,Benzin,Otomatik,1783029,gercek,scrape_edilmis
+40091275,arabam.com,2017,BMW,5 Serisi,134000,Benzin,Otomatik,2777500,gercek,scrape_edilmis
+40394931,arabam.com,2019,Citroen,C-Elysée,132500,Benzin,Manuel,615000,gercek,scrape_edilmis
+40380102,arabam.com,2005,Peugeot,206,240000,Benzin,Otomatik,349000,gercek,scrape_edilmis
+37718877,arabam.com,2011,Audi,A6,410000,Dizel,Otomatik,875000,gercek,scrape_edilmis
+37052427,arabam.com,2021,Toyota,Corolla,97500,Hibrit,Otomatik,1450000,gercek,scrape_edilmis
+41180757,arabam.com,2016,Renault,Clio,202000,Dizel,Otomatik,820000,gercek,scrape_edilmis
+41180549,arabam.com,2015,Renault,Clio,178000,Benzin,Manuel,645000,gercek,scrape_edilmis
+41180010,arabam.com,2016,Opel,Corsa,31000,Benzin,Otomatik,930000,gercek,scrape_edilmis
+40894639,arabam.com,2010,Toyota,Corolla,278000,Dizel,Otomatik,690000,gercek,scrape_edilmis
+41178486,arabam.com,2018,Seat,Leon,170000,Dizel,Otomatik,1355000,gercek,scrape_edilmis
+41177149,arabam.com,2011,Chevrolet,Aveo,121000,Benzin,Manuel,545000,gercek,scrape_edilmis
+41176200,arabam.com,2011,Volkswagen,Polo,128000,Benzin,Otomatik,899000,gercek,scrape_edilmis
+41152024,arabam.com,2013,Mercedes - Benz,E,183000,Benzin,Otomatik,2325000,gercek,scrape_edilmis
+40938300,arabam.com,2021,Hyundai,i20,133000,Benzin,Otomatik,1035000,gercek,scrape_edilmis
+41171679,arabam.com,2018,Renault,Clio,184000,Dizel,Manuel,779000,gercek,scrape_edilmis
+39289765,arabam.com,2016,Renault,Symbol,205000,Dizel,Manuel,745000,gercek,scrape_edilmis
+37780005,arabam.com,2014,Renault,Symbol,305000,Dizel,Manuel,450000,gercek,scrape_edilmis
+40392213,arabam.com,2003,Renault,Clio,165000,Benzin,Otomatik,330000,gercek,scrape_edilmis
+40392165,arabam.com,1999,Ford,Focus,225000,Benzin,Manuel,390000,gercek,scrape_edilmis
+37250184,arabam.com,2016,Seat,Leon,206000,Benzin,Manuel,750000,gercek,scrape_edilmis
+40527992,arabam.com,2013,Volkswagen,Passat,160000,Benzin,Otomatik,1250000,gercek,scrape_edilmis
+40723897,arabam.com,2018,Seat,Ibiza,114000,Benzin,Otomatik,1220000,gercek,scrape_edilmis
+41169128,arabam.com,2006,Hyundai,Accent,238000,Benzin,Manuel,430000,gercek,scrape_edilmis
+40999866,arabam.com,2013,Opel,Astra,268000,Dizel,Manuel,479000,gercek,scrape_edilmis
+40523240,arabam.com,1990,Mercedes - Benz,200,360000,Benzin,Manuel,665000,gercek,scrape_edilmis
+41168210,arabam.com,2022,Audi,A3,59000,Hibrit,Otomatik,2165000,gercek,scrape_edilmis
+41168132,arabam.com,2004,Renault,Clio,312000,Dizel,Manuel,285000,gercek,scrape_edilmis
+41167308,arabam.com,2008,Fiat,Palio,122000,Benzin,Manuel,435000,gercek,scrape_edilmis
+41167248,arabam.com,2009,Ford,Focus,179000,Dizel,Manuel,715000,gercek,scrape_edilmis
+41167190,arabam.com,2017,Volkswagen,Passat,173310,Dizel,Otomatik,1620000,gercek,scrape_edilmis
+41166231,arabam.com,2017,Skoda,SuperB,141000,Dizel,Otomatik,1590000,gercek,scrape_edilmis
+41166217,arabam.com,2018,Honda,Civic,137000,Benzin,Otomatik,1500000,gercek,scrape_edilmis
+41166002,arabam.com,2013,Renault,Clio,90000,Dizel,Manuel,859750,gercek,scrape_edilmis
+41165453,arabam.com,2013,Renault,Clio,130000,Benzin,Manuel,709750,gercek,scrape_edilmis
+41165485,arabam.com,2015,Hyundai,i20,55000,Benzin,Manuel,945000,gercek,scrape_edilmis
+41165446,arabam.com,2006,BMW,3 Serisi,153000,Benzin,Otomatik,870000,gercek,scrape_edilmis
+41163377,arabam.com,2014,Volkswagen,Polo,157000,Dizel,Manuel,599000,gercek,scrape_edilmis
+41164567,arabam.com,2020,Renault,Clio,114680,Benzin,Manuel,799000,gercek,scrape_edilmis
+41163514,arabam.com,2021,Hyundai,i20,49000,Benzin,Otomatik,1239000,gercek,scrape_edilmis
+41163035,arabam.com,2023,Ford,Focus,52650,Dizel,Otomatik,1670000,gercek,scrape_edilmis
+41163178,arabam.com,2025,Renault,Clio,24500,Benzin,Otomatik,1395000,gercek,scrape_edilmis
+41162407,arabam.com,2019,Volkswagen,Passat,99000,Benzin,Otomatik,1815000,gercek,scrape_edilmis
+41162359,arabam.com,2020,Seat,Leon,98000,Benzin,Otomatik,1395000,gercek,scrape_edilmis
+41160635,arabam.com,2016,Opel,Insignia,167000,Dizel,Otomatik,1060000,gercek,scrape_edilmis
+41160713,arabam.com,2011,Mercedes - Benz,C,295000,Benzin,Otomatik,1195000,gercek,scrape_edilmis
+41160709,arabam.com,2017,Volkswagen,Passat,359000,Dizel,Otomatik,1245000,gercek,scrape_edilmis
+41160334,arabam.com,2020,Renault,Symbol,124000,Dizel,Manuel,735000,gercek,scrape_edilmis
+40545546,arabam.com,2009,Ford,Focus,269000,Dizel,Manuel,575000,gercek,scrape_edilmis
+40541494,arabam.com,2007,Renault,Clio,279000,Dizel,Manuel,385000,gercek,scrape_edilmis
+37609828,arabam.com,2016,Skoda,Octavia,200000,Dizel,Otomatik,1000000,gercek,scrape_edilmis
+41138876,arabam.com,2011,Volkswagen,Passat,258000,Benzin,Otomatik,1050000,gercek,scrape_edilmis
+34757005,arabam.com,2000,Seat,Toledo,220000,Benzin,Manuel,465750,gercek,scrape_edilmis
+40690632,arabam.com,2016,Volkswagen,Passat,236000,Dizel,Otomatik,1235000,gercek,scrape_edilmis
+41157983,arabam.com,2014,Renault,Fluence,280000,Dizel,Manuel,670000,gercek,scrape_edilmis
+40794509,arabam.com,2022,Fiat,Egea,99000,Dizel,Manuel,998500,gercek,scrape_edilmis
+40522363,arabam.com,2015,Ford,Focus,149000,Dizel,Otomatik,1235000,gercek,scrape_edilmis
+40521668,arabam.com,2023,Tesla,Model Y,68000,Elektrik,Otomatik,2575000,gercek,scrape_edilmis
+40781382,arabam.com,2018,Kia,Rio,130000,Benzin,Otomatik,1077000,gercek,scrape_edilmis
+40783322,arabam.com,2018,Volkswagen,Passat,162000,Dizel,Otomatik,1999999,gercek,scrape_edilmis
+40782617,arabam.com,2015,Volkswagen,Passat,233000,Dizel,Otomatik,1420000,gercek,scrape_edilmis
+40788784,arabam.com,2013,BMW,3 Serisi,290000,Dizel,Otomatik,1295000,gercek,scrape_edilmis
+40780128,arabam.com,2018,Dacia,Sandero,196000,Dizel,Manuel,845000,gercek,scrape_edilmis
+40757013,arabam.com,2016,Volkswagen,Passat,156000,Dizel,Otomatik,1875000,gercek,scrape_edilmis
+40603675,arabam.com,2015,Volkswagen,Passat,178000,Dizel,Otomatik,1750000,gercek,scrape_edilmis
+40518158,arabam.com,2014,Renault,Fluence,330000,Dizel,Otomatik,485000,gercek,scrape_edilmis
+40735680,arabam.com,2016,Volkswagen,Passat,186000,Dizel,Otomatik,1620000,gercek,scrape_edilmis
+40483461,arabam.com,2023,Ford,Focus,73000,Benzin,Manuel,1259000,gercek,scrape_edilmis
+40529543,arabam.com,2014,Volkswagen,Passat,246000,Dizel,Otomatik,1145000,gercek,scrape_edilmis
+40425304,arabam.com,2021,BMW,5 Serisi,123000,Benzin,Otomatik,3254750,gercek,scrape_edilmis
+40455006,arabam.com,2016,Peugeot,308,131000,Dizel,Manuel,935000,gercek,scrape_edilmis
+40440871,arabam.com,2014,Volkswagen,Jetta,166000,Benzin,Manuel,998000,gercek,scrape_edilmis
+40253037,arabam.com,2017,BMW,3 Serisi,102000,Dizel,Otomatik,2190000,gercek,scrape_edilmis
+40201469,arabam.com,2017,Audi,A4,190000,Dizel,Otomatik,2050000,gercek,scrape_edilmis
+39084213,arabam.com,2015,Ford,Focus,115000,Benzin,Otomatik,1260000,gercek,scrape_edilmis
+39069185,arabam.com,2019,Honda,Civic,80000,Benzin,Otomatik,1790000,gercek,scrape_edilmis
+40777778,arabam.com,2011,Volkswagen,Passat,299000,Dizel,Otomatik,839000,gercek,scrape_edilmis
+40352554,arabam.com,2013,Ford,Fiesta,169000,Dizel,Manuel,765000,gercek,scrape_edilmis
+40377709,arabam.com,2013,Opel,Corsa,200100,Dizel,Manuel,600000,gercek,scrape_edilmis
+40373326,arabam.com,2004,Renault,Megane,315000,Benzin,Manuel,345000,gercek,scrape_edilmis
+40598934,arabam.com,2010,Peugeot,206,248000,Benzin,Manuel,345000,gercek,scrape_edilmis
+39041868,arabam.com,2013,Hyundai,i20,102000,Benzin,Manuel,675000,gercek,scrape_edilmis
+39095842,arabam.com,2021,Hyundai,i20,80246,Benzin,Otomatik,1055000,gercek,scrape_edilmis
+40779409,arabam.com,2009,Audi,A4,269000,Benzin,Otomatik,845000,gercek,scrape_edilmis
+40251480,arabam.com,2008,Toyota,Auris,209000,Dizel,Otomatik,679500,gercek,scrape_edilmis
+38303102,arabam.com,2016,Renault,Megane,215000,Dizel,Manuel,955000,gercek,scrape_edilmis
+39691388,arabam.com,2016,Volkswagen,Passat,277000,Dizel,Otomatik,1200000,gercek,scrape_edilmis
+40786668,arabam.com,2000,Renault,Megane,73000,Benzin,Manuel,365000,gercek,scrape_edilmis
+40505828,arabam.com,1999,Ford,Fiesta,245000,Benzin,Manuel,189000,gercek,scrape_edilmis
+41156080,arabam.com,2008,Volkswagen,EOS,265000,Benzin,Manuel,725000,gercek,scrape_edilmis
+39557873,arabam.com,2011,BMW,5 Serisi,294000,Dizel,Otomatik,1579000,gercek,scrape_edilmis
+39553803,arabam.com,2010,Opel,Astra,292000,Benzin,Otomatik,625000,gercek,scrape_edilmis
+41154927,arabam.com,2016,Audi,A3,236000,Dizel,Otomatik,1190000,gercek,scrape_edilmis
+41015441,arabam.com,2015,Opel,Corsa,159000,Benzin,Manuel,750000,gercek,scrape_edilmis
+41015082,arabam.com,2015,BMW,3 Serisi,248000,Benzin,Otomatik,1750000,gercek,scrape_edilmis
+41154402,arabam.com,2012,Renault,Fluence,316000,Dizel,Otomatik,515000,gercek,scrape_edilmis
+41154176,arabam.com,2014,Renault,Clio,310000,Dizel,Manuel,495000,gercek,scrape_edilmis
+40745950,arabam.com,2020,Renault,Symbol,115000,Benzin,Manuel,730000,gercek,scrape_edilmis
+38601836,arabam.com,2006,BMW,3 Serisi,234000,Benzin,Manuel,715000,gercek,scrape_edilmis
+41152991,arabam.com,2000,Volkswagen,Bora,300000,Benzin,Manuel,295000,gercek,scrape_edilmis
+41152817,arabam.com,1999,Opel,Corsa,300000,Benzin,Manuel,245000,gercek,scrape_edilmis
+39230000,arabam.com,2020,BMW,5 Serisi,189000,Dizel,Otomatik,3880000,gercek,scrape_edilmis
+41148810,arabam.com,2012,BMW,5 Serisi,300000,Dizel,Otomatik,1420000,gercek,scrape_edilmis
+41149214,arabam.com,2001,Renault,Clio,225000,Benzin,Manuel,215000,gercek,scrape_edilmis
+41148682,arabam.com,2016,Volkswagen,Jetta,110000,Benzin,Otomatik,1209000,gercek,scrape_edilmis
+41146673,arabam.com,2014,Renault,Clio,190000,Dizel,Manuel,795000,gercek,scrape_edilmis
+40320341,arabam.com,2013,Volkswagen,Golf,185000,Benzin,Otomatik,1285000,gercek,scrape_edilmis
+41145906,arabam.com,2022,Toyota,Corolla,95052,Hibrit,Otomatik,1519000,gercek,scrape_edilmis
+40537742,arabam.com,2022,Citroen,C-Elysée,133000,Dizel,Manuel,839900,gercek,scrape_edilmis
+39484335,arabam.com,2016,Hyundai,i20,187000,Benzin,Manuel,780000,gercek,scrape_edilmis
+41144249,arabam.com,2020,Opel,Insignia,81100,Dizel,Otomatik,1570000,gercek,scrape_edilmis
+41144142,arabam.com,2023,Citroen,C-Elysée,57000,Dizel,Manuel,955000,gercek,scrape_edilmis
+40293545,arabam.com,2023,Fiat,Egea,104000,Benzin,Manuel,895000,gercek,scrape_edilmis
+41053568,arabam.com,2023,Audi,A3,44000,Hibrit,Otomatik,2735000,gercek,scrape_edilmis
+40528178,arabam.com,2017,Volkswagen,Passat,128000,Benzin,Manuel,1695000,gercek,scrape_edilmis
+41130496,arabam.com,2021,Volkswagen,Polo,108000,Benzin,Otomatik,1305000,gercek,scrape_edilmis
+41142170,arabam.com,2006,Hyundai,Getz,160000,Dizel,Manuel,425000,gercek,scrape_edilmis
+41140746,arabam.com,2021,Renault,Megane,132000,Dizel,Otomatik,1229500,gercek,scrape_edilmis
+41140426,arabam.com,2020,Hyundai,i20,56000,Benzin,Otomatik,1245000,gercek,scrape_edilmis
+41139905,arabam.com,2010,Volkswagen,Jetta,250000,Dizel,Otomatik,685000,gercek,scrape_edilmis
+40872054,arabam.com,2000,Volkswagen,Polo,290000,Benzin,Otomatik,365000,gercek,scrape_edilmis
+41112154,arabam.com,2016,Dacia,Lodgy,210000,Dizel,Manuel,745000,gercek,scrape_edilmis
+41134638,arabam.com,2006,Peugeot,206,139400,Benzin,Otomatik,475000,gercek,scrape_edilmis
+41137936,arabam.com,2022,Fiat,Egea,110000,Dizel,Manuel,975000,gercek,scrape_edilmis
+41126701,arabam.com,1999,Volkswagen,Golf,370000,Benzin,Manuel,333000,gercek,scrape_edilmis
+41137213,arabam.com,2023,Skoda,Scala,134000,Benzin,Otomatik,1249900,gercek,scrape_edilmis
+41136768,arabam.com,2016,Toyota,Corolla,143000,Benzin,Manuel,957000,gercek,scrape_edilmis
+41136746,arabam.com,2023,Ford,Focus,88000,Benzin,Otomatik,1425000,gercek,scrape_edilmis
+40739550,arabam.com,2017,Renault,Clio,118000,Dizel,Manuel,919000,gercek,scrape_edilmis
+31455968,arabam.com,2014,Hyundai,i20,189150,Dizel,Manuel,505000,gercek,scrape_edilmis
+41135305,arabam.com,2017,Hyundai,i20,149000,Benzin,Otomatik,1075000,gercek,scrape_edilmis
+41134286,arabam.com,2015,Ford,Focus,44000,Benzin,Manuel,1070000,gercek,scrape_edilmis
+40391050,arabam.com,2014,Volkswagen,Polo,278000,Benzin,Otomatik,739000,gercek,scrape_edilmis
+41134177,arabam.com,2004,Volkswagen,Golf,267000,Benzin,Otomatik,598000,gercek,scrape_edilmis
+41133719,arabam.com,2015,Hyundai,i10,166000,Benzin,Manuel,608000,gercek,scrape_edilmis
+41133774,arabam.com,2016,Renault,Talisman,158000,Dizel,Otomatik,1470000,gercek,scrape_edilmis
+40910996,arabam.com,2011,Ford,Focus,272000,Benzin,Otomatik,569000,gercek,scrape_edilmis
+41102280,arabam.com,2015,Peugeot,208,137000,Benzin,Otomatik,575000,gercek,scrape_edilmis
+41130445,arabam.com,2008,Toyota,Corolla,128000,Dizel,Manuel,780000,gercek,scrape_edilmis
+41130400,arabam.com,2006,Volkswagen,Golf,256000,Benzin,Manuel,370000,gercek,scrape_edilmis
+41130058,arabam.com,2018,Volkswagen,Arteon,174000,Benzin,Otomatik,2330000,gercek,scrape_edilmis
+41130055,arabam.com,2010,Mercedes - Benz,C,240000,Benzin,Otomatik,1150000,gercek,scrape_edilmis
+41129663,arabam.com,2021,Renault,Clio,119000,Benzin,Manuel,775000,gercek,scrape_edilmis
+41129460,arabam.com,2025,Skoda,Scala,17000,Benzin,Otomatik,1935000,gercek,scrape_edilmis
+41129352,arabam.com,2015,Volkswagen,Passat,80000,Benzin,Manuel,1685000,gercek,scrape_edilmis
+41129251,arabam.com,2013,BMW,5 Serisi,245000,Dizel,Otomatik,1640000,gercek,scrape_edilmis
+41129239,arabam.com,2012,Honda,Civic,190000,Benzin,Otomatik,1019000,gercek,scrape_edilmis
+41129180,arabam.com,2018,Fiat,500 Ailesi,85000,Benzin,Manuel,750000,gercek,scrape_edilmis
+41129146,arabam.com,2014,Volvo,V40,145000,Dizel,Otomatik,1045000,gercek,scrape_edilmis
+41128532,arabam.com,2022,Peugeot,508,85000,Dizel,Otomatik,1450000,gercek,scrape_edilmis
+41128555,arabam.com,2008,Ikco,Samand,203000,Benzin,Manuel,200000,gercek,scrape_edilmis
+40780489,arabam.com,2024,Fiat,Egea,42000,Benzin,Manuel,998500,gercek,scrape_edilmis
+40488589,arabam.com,2021,Seat,Ibiza,82500,Benzin,Manuel,935000,gercek,scrape_edilmis
+40613536,arabam.com,2020,Peugeot,208,122000,Benzin,Otomatik,1145000,gercek,scrape_edilmis
+40534003,arabam.com,2023,Renault,Clio,71980,Benzin,Manuel,850000,gercek,scrape_edilmis
+40339551,arabam.com,2020,Ford,Focus,79000,Dizel,Otomatik,1430000,gercek,scrape_edilmis
+40767554,arabam.com,2022,Volkswagen,Passat,100000,Benzin,Otomatik,2700000,gercek,scrape_edilmis
+40648713,arabam.com,2011,Renault,Fluence,380000,Dizel,Manuel,439000,gercek,scrape_edilmis
+40563139,arabam.com,2013,Nissan,Micra,127000,Benzin,Otomatik,785000,gercek,scrape_edilmis
+35416215,arabam.com,2020,Volkswagen,Golf,133000,Benzin,Otomatik,1450000,gercek,scrape_edilmis
+40779563,arabam.com,2010,Audi,A6,363000,Dizel,Otomatik,1050000,gercek,scrape_edilmis
+39954273,arabam.com,2020,Renault,Clio,113500,Benzin,Manuel,845000,gercek,scrape_edilmis
+38995474,arabam.com,2008,Opel,Corsa,175000,Benzin,Otomatik,689000,gercek,scrape_edilmis
+40773172,arabam.com,1998,Mercedes - Benz,E,470000,Benzin,Otomatik,583000,gercek,scrape_edilmis
+40763768,arabam.com,1996,Fiat,Uno,290000,Benzin,Manuel,159950,gercek,scrape_edilmis
+38087507,arabam.com,2000,Renault,Clio,238000,Benzin,Manuel,330000,gercek,scrape_edilmis
+41126391,arabam.com,2025,Fiat,Egea,14000,Benzin,Manuel,1145000,gercek,scrape_edilmis
+41126236,arabam.com,2014,Volkswagen,Golf,248000,Dizel,Otomatik,1149000,gercek,scrape_edilmis
+41129470,arabam.com,2025,Seat,Ibiza,9000,Benzin,Otomatik,1645000,gercek,scrape_edilmis
+40772729,arabam.com,2024,Ford,Focus,60000,Dizel,Otomatik,1490000,gercek,scrape_edilmis
+41123638,arabam.com,2019,BMW,3 Serisi,160000,Benzin,Otomatik,2670000,gercek,scrape_edilmis
+41122779,arabam.com,2012,Volkswagen,Scirocco,225000,Benzin,Manuel,720000,gercek,scrape_edilmis
+41114712,arabam.com,2024,Renault,Megane E-Tech,55000,Elektrik,Otomatik,1400000,gercek,scrape_edilmis
+41093424,arabam.com,2022,Fiat,Egea,147000,Dizel,Otomatik,970000,gercek,scrape_edilmis
+41112645,arabam.com,2016,BMW,1 Serisi,94500,Benzin,Otomatik,1590000,gercek,scrape_edilmis
+41112460,arabam.com,2014,Nissan,Micra,190000,Benzin,Otomatik,799000,gercek,scrape_edilmis
+41109056,arabam.com,2013,BMW,5 Serisi,319000,Dizel,Otomatik,1645000,gercek,scrape_edilmis
+41029496,arabam.com,2016,Dacia,Sandero,40700,Benzin,Otomatik,899000,gercek,scrape_edilmis
+41112153,arabam.com,2020,Renault,Clio,139800,Benzin,Otomatik,1059900,gercek,scrape_edilmis
+41009147,arabam.com,2025,Fiat,Egea,6001,Dizel,Manuel,1475000,gercek,scrape_edilmis
+41110505,arabam.com,2022,Fiat,Egea,10300,Benzin,Manuel,1095000,gercek,scrape_edilmis
+40738872,arabam.com,2018,Mercedes - Benz,C,159000,Benzin,Otomatik,2020000,gercek,scrape_edilmis
+41109622,arabam.com,2019,Skoda,Octavia,169000,Dizel,Otomatik,1525000,gercek,scrape_edilmis
+41107799,arabam.com,1998,Ford,Escort,200000,Benzin,Manuel,125000,gercek,scrape_edilmis
+41106537,arabam.com,2014,Hyundai,Accent Blue,225000,Benzin,Manuel,635000,gercek,scrape_edilmis
+41106529,arabam.com,2013,Ford,Focus,365000,Dizel,Manuel,585000,gercek,scrape_edilmis
+41105801,arabam.com,2010,Fiat,Linea,205000,Dizel,Manuel,455000,gercek,scrape_edilmis
+41105378,arabam.com,2020,Renault,Clio,90000,Dizel,Manuel,920000,gercek,scrape_edilmis
+40967721,arabam.com,2021,Renault,Megane,158500,Dizel,Otomatik,1279950,gercek,scrape_edilmis
+40965691,arabam.com,2023,Renault,Clio,98000,Benzin,Otomatik,1119000,gercek,scrape_edilmis
+41104177,arabam.com,2010,Hyundai,Accent Era,164000,Benzin,Manuel,664900,gercek,scrape_edilmis
+41103929,arabam.com,2013,Skoda,Octavia,255000,Dizel,Otomatik,1065000,gercek,scrape_edilmis
+41103873,arabam.com,2024,Opel,Corsa,18000,Benzin,Otomatik,1099000,gercek,scrape_edilmis
+41103731,arabam.com,2021,Ford,Focus,83000,Dizel,Otomatik,1319000,gercek,scrape_edilmis
+41102400,arabam.com,2022,Fiat,Egea,49300,Benzin,Manuel,854000,gercek,scrape_edilmis
+40933136,arabam.com,2023,Hyundai,i20,33000,Benzin,Otomatik,1370000,gercek,scrape_edilmis
+40932989,arabam.com,1998,Mercedes - Benz,E,581000,Benzin,Manuel,565000,gercek,scrape_edilmis
+41099581,arabam.com,2016,Opel,Insignia,102000,Dizel,Otomatik,1145000,gercek,scrape_edilmis
+41098687,arabam.com,2013,Volkswagen,VW CC,324000,Benzin,Otomatik,899000,gercek,scrape_edilmis
+32702701,arabam.com,2008,Renault,Megane,320000,Dizel,Manuel,330000,gercek,scrape_edilmis
+40724790,arabam.com,2024,Renault,Clio,66500,Benzin,Otomatik,1245000,gercek,scrape_edilmis
+40757034,arabam.com,2018,Volkswagen,Passat,142000,Dizel,Otomatik,1925000,gercek,scrape_edilmis
+40741725,arabam.com,2008,Opel,Corsa,136000,Benzin,Otomatik,699000,gercek,scrape_edilmis
+40752903,arabam.com,2000,Renault,R 19,44000,Benzin,Manuel,179950,gercek,scrape_edilmis
+40480653,arabam.com,2022,Fiat,Egea,98900,Dizel,Manuel,942500,gercek,scrape_edilmis
+40750917,arabam.com,2018,BMW,1 Serisi,115000,Dizel,Otomatik,1295000,gercek,scrape_edilmis
+39992807,arabam.com,2023,Dacia,Sandero,45000,Benzin,Otomatik,1165000,gercek,scrape_edilmis
+39660042,arabam.com,2023,Opel,Corsa,45000,Benzin,Otomatik,1415000,gercek,scrape_edilmis
+40696450,arabam.com,2024,Fiat,Egea,79000,Dizel,Otomatik,1210000,gercek,scrape_edilmis
+40748371,arabam.com,2016,Citroen,C-Elysée,147582,Dizel,Manuel,420000,gercek,scrape_edilmis
+40752137,arabam.com,2018,Renault,Clio,147000,Dizel,Manuel,695000,gercek,scrape_edilmis
+40753563,arabam.com,2013,Renault,Fluence,169000,Dizel,Manuel,749000,gercek,scrape_edilmis
+39930346,arabam.com,2023,Fiat,Egea,69172,Dizel,Otomatik,1139000,gercek,scrape_edilmis
+40751547,arabam.com,2007,BMW,3 Serisi,269000,Benzin,Manuel,695000,gercek,scrape_edilmis
+40740459,arabam.com,2003,Renault,Clio,280000,Dizel,Manuel,325000,gercek,scrape_edilmis
+40739168,arabam.com,1994,BMW,3 Serisi,260000,Benzin,Manuel,750000,gercek,scrape_edilmis
+40523659,arabam.com,2021,Hyundai,i20,44500,Benzin,Otomatik,1235000,gercek,scrape_edilmis
+40739025,arabam.com,1998,Hyundai,Accent,227000,Benzin,Manuel,253000,gercek,scrape_edilmis
+40736616,arabam.com,2000,Renault,Megane,260000,Benzin,Manuel,387500,gercek,scrape_edilmis
+40569657,arabam.com,2014,Opel,Corsa,108000,Benzin,Manuel,620000,gercek,scrape_edilmis
+40738290,arabam.com,2021,Fiat,Panda,55000,Hibrit,Manuel,740000,gercek,scrape_edilmis
+40522407,arabam.com,2013,Renault,Fluence,189000,Dizel,Otomatik,735750,gercek,scrape_edilmis
+40735730,arabam.com,2016,Audi,A3,115000,Benzin,Otomatik,1467000,gercek,scrape_edilmis
+40324721,arabam.com,2016,Dacia,Sandero,171000,Dizel,Manuel,860000,gercek,scrape_edilmis
+40322502,arabam.com,2016,Dacia,Sandero,137350,Dizel,Manuel,835000,gercek,scrape_edilmis
+40480601,arabam.com,2019,Fiat,Egea,130000,Dizel,Manuel,755000,gercek,scrape_edilmis
+40437576,arabam.com,1997,Volkswagen,Polo,50000,Benzin,Manuel,194000,gercek,scrape_edilmis
+40080771,arabam.com,2013,Renault,Clio,200000,Dizel,Manuel,675000,gercek,scrape_edilmis
+40054926,arabam.com,2020,Volkswagen,Polo,99000,Benzin,Otomatik,1159000,gercek,scrape_edilmis
+39651809,arabam.com,2018,Honda,Civic,149500,Benzin,Otomatik,1485000,gercek,scrape_edilmis
+37330301,arabam.com,2017,Fiat,Linea,169000,Dizel,Manuel,535000,gercek,scrape_edilmis
+40488766,arabam.com,2024,Skoda,SuperB,122000,Dizel,Otomatik,4000000,gercek,scrape_edilmis
+39063483,arabam.com,2020,Ford,Fiesta,71000,Benzin,Otomatik,1160000,gercek,scrape_edilmis
+41091840,arabam.com,2018,Citroen,C-Elysée,239000,Dizel,Manuel,668000,gercek,scrape_edilmis
+41089451,arabam.com,2015,Volkswagen,Golf,150543,Benzin,Manuel,1000000,gercek,scrape_edilmis
+41088645,arabam.com,2015,Toyota,Corolla,248000,Dizel,Otomatik,770000,gercek,scrape_edilmis
+41087963,arabam.com,2013,Toyota,Auris,42000,Dizel,Manuel,1198000,gercek,scrape_edilmis
+41084647,arabam.com,2017,Volkswagen,Polo,98000,Benzin,Manuel,1045000,gercek,scrape_edilmis
+41084664,arabam.com,2013,Toyota,Corolla,196000,Dizel,Otomatik,1088000,gercek,scrape_edilmis
+39402652,arabam.com,2012,Toyota,Avensis,87000,Benzin,Manuel,970000,gercek,scrape_edilmis
+40298859,arabam.com,2019,Audi,A3,115000,Benzin,Otomatik,1915000,gercek,scrape_edilmis
+40725240,arabam.com,2015,Volkswagen,VW CC,250000,Benzin,Otomatik,1220000,gercek,scrape_edilmis
+40742635,arabam.com,2023,Honda,Accord,55000,Benzin,Otomatik,2065000,gercek,scrape_edilmis
+40727919,arabam.com,2014,Renault,Clio,177000,Dizel,Manuel,725000,gercek,scrape_edilmis
+40730639,arabam.com,2023,Toyota,Corolla,90000,Benzin,Otomatik,1529900,gercek,scrape_edilmis
+40737050,arabam.com,2016,Peugeot,208,99000,Benzin,Otomatik,670000,gercek,scrape_edilmis
+40729691,arabam.com,2020,Volkswagen,Passat,191500,Benzin,Otomatik,1650000,gercek,scrape_edilmis
+40724939,arabam.com,2025,Renault,Clio,6001,Benzin,Otomatik,1389000,gercek,scrape_edilmis
+40723770,arabam.com,2019,Opel,Corsa,8100,Benzin,Otomatik,1145000,gercek,scrape_edilmis
+40731125,arabam.com,2014,Renault,Clio,196500,Benzin,Manuel,520000,gercek,scrape_edilmis
+40718532,arabam.com,2018,Volkswagen,Golf,180000,Dizel,Otomatik,1395000,gercek,scrape_edilmis
+40526611,arabam.com,2017,Volkswagen,Passat,225000,Dizel,Otomatik,1339000,gercek,scrape_edilmis
+40522205,arabam.com,2017,Peugeot,301,215000,Dizel,Manuel,669000,gercek,scrape_edilmis
+40524685,arabam.com,2015,Hyundai,i20,190000,Benzin,Manuel,760000,gercek,scrape_edilmis
+40709950,arabam.com,2023,Skoda,Octavia,91000,Hibrit,Otomatik,1750000,gercek,scrape_edilmis
+39864242,arabam.com,2019,Volkswagen,Golf,172000,Dizel,Otomatik,1379999,gercek,scrape_edilmis
+40718341,arabam.com,2019,Renault,Clio,127000,Dizel,Otomatik,1130000,gercek,scrape_edilmis
+40708803,arabam.com,2015,BMW,1 Serisi,132000,Benzin,Otomatik,1155000,gercek,scrape_edilmis
+40713900,arabam.com,2014,Toyota,Corolla,245000,Benzin,Manuel,895000,gercek,scrape_edilmis
+40706965,arabam.com,2016,Volkswagen,Polo,132685,Dizel,Otomatik,975000,gercek,scrape_edilmis
+40707541,arabam.com,2015,Renault,Fluence,228000,Dizel,Manuel,535000,gercek,scrape_edilmis
+40719878,arabam.com,2022,Toyota,Corolla,141000,Benzin,Otomatik,1289000,gercek,scrape_edilmis
+38948153,arabam.com,2017,Volkswagen,Golf,177000,Dizel,Otomatik,1190000,gercek,scrape_edilmis
+40726492,arabam.com,2000,Lada,Vega,245700,Benzin,Manuel,185000,gercek,scrape_edilmis
+40713803,arabam.com,2004,Renault,Megane,335000,Dizel,Manuel,367500,gercek,scrape_edilmis
+40723029,arabam.com,2005,Renault,Megane,312000,Dizel,Manuel,365000,gercek,scrape_edilmis
+40713546,arabam.com,2012,Volkswagen,Polo,153000,Benzin,Manuel,745000,gercek,scrape_edilmis
+40710440,arabam.com,2012,Ford,Focus,293000,Dizel,Manuel,785000,gercek,scrape_edilmis
+31719251,arabam.com,2021,Renault,Clio,160000,Benzin,Otomatik,1050000,gercek,scrape_edilmis
+40708646,arabam.com,2009,Peugeot,308,219000,Benzin,Manuel,475000,gercek,scrape_edilmis
+40744981,arabam.com,2013,Hyundai,i20,75560,Benzin,Manuel,650000,gercek,scrape_edilmis
+40715996,arabam.com,2012,Opel,Corsa,127000,Dizel,Manuel,468000,gercek,scrape_edilmis
+40714958,arabam.com,2012,Seat,Ibiza,129000,Benzin,Otomatik,920000,gercek,scrape_edilmis
+40704656,arabam.com,2012,Peugeot,207,137000,Benzin,Otomatik,670000,gercek,scrape_edilmis
+40569492,arabam.com,2007,Opel,Corsa,198000,Benzin,Otomatik,535000,gercek,scrape_edilmis
+40297958,arabam.com,2001,Fiat,Palio,340000,Benzin,Manuel,185000,gercek,scrape_edilmis
+40297760,arabam.com,2013,Opel,Corsa,185000,Dizel,Manuel,575000,gercek,scrape_edilmis
+40517441,arabam.com,2012,Peugeot,508,252400,Dizel,Otomatik,718000,gercek,scrape_edilmis
+40471082,arabam.com,2010,Audi,A3,229000,Benzin,Otomatik,875000,gercek,scrape_edilmis
+40364450,arabam.com,2008,Opel,Astra,260000,Dizel,Manuel,450000,gercek,scrape_edilmis
+40068718,arabam.com,2010,Audi,A4,375000,Dizel,Otomatik,835000,gercek,scrape_edilmis
+40013305,arabam.com,2006,Renault,Clio,247000,Dizel,Manuel,375000,gercek,scrape_edilmis
+40311138,arabam.com,2012,Volkswagen,Polo,203000,Dizel,Otomatik,925000,gercek,scrape_edilmis
+40698998,arabam.com,2012,Volkswagen,Jetta,90000,Benzin,Otomatik,1075000,gercek,scrape_edilmis
+38815124,arabam.com,2005,Renault,Megane,289650,Dizel,Manuel,430000,gercek,scrape_edilmis
+36971511,arabam.com,2010,Volkswagen,Polo,320000,Benzin,Manuel,475000,gercek,scrape_edilmis
+41073684,arabam.com,1980,Opel,Rekord,250000,Benzin,Manuel,325000,gercek,scrape_edilmis
+40713100,arabam.com,2015,Renault,Clio,189000,Dizel,Otomatik,828500,gercek,scrape_edilmis
+37672873,arabam.com,2021,Hyundai,Elantra,108000,Benzin,Otomatik,1315000,gercek,scrape_edilmis
+40728580,arabam.com,2019,Citroen,C3,29000,Benzin,Otomatik,1119000,gercek,scrape_edilmis
+41070974,arabam.com,2007,Kia,Picanto,219000,Benzin,Manuel,340000,gercek,scrape_edilmis
+41066004,arabam.com,2004,Ford,Fiesta,325000,Dizel,Manuel,305000,gercek,scrape_edilmis
+41070367,arabam.com,2022,Renault,Megane,224000,Dizel,Otomatik,1330000,gercek,scrape_edilmis
+41070113,arabam.com,2016,Ford,Fiesta,144000,Benzin,Otomatik,960000,gercek,scrape_edilmis
+40773020,arabam.com,2021,Fiat,Egea,218000,Dizel,Manuel,760000,gercek,scrape_edilmis
+41067597,arabam.com,2022,Fiat,Egea,185000,Dizel,Manuel,759900,gercek,scrape_edilmis
+41067401,arabam.com,2023,Fiat,Egea,118000,Dizel,Manuel,700000,gercek,scrape_edilmis
+39416309,arabam.com,2014,Toyota,Corolla,202000,Dizel,Otomatik,950000,gercek,scrape_edilmis
+41066732,arabam.com,2018,Renault,Megane,172000,Dizel,Otomatik,1100000,gercek,scrape_edilmis
+41066044,arabam.com,2000,Ford,Focus,377000,Benzin,Manuel,450000,gercek,scrape_edilmis
+41064827,arabam.com,2016,Toyota,Corolla,63828,Benzin,Manuel,1069000,gercek,scrape_edilmis
+41064379,arabam.com,1992,Tofaş,Kartal,255000,Benzin,Manuel,162000,gercek,scrape_edilmis
+41064200,arabam.com,2014,Skoda,SuperB,235000,Dizel,Otomatik,1279000,gercek,scrape_edilmis
+41063057,arabam.com,2025,Renault,Megane,37000,Benzin,Otomatik,1744000,gercek,scrape_edilmis
+41061416,arabam.com,2018,Skoda,SuperB,185000,Dizel,Otomatik,1420000,gercek,scrape_edilmis
+41060187,arabam.com,2001,Renault,Megane,385000,Benzin,Manuel,319000,gercek,scrape_edilmis
+31811278,arabam.com,2004,Renault,Laguna,345000,Benzin,Manuel,450000,gercek,scrape_edilmis
+41059780,arabam.com,2010,Fiat,Linea,207000,Dizel,Manuel,450000,gercek,scrape_edilmis
+41059721,arabam.com,2017,Volkswagen,Passat,197000,Dizel,Otomatik,1375000,gercek,scrape_edilmis
+40105962,arabam.com,2017,Volkswagen,Passat,207000,Dizel,Otomatik,1279000,gercek,scrape_edilmis
+41059238,arabam.com,2011,Dacia,Logan,224000,Dizel,Manuel,445000,gercek,scrape_edilmis
+41059041,arabam.com,2016,Opel,Astra,167000,Benzin,Manuel,585000,gercek,scrape_edilmis
+41059017,arabam.com,2023,Citroen,C4 X,30600,Benzin,Otomatik,1599999,gercek,scrape_edilmis
+41058231,arabam.com,1993,Renault,R 9,235600,Benzin,Manuel,210000,gercek,scrape_edilmis
+41058497,arabam.com,2017,Renault,Megane,203000,Dizel,Otomatik,1099000,gercek,scrape_edilmis
+41058345,arabam.com,2024,Renault,Megane,119000,Benzin,Otomatik,1355000,gercek,scrape_edilmis
+41058136,arabam.com,2021,Renault,Megane,225000,Benzin,Otomatik,1065000,gercek,scrape_edilmis
+41057953,arabam.com,2020,Renault,Megane,82000,Benzin,Manuel,839000,gercek,scrape_edilmis
+41057733,arabam.com,2013,Renault,Fluence,329000,Dizel,Manuel,550000,gercek,scrape_edilmis
+41057706,arabam.com,2012,Peugeot,207,102000,Dizel,Manuel,857000,gercek,scrape_edilmis
+41057665,arabam.com,2013,Renault,Fluence,205000,Dizel,Otomatik,845000,gercek,scrape_edilmis
+41057657,arabam.com,2014,Renault,Fluence,163000,Dizel,Manuel,910000,gercek,scrape_edilmis
+41057387,arabam.com,1998,Tofaş,Şahin,28000,Benzin,Manuel,315000,gercek,scrape_edilmis
+37335286,arabam.com,2013,Opel,Astra,258000,Benzin,Manuel,499000,gercek,scrape_edilmis
+41056968,arabam.com,2012,Peugeot,206+,245000,Dizel,Manuel,367500,gercek,scrape_edilmis
+40953745,arabam.com,1998,Tofaş,Şahin,195000,Benzin,Manuel,214000,gercek,scrape_edilmis
+35385227,arabam.com,2005,Opel,Meriva,357000,Benzin,Otomatik,410000,gercek,scrape_edilmis
+35585910,arabam.com,2015,Renault,Clio,103500,Benzin,Otomatik,619000,gercek,scrape_edilmis
+35479643,arabam.com,2006,Citroen,C4,273000,Benzin,Manuel,320000,gercek,scrape_edilmis
+41053915,arabam.com,2015,Mercedes - Benz,CLA,230000,Dizel,Otomatik,1440000,gercek,scrape_edilmis
+40978652,arabam.com,2002,Alfa Romeo,156,341000,Benzin,Manuel,250000,gercek,scrape_edilmis
+41050014,arabam.com,2020,Renault,Clio,72000,Benzin,Manuel,8650000,gercek,scrape_edilmis
+39409524,arabam.com,2006,Hyundai,Accent Era,386534,Dizel,Manuel,345000,gercek,scrape_edilmis
+40699028,arabam.com,2015,Volkswagen,Jetta,162000,Benzin,Manuel,1085000,gercek,scrape_edilmis
+40700404,arabam.com,2021,Fiat,Egea,54000,Benzin,Manuel,975000,gercek,scrape_edilmis
+40728027,arabam.com,2016,Renault,Clio,171600,Dizel,Manuel,799950,gercek,scrape_edilmis
+40700345,arabam.com,2016,Fiat,Egea,170000,Benzin,Manuel,895000,gercek,scrape_edilmis
+40700927,arabam.com,2012,Hyundai,Accent Blue,181000,Dizel,Manuel,695000,gercek,scrape_edilmis
+40686671,arabam.com,2021,Citroen,C-Elysée,145000,Dizel,Manuel,810000,gercek,scrape_edilmis
+40264945,arabam.com,2015,Renault,Fluence,163000,Dizel,Otomatik,895000,gercek,scrape_edilmis
+40523601,arabam.com,2008,Volkswagen,Passat,98000,Benzin,Manuel,960000,gercek,scrape_edilmis
+40696139,arabam.com,2011,Ford,Fiesta,258000,Dizel,Manuel,595000,gercek,scrape_edilmis
+33672840,arabam.com,2016,Renault,Clio,197000,Dizel,Otomatik,930000,gercek,scrape_edilmis
+40531164,arabam.com,2008,Mercedes - Benz,C,400000,Benzin,Otomatik,929000,gercek,scrape_edilmis
+40682519,arabam.com,2005,Opel,Corsa,254000,Dizel,Otomatik,465000,gercek,scrape_edilmis
+40735079,arabam.com,2011,Fiat,Punto,125000,Benzin,Otomatik,679000,gercek,scrape_edilmis
+40694007,arabam.com,2013,Audi,A4,310000,Dizel,Otomatik,925000,gercek,scrape_edilmis
+40524029,arabam.com,2019,Renault,Clio,267000,Dizel,Otomatik,815000,gercek,scrape_edilmis
+40693998,arabam.com,2024,Audi,A6,6001,Dizel,Otomatik,6300000,gercek,scrape_edilmis
+40278114,arabam.com,2021,Fiat,Egea,72000,Dizel,Manuel,960000,gercek,scrape_edilmis
+40692759,arabam.com,1995,Mercedes - Benz,E,400000,Benzin,Otomatik,585000,gercek,scrape_edilmis
+40301945,arabam.com,2008,Renault,Megane,100000,Dizel,Manuel,795000,gercek,scrape_edilmis
+40485290,arabam.com,2013,Hyundai,i20,175000,Dizel,Manuel,534750,gercek,scrape_edilmis
+39893192,arabam.com,2008,Renault,Megane,279000,Dizel,Manuel,450000,gercek,scrape_edilmis
+38579007,arabam.com,2013,Audi,A3,116000,Dizel,Otomatik,1490000,gercek,scrape_edilmis
+40296510,arabam.com,2001,Toyota,Avensis,354000,Benzin,Manuel,275000,gercek,scrape_edilmis
+40275673,arabam.com,2011,Volkswagen,Passat,385000,Dizel,Manuel,685000,gercek,scrape_edilmis
+40523848,arabam.com,1997,Renault,R 9,285000,Benzin,Manuel,199000,gercek,scrape_edilmis
+41047353,arabam.com,2018,Volkswagen,Passat,137000,Benzin,Otomatik,1725000,gercek,scrape_edilmis
+40729268,arabam.com,2016,Renault,Symbol,311000,Dizel,Manuel,535000,gercek,scrape_edilmis
+40713940,arabam.com,2017,Toyota,Corolla,132000,Benzin,Manuel,1026000,gercek,scrape_edilmis
+40711137,arabam.com,2023,Renault,Megane,37000,Benzin,Otomatik,1609000,gercek,scrape_edilmis
+40694309,arabam.com,2013,Volkswagen,Passat,328000,Dizel,Manuel,850000,gercek,scrape_edilmis
+40562149,arabam.com,2022,Opel,Corsa,34000,Benzin,Otomatik,1245000,gercek,scrape_edilmis
+40534928,arabam.com,2005,Toyota,Corolla,245000,Benzin,Manuel,595000,gercek,scrape_edilmis
+39875447,arabam.com,2017,Dacia,Sandero,114000,Dizel,Otomatik,995000,gercek,scrape_edilmis
+39475544,arabam.com,2015,Opel,Astra,152000,Benzin,Manuel,750000,gercek,scrape_edilmis
+38614302,arabam.com,2012,Opel,Astra,218000,Benzin,Manuel,669900,gercek,scrape_edilmis
+37886308,arabam.com,2014,Audi,A5,335000,Dizel,Otomatik,1475000,gercek,scrape_edilmis
+37673649,arabam.com,2017,Mercedes - Benz,E,182000,Benzin,Otomatik,2930000,gercek,scrape_edilmis
+37198329,arabam.com,2012,Audi,A4,242000,Benzin,Otomatik,1149900,gercek,scrape_edilmis
+40735214,arabam.com,2017,Citroen,C3,155000,Dizel,Manuel,814000,gercek,scrape_edilmis
+41046249,arabam.com,2017,Volkswagen,Polo,147000,Benzin,Otomatik,965000,gercek,scrape_edilmis
+41042804,arabam.com,2024,Renault,Clio,34600,Benzin,Otomatik,1325000,gercek,scrape_edilmis
+41042765,arabam.com,1998,Fiat,Tempra,269000,Benzin,Manuel,345000,gercek,scrape_edilmis
+40054784,arabam.com,2021,Hyundai,i20,64000,Benzin,Otomatik,1315000,gercek,scrape_edilmis
+41037019,arabam.com,2013,Hyundai,Accent Blue,240000,Dizel,Otomatik,705000,gercek,scrape_edilmis
+41035617,arabam.com,2020,Honda,Civic,112000,Benzin,Otomatik,1675000,gercek,scrape_edilmis
+41034014,arabam.com,2022,Renault,Clio,75000,Benzin,Manuel,840000,gercek,scrape_edilmis
+41034005,arabam.com,2022,Renault,Clio,72000,Benzin,Manuel,815000,gercek,scrape_edilmis
+41033734,arabam.com,2013,Volkswagen,Golf,140000,Benzin,Manuel,1025000,gercek,scrape_edilmis
+41033668,arabam.com,2016,Volkswagen,Golf,106000,Benzin,Manuel,1265000,gercek,scrape_edilmis
+41032797,arabam.com,2012,Fiat,Linea,268000,Dizel,Manuel,445000,gercek,scrape_edilmis
+41032669,arabam.com,2014,Toyota,Corolla,131000,Dizel,Otomatik,1130000,gercek,scrape_edilmis
+41031908,arabam.com,2015,Opel,Astra,217000,Benzin,Otomatik,990000,gercek,scrape_edilmis
+38471234,arabam.com,2016,BMW,5 Serisi,260000,Dizel,Otomatik,1495000,gercek,scrape_edilmis
+41031576,arabam.com,2009,Nissan,Note,114170,Benzin,Manuel,650000,gercek,scrape_edilmis
+41030373,arabam.com,2009,Toyota,Corolla,237000,Dizel,Manuel,699000,gercek,scrape_edilmis
+41030301,arabam.com,2008,Toyota,Corolla,274000,Dizel,Manuel,489000,gercek,scrape_edilmis
+38359032,arabam.com,2017,Opel,Astra,120850,Dizel,Manuel,935000,gercek,scrape_edilmis
+41029674,arabam.com,2013,Opel,Astra,164000,Benzin,Otomatik,895000,gercek,scrape_edilmis
+41028940,arabam.com,2014,Kia,Rio,176000,Benzin,Manuel,698750,gercek,scrape_edilmis
+41027834,arabam.com,2017,Kia,Cerato,294500,Dizel,Otomatik,719000,gercek,scrape_edilmis
+32535326,arabam.com,1993,Hyundai,Excel,334000,Benzin,Manuel,154950,gercek,scrape_edilmis
+41026984,arabam.com,2018,Hyundai,Accent Blue,225000,Dizel,Otomatik,779000,gercek,scrape_edilmis
+41026958,arabam.com,2004,Honda,Accord,243000,Benzin,Manuel,695000,gercek,scrape_edilmis
+41026820,arabam.com,2015,Hyundai,Accent Blue,174000,Dizel,Otomatik,795000,gercek,scrape_edilmis
+41026579,arabam.com,2012,Fiat,Linea,77500,Dizel,Manuel,555000,gercek,scrape_edilmis
+41026569,arabam.com,2010,Fiat,Linea,230000,Dizel,Manuel,469000,gercek,scrape_edilmis
+41026028,arabam.com,2023,Fiat,Egea,90000,Dizel,Manuel,965000,gercek,scrape_edilmis
+41025837,arabam.com,2012,Citroen,C3,219500,Dizel,Manuel,515000,gercek,scrape_edilmis
+41025369,arabam.com,2013,BMW,1 Serisi,184000,Benzin,Otomatik,889055,gercek,scrape_edilmis
+40357615,arabam.com,2008,Peugeot,207,180000,Benzin,Otomatik,590000,gercek,scrape_edilmis
+41020877,arabam.com,2016,Fiat,Egea,283000,Dizel,Manuel,545000,gercek,scrape_edilmis
+41020638,arabam.com,2017,Renault,Clio,164000,Dizel,Manuel,685000,gercek,scrape_edilmis
+41020499,arabam.com,2015,Volkswagen,Polo,171503,Benzin,Otomatik,960000,gercek,scrape_edilmis
+41020472,arabam.com,2014,Audi,A6,278000,Dizel,Otomatik,1500000,gercek,scrape_edilmis
+40712890,arabam.com,2014,Renault,Clio,128000,Benzin,Manuel,710000,gercek,scrape_edilmis
+40678283,arabam.com,2012,Ford,Fiesta,129023,Dizel,Manuel,709000,gercek,scrape_edilmis
+40674637,arabam.com,2014,Volkswagen,Passat,330000,Dizel,Otomatik,1250000,gercek,scrape_edilmis
+40674285,arabam.com,2024,Renault,Clio,47800,Benzin,Otomatik,1445000,gercek,scrape_edilmis
+40668179,arabam.com,2005,Peugeot,307,291000,Benzin,Manuel,345000,gercek,scrape_edilmis
+40660777,arabam.com,2017,Renault,Clio,312000,Dizel,Manuel,545000,gercek,scrape_edilmis
+40522259,arabam.com,2022,Toyota,Corolla,37000,Hibrit,Otomatik,1699000,gercek,scrape_edilmis
+40246126,arabam.com,2011,Ford,Focus,215000,Dizel,Manuel,650000,gercek,scrape_edilmis
+40241821,arabam.com,2011,Fiat,Linea,301000,Dizel,Manuel,379750,gercek,scrape_edilmis
+40693903,arabam.com,2013,Citroen,C4,125000,Dizel,Otomatik,855000,gercek,scrape_edilmis
+41019621,arabam.com,2023,Fiat,Egea,171000,Dizel,Manuel,909000,gercek,scrape_edilmis
+41019269,arabam.com,2022,Fiat,Egea,204000,Dizel,Manuel,789000,gercek,scrape_edilmis
+41017565,arabam.com,1996,Fiat,Tipo,210000,Benzin,Manuel,175500,gercek,scrape_edilmis
+41031040,arabam.com,2016,Seat,Ibiza,105000,Dizel,Otomatik,1060000,gercek,scrape_edilmis
+41026950,arabam.com,2014,Toyota,Corolla,160000,Elektrik,Manuel,685000,gercek,scrape_edilmis
+40743825,arabam.com,2015,BMW,4 Serisi,150000,Dizel,Otomatik,1675000,gercek,scrape_edilmis
+40705199,arabam.com,2017,Volkswagen,Passat,184000,Benzin,Manuel,1440000,gercek,scrape_edilmis
+40603972,arabam.com,2021,Toyota,Corolla,133000,Hibrit,Otomatik,1435950,gercek,scrape_edilmis
+40597558,arabam.com,2016,Hyundai,Elantra,155000,Benzin,Manuel,834750,gercek,scrape_edilmis
+40544277,arabam.com,2016,Skoda,Octavia,168000,Benzin,Otomatik,1024900,gercek,scrape_edilmis
+40523581,arabam.com,2020,Skoda,Scala,90000,Benzin,Otomatik,1620000,gercek,scrape_edilmis
+40523181,arabam.com,2015,Volkswagen,Jetta,234000,Dizel,Otomatik,875000,gercek,scrape_edilmis
+40412797,arabam.com,2007,Honda,Civic,39950,Benzin,Otomatik,1145000,gercek,scrape_edilmis
+39893471,arabam.com,2011,Citroen,C5,159000,Dizel,Manuel,785000,gercek,scrape_edilmis
+39846254,arabam.com,2018,Hyundai,Accent Blue,231000,Dizel,Otomatik,759000,gercek,scrape_edilmis
+39819344,arabam.com,2001,Tofaş,Şahin,275000,Benzin,Manuel,250000,gercek,scrape_edilmis
+39813532,arabam.com,2015,Ford,Focus,179000,Benzin,Manuel,970000,gercek,scrape_edilmis
+39409437,arabam.com,2013,Dacia,Lodgy,200000,Dizel,Manuel,687500,gercek,scrape_edilmis
+38614795,arabam.com,2017,Opel,Insignia,122000,Dizel,Otomatik,1365000,gercek,scrape_edilmis
+37721470,arabam.com,2021,Mercedes - Benz,C,65000,Dizel,Otomatik,2860000,gercek,scrape_edilmis
+37626005,arabam.com,2012,Ford,C-Max,264500,Dizel,Manuel,765000,gercek,scrape_edilmis
+36697654,arabam.com,2011,Mercedes - Benz,C,165000,Benzin,Otomatik,1220000,gercek,scrape_edilmis
+36262892,arabam.com,2010,Volvo,S40,270000,Dizel,Manuel,630000,gercek,scrape_edilmis
+35285189,arabam.com,2025,Citroen,e-C4 X,24000,Elektrik,Otomatik,1759000,gercek,scrape_edilmis
+41016137,arabam.com,2010,Chevrolet,Cruze,150000,Benzin,Otomatik,763000,gercek,scrape_edilmis
+41014770,arabam.com,2012,Renault,Megane,260000,Dizel,Manuel,650000,gercek,scrape_edilmis
+39268034,arabam.com,2023,Hyundai,i20,57000,Benzin,Otomatik,1390000,gercek,scrape_edilmis
+41011896,arabam.com,2023,Skoda,Octavia,83000,Hibrit,Otomatik,1845000,gercek,scrape_edilmis
+40054850,arabam.com,2010,Toyota,Corolla,373000,Dizel,Manuel,505000,gercek,scrape_edilmis
+40822031,arabam.com,2007,Ford,Fiesta,134000,Benzin,Manuel,535000,gercek,scrape_edilmis
+41008253,arabam.com,2020,Fiat,Egea,197000,Dizel,Manuel,710000,gercek,scrape_edilmis
+40224420,arabam.com,2022,BMW,3 Serisi,167000,Benzin,Otomatik,2800000,gercek,scrape_edilmis
+41002069,arabam.com,2023,Toyota,Corolla,24980,Benzin,Otomatik,1610000,gercek,scrape_edilmis
+41000454,arabam.com,2013,Opel,Astra,148522,Benzin,Otomatik,755000,gercek,scrape_edilmis
+39262271,arabam.com,2014,BMW,3 Serisi,208000,Dizel,Otomatik,1650000,gercek,scrape_edilmis
+40784691,arabam.com,1996,Renault,Laguna,255544,Benzin,Manuel,280000,gercek,scrape_edilmis
+40323895,arabam.com,2006,Ford,Focus,397008,Dizel,Manuel,500000,gercek,scrape_edilmis
+39337215,arabam.com,1999,Volkswagen,Polo,225000,Benzin,Otomatik,325000,gercek,scrape_edilmis
+39289048,arabam.com,2005,Volkswagen,Polo,354000,Benzin,Manuel,385000,gercek,scrape_edilmis
+40681052,arabam.com,2015,Renault,Fluence,248000,Dizel,Otomatik,675000,gercek,scrape_edilmis
+40625946,arabam.com,2016,Ford,Focus,149500,Benzin,Otomatik,975000,gercek,scrape_edilmis
+40524104,arabam.com,2019,Renault,Clio,120000,Dizel,Manuel,965000,gercek,scrape_edilmis
+40238183,arabam.com,2012,Hyundai,i20,132000,Benzin,Manuel,645000,gercek,scrape_edilmis
+40219244,arabam.com,2020,BMW,3 Serisi,140000,Benzin,Otomatik,2705000,gercek,scrape_edilmis
+40187203,arabam.com,2015,Volkswagen,Golf,345000,Dizel,Manuel,799000,gercek,scrape_edilmis
+40744921,arabam.com,2022,Renault,Clio,95000,Benzin,Otomatik,1090000,gercek,scrape_edilmis
+40708720,arabam.com,2024,Ford,Focus,48000,Dizel,Otomatik,1710000,gercek,scrape_edilmis
+40637625,arabam.com,1997,Tofaş,Kartal,44000,Benzin,Manuel,288000,gercek,scrape_edilmis
+40482079,arabam.com,2011,Ford,Focus,290000,Dizel,Manuel,679000,gercek,scrape_edilmis
+40216255,arabam.com,2004,Renault,Megane,355000,Dizel,Manuel,385000,gercek,scrape_edilmis
+30171274,arabam.com,2006,Ford,Focus,218000,Dizel,Otomatik,545000,gercek,scrape_edilmis
+39709602,arabam.com,2014,BMW,3 Serisi,107000,Benzin,Otomatik,1550000,gercek,scrape_edilmis
+41033356,arabam.com,1991,Tofaş,Doğan,34000,Benzin,Manuel,140000,gercek,scrape_edilmis
+40934412,arabam.com,2013,Renault,Fluence,194000,Dizel,Manuel,780000,gercek,scrape_edilmis
+40720940,arabam.com,2005,Honda,Civic,380000,Benzin,Manuel,550000,gercek,scrape_edilmis
+40713133,arabam.com,2013,Toyota,Avensis,242000,Benzin,Manuel,864000,gercek,scrape_edilmis
+40712403,arabam.com,2008,Mercedes - Benz,S,335000,Benzin,Otomatik,3499000,gercek,scrape_edilmis
+40709831,arabam.com,2012,Hyundai,i20,155000,Benzin,Manuel,690000,gercek,scrape_edilmis
+40706295,arabam.com,1998,Volkswagen,Golf,245000,Benzin,Manuel,345000,gercek,scrape_edilmis
+40706248,arabam.com,2021,Skoda,SuperB,168000,Benzin,Otomatik,1555000,gercek,scrape_edilmis
+40705922,arabam.com,2006,Ford,C-Max,210000,Dizel,Otomatik,575000,gercek,scrape_edilmis
+40705693,arabam.com,2010,Opel,Corsa,175000,Benzin,Otomatik,659000,gercek,scrape_edilmis
+40670409,arabam.com,2013,Seat,Leon,173000,Dizel,Otomatik,1139000,gercek,scrape_edilmis
+40574779,arabam.com,2021,Toyota,Corolla,74000,Benzin,Otomatik,1385000,gercek,scrape_edilmis
+40535531,arabam.com,2014,Renault,Fluence,310000,Dizel,Otomatik,660000,gercek,scrape_edilmis
+40251725,arabam.com,2020,Audi,A4,149000,Dizel,Otomatik,2599750,gercek,scrape_edilmis
+40221946,arabam.com,2020,Opel,Insignia,100000,Dizel,Otomatik,1410000,gercek,scrape_edilmis
+40218156,arabam.com,1999,Volkswagen,Polo,414000,Benzin,Manuel,255000,gercek,scrape_edilmis
+39814090,arabam.com,2016,Hyundai,Accent Blue,74000,Benzin,Manuel,1017000,gercek,scrape_edilmis
+39382698,arabam.com,2017,Renault,Megane,295000,Dizel,Otomatik,900000,gercek,scrape_edilmis
+38802224,arabam.com,2005,Opel,Astra,229929,Benzin,Manuel,359000,gercek,scrape_edilmis
+38617033,arabam.com,2018,Toyota,Corolla,88000,Benzin,Manuel,1137000,gercek,scrape_edilmis
+38488959,arabam.com,2015,Volkswagen,Golf,159000,Benzin,Manuel,1170000,gercek,scrape_edilmis
+38216913,arabam.com,2014,Fiat,Linea,198000,Dizel,Manuel,585000,gercek,scrape_edilmis
+38071368,arabam.com,2020,Toyota,Corolla,136000,Benzin,Otomatik,1375000,gercek,scrape_edilmis
+37711989,arabam.com,2016,Seat,Toledo,156000,Dizel,Otomatik,859000,gercek,scrape_edilmis
+37518975,arabam.com,2021,Renault,Megane,140000,Benzin,Otomatik,1199000,gercek,scrape_edilmis
+35141881,arabam.com,2024,Renault,Taliant,53000,Benzin,Otomatik,1095000,gercek,scrape_edilmis
+40731415,arabam.com,2016,Renault,Megane,168000,Benzin,Manuel,930000,gercek,scrape_edilmis
+35306389,arabam.com,2016,Renault,Clio,172000,Dizel,Manuel,629000,gercek,scrape_edilmis
+40972386,arabam.com,2023,Volkswagen,Polo,52000,Benzin,Otomatik,1405000,gercek,scrape_edilmis
+40972220,arabam.com,2008,Volkswagen,Passat,290000,Dizel,Otomatik,745000,gercek,scrape_edilmis
+40226605,arabam.com,2015,Volkswagen,Golf,167500,Benzin,Otomatik,1349900,gercek,scrape_edilmis
+40970680,arabam.com,2019,Volkswagen,Passat,112600,Benzin,Otomatik,1719000,gercek,scrape_edilmis
+40968904,arabam.com,2011,Volkswagen,Passat,241000,Benzin,Otomatik,1075000,gercek,scrape_edilmis
+40968826,arabam.com,2012,Toyota,Auris,196500,Dizel,Otomatik,795000,gercek,scrape_edilmis
+40967867,arabam.com,2004,Renault,Megane,330000,Benzin,Otomatik,390000,gercek,scrape_edilmis
+40967678,arabam.com,2009,Seat,Leon,211000,Benzin,Manuel,589500,gercek,scrape_edilmis
+40967519,arabam.com,2024,Skoda,SuperB,22000,Hibrit,Otomatik,3399500,gercek,scrape_edilmis
+40967286,arabam.com,2024,Renault,Clio,53000,Benzin,Otomatik,1360000,gercek,scrape_edilmis
+40967263,arabam.com,2024,Renault,Clio,48000,Benzin,Otomatik,1365000,gercek,scrape_edilmis
+40967065,arabam.com,2019,Renault,Megane,195000,Dizel,Otomatik,1135000,gercek,scrape_edilmis
+40048526,arabam.com,2020,Renault,Clio,59000,Benzin,Manuel,860000,gercek,scrape_edilmis
+40116987,arabam.com,2013,Peugeot,208,224000,Benzin,Manuel,499000,gercek,scrape_edilmis
+40965277,arabam.com,2017,Opel,Insignia,78000,Dizel,Otomatik,1558000,gercek,scrape_edilmis
+37867924,arabam.com,2013,BMW,3 Serisi,165000,Benzin,Otomatik,1400000,gercek,scrape_edilmis
+40964858,arabam.com,1997,Opel,Vectra,295000,Benzin,Manuel,289000,gercek,scrape_edilmis
+40725765,arabam.com,2011,Fiat,Linea,265000,Dizel,Manuel,565000,gercek,scrape_edilmis
+40961205,arabam.com,2004,BMW,5 Serisi,291000,Benzin,Otomatik,855000,gercek,scrape_edilmis
+40961166,arabam.com,2015,BMW,5 Serisi,207000,Dizel,Otomatik,2030000,gercek,scrape_edilmis
+40961065,arabam.com,2016,BMW,4 Serisi,200000,Benzin,Otomatik,1625000,gercek,scrape_edilmis
+40960602,arabam.com,2023,Fiat,Egea,69000,Dizel,Otomatik,1210000,gercek,scrape_edilmis
+40960670,arabam.com,2017,BMW,1 Serisi,193000,Benzin,Otomatik,1145000,gercek,scrape_edilmis
+40960174,arabam.com,2024,Audi,A3,30000,Benzin,Otomatik,2350000,gercek,scrape_edilmis
+40958238,arabam.com,2018,Renault,Megane,161800,Dizel,Otomatik,1220000,gercek,scrape_edilmis
+40611151,arabam.com,2000,Volkswagen,Passat,431000,Benzin,Manuel,310000,gercek,scrape_edilmis
+40604140,arabam.com,2014,Fiat,Linea,115000,Dizel,Manuel,570000,gercek,scrape_edilmis
+40304473,arabam.com,2017,Fiat,Egea,198000,Dizel,Otomatik,855000,gercek,scrape_edilmis
+40285693,arabam.com,2017,Citroen,C-Elysée,258500,Dizel,Manuel,617500,gercek,scrape_edilmis
+40261897,arabam.com,2015,Citroen,C4,263500,Dizel,Manuel,617500,gercek,scrape_edilmis
+40601627,arabam.com,2007,Honda,Civic,143000,Benzin,Otomatik,969000,gercek,scrape_edilmis
+40203225,arabam.com,2022,Renault,Clio,93000,Benzin,Manuel,800000,gercek,scrape_edilmis
+40080357,arabam.com,2016,Ford,Focus,312000,Dizel,Manuel,749000,gercek,scrape_edilmis
+41031260,arabam.com,2013,Opel,Corsa,156000,Benzin,Otomatik,849000,gercek,scrape_edilmis
+40965205,arabam.com,2023,Mercedes - Benz,E,40000,Dizel,Otomatik,8955000,gercek,scrape_edilmis
+40733375,arabam.com,2021,Fiat,Egea,70390,Benzin,Manuel,820000,gercek,scrape_edilmis
+40721772,arabam.com,2014,Mercedes - Benz,C,100000,Benzin,Otomatik,2369000,gercek,scrape_edilmis
+40715658,arabam.com,2016,Audi,A4,164000,Benzin,Otomatik,1949000,gercek,scrape_edilmis
+40698484,arabam.com,2015,Mercedes - Benz,C,348000,Dizel,Otomatik,1425000,gercek,scrape_edilmis
+40698337,arabam.com,2010,Opel,Astra,215000,Dizel,Manuel,647500,gercek,scrape_edilmis
+40653173,arabam.com,2022,Citroen,C-Elysée,84500,Dizel,Manuel,719500,gercek,scrape_edilmis
+40643731,arabam.com,2014,Hyundai,i20,150000,Benzin,Manuel,735000,gercek,scrape_edilmis
+40225622,arabam.com,2014,Toyota,Corolla,120000,Benzin,Manuel,659000,gercek,scrape_edilmis
+40224233,arabam.com,2004,Fiat,Albea,169000,Benzin,Manuel,345000,gercek,scrape_edilmis
+39811754,arabam.com,2015,Audi,A3,180000,Dizel,Otomatik,1265000,gercek,scrape_edilmis
+39808637,arabam.com,2017,Renault,Clio,271600,Dizel,Manuel,615000,gercek,scrape_edilmis
+38995060,arabam.com,2007,Renault,Clio,280000,Benzin,Manuel,399000,gercek,scrape_edilmis
+38777235,arabam.com,2024,Citroen,e-C4,66500,Elektrik,Otomatik,1435000,gercek,scrape_edilmis
+38089020,arabam.com,2016,Seat,Ibiza,100000,Benzin,Otomatik,999000,gercek,scrape_edilmis
+38060245,arabam.com,2011,Mercedes - Benz,C,340000,Benzin,Otomatik,1195000,gercek,scrape_edilmis
+37886545,arabam.com,2009,Daihatsu,Materia,335000,Benzin,Otomatik,547500,gercek,scrape_edilmis
+36048201,arabam.com,2013,Renault,Fluence,140000,Benzin,Manuel,795000,gercek,scrape_edilmis
+34684998,arabam.com,2016,Opel,Astra,226000,Dizel,Otomatik,875000,gercek,scrape_edilmis
+40727183,arabam.com,2017,Volkswagen,Golf,159500,Benzin,Otomatik,1465000,gercek,scrape_edilmis
+40950936,arabam.com,2024,Volkswagen,Polo,7000,Benzin,Otomatik,1569950,gercek,scrape_edilmis
+40950579,arabam.com,2004,Peugeot,206,260000,Dizel,Manuel,299000,gercek,scrape_edilmis
+40950206,arabam.com,1998,Hyundai,Atos,320000,Benzin,Manuel,175000,gercek,scrape_edilmis
+40949603,arabam.com,2016,Volvo,S60,69000,Benzin,Otomatik,1230000,gercek,scrape_edilmis
+40948823,arabam.com,2016,Volkswagen,Polo,108750,Benzin,Otomatik,1095000,gercek,scrape_edilmis
+40948180,arabam.com,2012,Volkswagen,Polo,184000,Dizel,Manuel,685000,gercek,scrape_edilmis
+40947888,arabam.com,2024,Skoda,SuperB,9100,Hibrit,Otomatik,3550000,gercek,scrape_edilmis
+40097478,arabam.com,2023,Volkswagen,Golf,61000,Benzin,Manuel,1299000,gercek,scrape_edilmis
+40947808,arabam.com,2020,Volkswagen,Passat,174000,Dizel,Otomatik,1849750,gercek,scrape_edilmis
+40947733,arabam.com,2011,Volkswagen,Passat,292000,Dizel,Otomatik,990000,gercek,scrape_edilmis
+40947609,arabam.com,2009,Volkswagen,Passat,185000,Benzin,Manuel,975000,gercek,scrape_edilmis
+40094938,arabam.com,2021,Volkswagen,Passat,105000,Benzin,Otomatik,2700000,gercek,scrape_edilmis
+40947178,arabam.com,2023,Skoda,Octavia,48000,Hibrit,Otomatik,1925000,gercek,scrape_edilmis
+40946641,arabam.com,1994,Tofaş,Doğan,58650,Benzin,Manuel,145000,gercek,scrape_edilmis
+40946380,arabam.com,2024,Volkswagen,Golf,15000,Hibrit,Otomatik,1920000,gercek,scrape_edilmis
+40946219,arabam.com,2016,Volkswagen,Jetta,98000,Benzin,Manuel,1195000,gercek,scrape_edilmis
+39193012,arabam.com,2013,Seat,Toledo,174000,Dizel,Manuel,975000,gercek,scrape_edilmis
+37354315,arabam.com,2017,Renault,Symbol,142000,Benzin,Manuel,595000,gercek,scrape_edilmis
+40944504,arabam.com,2016,Skoda,Fabia,154000,Benzin,Otomatik,955000,gercek,scrape_edilmis
+40944402,arabam.com,1991,Tofaş,Doğan,299000,Benzin,Manuel,165000,gercek,scrape_edilmis
+39321757,arabam.com,2018,Renault,Clio,127500,Dizel,Manuel,870000,gercek,scrape_edilmis
+40943290,arabam.com,2015,Renault,Fluence,192000,Dizel,Otomatik,839000,gercek,scrape_edilmis
+40943151,arabam.com,2022,Renault,Taliant,118000,Benzin,Otomatik,925000,gercek,scrape_edilmis
+40942859,arabam.com,2010,Renault,Symbol,241000,Dizel,Manuel,405000,gercek,scrape_edilmis
+40942481,arabam.com,2009,Renault,Clio,219000,Dizel,Otomatik,589000,gercek,scrape_edilmis
+40941320,arabam.com,2009,Peugeot,107,146500,Benzin,Manuel,395500,gercek,scrape_edilmis
+40941098,arabam.com,2024,Peugeot,308,34000,Benzin,Otomatik,1855000,gercek,scrape_edilmis
+40940699,arabam.com,2024,Opel,Astra,87000,Benzin,Otomatik,1495000,gercek,scrape_edilmis
+40940629,arabam.com,2020,Renault,Clio,115500,Benzin,Otomatik,1155000,gercek,scrape_edilmis
+40940616,arabam.com,2025,Renault,Clio,14900,Benzin,Otomatik,1349000,gercek,scrape_edilmis
+40938138,arabam.com,2014,Mercedes - Benz,CLA,239000,Dizel,Otomatik,1500000,gercek,scrape_edilmis
+40938092,arabam.com,2016,Fiat,Punto,146551,Benzin,Manuel,620000,gercek,scrape_edilmis
+40937737,arabam.com,2017,Hyundai,Accent Blue,73000,Benzin,Manuel,1045000,gercek,scrape_edilmis
+40937272,arabam.com,2009,Hyundai,Accent Era,143000,Dizel,Otomatik,738000,gercek,scrape_edilmis
+40936530,arabam.com,2015,Opel,Astra,112900,Dizel,Manuel,915000,gercek,scrape_edilmis
+40936714,arabam.com,2018,Honda,Civic,254000,Dizel,Otomatik,1190000,gercek,scrape_edilmis
+40936544,arabam.com,2002,Honda,Civic,345000,Benzin,Otomatik,425000,gercek,scrape_edilmis
+40936467,arabam.com,2009,Kia,Rio,400000,Dizel,Manuel,285000,gercek,scrape_edilmis
+40936358,arabam.com,2020,Ford,Focus,148000,Dizel,Otomatik,1435000,gercek,scrape_edilmis
+40935998,arabam.com,2014,Ford,Fiesta,109000,Benzin,Otomatik,899750,gercek,scrape_edilmis
+40054241,arabam.com,2016,Hyundai,i20,267000,Benzin,Manuel,610000,gercek,scrape_edilmis
+40894691,arabam.com,2010,Hyundai,Accent Era,240000,Benzin,Manuel,590000,gercek,scrape_edilmis
+40935497,arabam.com,2011,Ford,Focus,149000,Benzin,Manuel,875000,gercek,scrape_edilmis
+38332322,arabam.com,2020,Fiat,Egea,112000,Dizel,Otomatik,1085000,gercek,scrape_edilmis
+40934968,arabam.com,2014,Volkswagen,Passat,254000,Dizel,Manuel,910000,gercek,scrape_edilmis
+40934946,arabam.com,2020,Volkswagen,Passat,199000,Dizel,Otomatik,1665000,gercek,scrape_edilmis
+40934776,arabam.com,2023,Fiat,Egea,27000,Dizel,Otomatik,1370000,gercek,scrape_edilmis
+40934551,arabam.com,2010,Fiat,Linea,181000,Dizel,Manuel,438000,gercek,scrape_edilmis
+40933562,arabam.com,2020,Dacia,Lodgy,223000,Dizel,Manuel,699500,gercek,scrape_edilmis
+36732704,arabam.com,2025,BMW,3 Serisi,6020,Benzin,Otomatik,4250000,gercek,scrape_edilmis
+40932218,arabam.com,2024,Audi,A3,23000,Benzin,Otomatik,2699900,gercek,scrape_edilmis
+40932216,arabam.com,2025,Audi,A3,41000,Benzin,Otomatik,2789900,gercek,scrape_edilmis
+34126499,arabam.com,2012,Alfa Romeo,Giulietta,197800,Benzin,Otomatik,959000,gercek,scrape_edilmis
+38605900,arabam.com,2008,Renault,Clio,211000,Benzin,Manuel,455000,gercek,scrape_edilmis
+40662988,arabam.com,2016,Hyundai,i20,114000,Benzin,Manuel,850000,gercek,scrape_edilmis
+40550988,arabam.com,2007,Peugeot,207,190000,Dizel,Manuel,530000,gercek,scrape_edilmis
+40461907,arabam.com,2005,Hyundai,Getz,138000,Benzin,Otomatik,655000,gercek,scrape_edilmis
+40179361,arabam.com,2005,Dacia,Logan,320339,Benzin,Manuel,360000,gercek,scrape_edilmis
+38811866,arabam.com,2007,Fiat,Punto,191000,Benzin,Manuel,345000,gercek,scrape_edilmis
+40972357,arabam.com,2017,Volkswagen,Jetta,117500,Benzin,Manuel,1100000,gercek,scrape_edilmis
+40962985,arabam.com,2016,Hyundai,Elantra,138000,Benzin,Manuel,1110000,gercek,scrape_edilmis
+40735572,arabam.com,2016,Volkswagen,Passat,224000,Dizel,Otomatik,1405000,gercek,scrape_edilmis
+40709569,arabam.com,2017,Peugeot,301,147000,Dizel,Manuel,631500,gercek,scrape_edilmis
+40708177,arabam.com,2015,Renault,Fluence,235000,Dizel,Otomatik,820000,gercek,scrape_edilmis
+40706026,arabam.com,2014,Ford,Fiesta,210000,Dizel,Manuel,659900,gercek,scrape_edilmis
+40676514,arabam.com,2017,Opel,Astra,91000,Benzin,Otomatik,1099000,gercek,scrape_edilmis
+40660797,arabam.com,2014,Seat,Ibiza,181000,Benzin,Otomatik,865000,gercek,scrape_edilmis
+40647154,arabam.com,2008,Seat,Leon,161000,Benzin,Manuel,660000,gercek,scrape_edilmis
+40635546,arabam.com,2023,Honda,City,37400,Benzin,Otomatik,1377500,gercek,scrape_edilmis
+40634126,arabam.com,2015,Audi,A3,219000,Benzin,Otomatik,1869000,gercek,scrape_edilmis
+40633933,arabam.com,2007,Ford,Focus,260000,Dizel,Manuel,500000,gercek,scrape_edilmis
+40633053,arabam.com,2017,Honda,Civic,203000,Benzin,Otomatik,1180000,gercek,scrape_edilmis
+40517293,arabam.com,2013,Hyundai,Accent Blue,230500,Benzin,Otomatik,739000,gercek,scrape_edilmis
+40227547,arabam.com,2013,Volkswagen,Golf,155000,Benzin,Manuel,985000,gercek,scrape_edilmis
+40225362,arabam.com,2013,Seat,Toledo,237800,Dizel,Manuel,765000,gercek,scrape_edilmis
+39743459,arabam.com,2015,Skoda,Fabia,194000,Benzin,Otomatik,939750,gercek,scrape_edilmis
+39397888,arabam.com,2016,Skoda,SuperB,247000,Dizel,Otomatik,1420000,gercek,scrape_edilmis
+39376716,arabam.com,2022,Renault,Clio,87000,Benzin,Otomatik,1048000,gercek,scrape_edilmis
+39006942,arabam.com,2016,Renault,Clio,200000,Dizel,Otomatik,805000,gercek,scrape_edilmis
+38820618,arabam.com,2011,Volvo,S60,206000,Benzin,Otomatik,1110000,gercek,scrape_edilmis
+38022205,arabam.com,2016,Fiat,Panda,78000,Benzin,Otomatik,625000,gercek,scrape_edilmis
+37710522,arabam.com,2011,Opel,Corsa,137000,Benzin,Otomatik,610000,gercek,scrape_edilmis
+36534212,arabam.com,2017,Opel,Astra,127000,Dizel,Otomatik,1190000,gercek,scrape_edilmis
+35415073,arabam.com,2021,Renault,Megane,171000,Dizel,Otomatik,1215000,gercek,scrape_edilmis
+33705255,arabam.com,2017,BMW,7 Serisi,143800,Dizel,Otomatik,5750000,gercek,scrape_edilmis
+40724941,arabam.com,2024,Renault,Clio,29000,Benzin,Otomatik,1350000,gercek,scrape_edilmis
+40904679,arabam.com,2011,Renault,Megane,208750,Benzin,Manuel,639750,gercek,scrape_edilmis
+40901211,arabam.com,2004,Skoda,Fabia,182000,Dizel,Manuel,450000,gercek,scrape_edilmis
+40895144,arabam.com,2021,Citroen,C-Elysée,117000,Dizel,Manuel,835000,gercek,scrape_edilmis
+40894272,arabam.com,2024,Honda,City,30650,Benzin,Otomatik,1385000,gercek,scrape_edilmis
+40894598,arabam.com,2008,Peugeot,308,196500,Benzin,Manuel,525000,gercek,scrape_edilmis
+40893723,arabam.com,2004,Fiat,Albea,169000,Benzin,Manuel,342500,gercek,scrape_edilmis
+39250191,arabam.com,2016,Ford,Fiesta,66000,Benzin,Otomatik,1025000,gercek,scrape_edilmis
+40044978,arabam.com,2011,Chevrolet,Epica,347000,Dizel,Otomatik,525000,gercek,scrape_edilmis
+37058928,arabam.com,2023,Renault,Clio,51000,Benzin,Otomatik,1299000,gercek,scrape_edilmis
+37058540,arabam.com,2023,Renault,Clio,52000,Benzin,Otomatik,1249000,gercek,scrape_edilmis
+37011396,arabam.com,2014,BMW,1 Serisi,260000,Dizel,Manuel,949000,gercek,scrape_edilmis
+40890630,arabam.com,2014,Audi,A3,274000,Dizel,Otomatik,1025000,gercek,scrape_edilmis
+34465275,arabam.com,2016,Fiat,Linea,295000,Dizel,Manuel,495000,gercek,scrape_edilmis
+40887210,arabam.com,2021,Volkswagen,Polo,180000,Benzin,Otomatik,1150000,gercek,scrape_edilmis
+40886675,arabam.com,2021,Renault,Megane,105000,Benzin,Manuel,1185000,gercek,scrape_edilmis
+40886053,arabam.com,2011,Mercedes - Benz,C,258000,Benzin,Otomatik,980000,gercek,scrape_edilmis
+40223722,arabam.com,2011,Ford,Focus,259500,Dizel,Manuel,580000,gercek,scrape_edilmis
+40882432,arabam.com,2015,Peugeot,301,240000,Dizel,Manuel,480000,gercek,scrape_edilmis
+39739356,arabam.com,2009,Renault,Symbol,160000,Benzin,Manuel,519999,gercek,scrape_edilmis
+40142312,arabam.com,2020,Fiat,Egea,125000,Dizel,Manuel,930000,gercek,scrape_edilmis
+40944282,arabam.com,2016,Seat,Leon,155000,Dizel,Otomatik,1195000,gercek,scrape_edilmis
+40940315,arabam.com,2016,Renault,Clio,190000,Dizel,Manuel,760000,gercek,scrape_edilmis
+40939791,arabam.com,1998,Opel,Astra,308000,Benzin,Manuel,375000,gercek,scrape_edilmis
+40933370,arabam.com,2014,BMW,5 Serisi,335000,Dizel,Otomatik,1525000,gercek,scrape_edilmis
+40933284,arabam.com,2018,Chevrolet,Camaro,96000,Benzin,Otomatik,5075000,gercek,scrape_edilmis
+40932290,arabam.com,2021,Audi,A3,225000,Benzin,Otomatik,1775000,gercek,scrape_edilmis
+40725644,arabam.com,2012,Fiat,Linea,242000,Dizel,Manuel,468000,gercek,scrape_edilmis
+40713482,arabam.com,2015,Toyota,Corolla,170000,Benzin,Manuel,1175000,gercek,scrape_edilmis
+40710064,arabam.com,2014,Opel,Corsa,146000,Benzin,Manuel,670000,gercek,scrape_edilmis
+40708584,arabam.com,2004,Renault,Clio,195000,Benzin,Manuel,410000,gercek,scrape_edilmis
+40702389,arabam.com,2018,BMW,1 Serisi,127000,Dizel,Otomatik,1410000,gercek,scrape_edilmis
+40628057,arabam.com,2012,Hyundai,i20,185000,Benzin,Otomatik,765000,gercek,scrape_edilmis
+40628046,arabam.com,2010,Ford,Fiesta,110000,Benzin,Otomatik,735000,gercek,scrape_edilmis
+40618354,arabam.com,2010,Kia,Ceed,225000,Dizel,Otomatik,728000,gercek,scrape_edilmis
+40439080,arabam.com,2016,Volkswagen,Passat,99000,Benzin,Manuel,1730000,gercek,scrape_edilmis
+40149118,arabam.com,2014,Volkswagen,Passat,223000,Dizel,Otomatik,1228750,gercek,scrape_edilmis
+40147702,arabam.com,2014,Toyota,Corolla,121000,Dizel,Otomatik,1255000,gercek,scrape_edilmis
+40146237,arabam.com,2021,Peugeot,208,117000,Benzin,Otomatik,1145000,gercek,scrape_edilmis
+39692112,arabam.com,2011,Suzuki,SX4,145000,Benzin,Otomatik,782500,gercek,scrape_edilmis
+39517361,arabam.com,2010,Ford,Fiesta,373000,Dizel,Manuel,455000,gercek,scrape_edilmis
+39324816,arabam.com,2012,Hyundai,Accent Blue,220000,Dizel,Manuel,639000,gercek,scrape_edilmis
+39320485,arabam.com,2014,BMW,5 Serisi,292000,Dizel,Otomatik,1750000,gercek,scrape_edilmis
+39284079,arabam.com,2008,Fiat,Albea,192700,Benzin,Manuel,345000,gercek,scrape_edilmis
+39247810,arabam.com,2018,Opel,Corsa,112000,Benzin,Otomatik,1065000,gercek,scrape_edilmis
+39013704,arabam.com,2017,Volkswagen,Golf,129600,Benzin,Manuel,1099000,gercek,scrape_edilmis
+38862633,arabam.com,2014,Volkswagen,Polo,199999,Dizel,Manuel,522500,gercek,scrape_edilmis
+38471532,arabam.com,2025,Skoda,SuperB,16500,Hibrit,Otomatik,3430000,gercek,scrape_edilmis
+38462144,arabam.com,2012,Audi,A5,225000,Dizel,Otomatik,1595000,gercek,scrape_edilmis
+1305468499,sahibinden.com,2012,Mini,Cooper,176000,Benzin,Otomatik,795000,gercek,scrape_edilmis
+1318776599,sahibinden.com,1992,Tofaş,Şahin,36000,Benzin,Manuel,185000,gercek,scrape_edilmis
+1322441345,sahibinden.com,2025,Volkswagen,Passat Variant,6001,Hibrit,Otomatik,2650000,gercek,scrape_edilmis
+1322444497,sahibinden.com,2013,Volkswagen,Golf,233000,Dizel,Otomatik,1130000,gercek,scrape_edilmis
+1322445181,sahibinden.com,2011,DS Automobiles,DS 3,92000,Benzin,Otomatik,650000,gercek,scrape_edilmis
+1322442653,sahibinden.com,2013,BMW,5 Serisi,275000,Dizel,Otomatik,1495000,gercek,scrape_edilmis
+1322443836,sahibinden.com,2003,Fiat,Palio,255000,Benzin,Manuel,267000,gercek,scrape_edilmis
+1322440903,sahibinden.com,2018,Mercedes-Benz,C Serisi,120000,Dizel,Otomatik,2780000,gercek,scrape_edilmis
+1321494015,sahibinden.com,2023,Mercedes-Benz,C Serisi,37950,Hibrit,Otomatik,4195000,gercek,scrape_edilmis
+1321906044,sahibinden.com,2017,BMW,5 Serisi,181000,Benzin,Otomatik,2585000,gercek,scrape_edilmis
+1321132988,sahibinden.com,2023,Mercedes-Benz,C Serisi,39750,Hibrit,Otomatik,4075000,gercek,scrape_edilmis
+1322322571,sahibinden.com,2017,Peugeot,301,275000,Dizel,Manuel,650000,gercek,scrape_edilmis
+1322075392,sahibinden.com,2006,Hyundai,Getz,250100,Dizel,Manuel,420000,gercek,scrape_edilmis
+1316559321,sahibinden.com,2016,Seat,Leon,194000,Dizel,Otomatik,1050000,gercek,scrape_edilmis
+1316890281,sahibinden.com,2023,Tesla,Model Y,58000,Elektrik,Otomatik,2420000,gercek,scrape_edilmis
+1322437271,sahibinden.com,2006,Fiat,Palio,367330,Dizel,Manuel,365000,gercek,scrape_edilmis
+1321209262,sahibinden.com,2011,Volkswagen,Golf,195350,Dizel,Manuel,875000,gercek,scrape_edilmis
+1322436216,sahibinden.com,2015,Mercedes-Benz,C Serisi,170000,Dizel,Otomatik,1730000,gercek,scrape_edilmis
+1321409356,sahibinden.com,2019,Renault,Megane,185869,Dizel,Otomatik,1219000,gercek,scrape_edilmis
+1322432106,sahibinden.com,2003,Opel,Corsa,355000,Dizel,Manuel,325000,gercek,scrape_edilmis
+1316676677,sahibinden.com,2015,Volkswagen,VW CC 1.4 TSI,167000,Benzin,Otomatik,1320000,gercek,scrape_edilmis
+1322433869,sahibinden.com,2020,Fiat,Egea,178000,Benzin,Manuel,759000,gercek,scrape_edilmis
+1322435371,sahibinden.com,2023,Audi,A3,76000,Hibrit,Otomatik,2310000,gercek,scrape_edilmis
+1322430343,sahibinden.com,2022,BMW,3 Serisi,99000,Benzin,Otomatik,3270000,gercek,scrape_edilmis
+1322409025,sahibinden.com,2021,Toyota,Corolla,71000,Benzin,Otomatik,1280000,gercek,scrape_edilmis
+1317914393,sahibinden.com,2016,Hyundai,i20,153000,Dizel,Manuel,550000,gercek,scrape_edilmis
+1320216131,sahibinden.com,2004,Fiat,Stilo,333000,Benzin,Manuel,215000,gercek,scrape_edilmis
+1322422627,sahibinden.com,2018,Mercedes-Benz,C Serisi,95000,Hibrit,Otomatik,2850000,gercek,scrape_edilmis
+1315572527,sahibinden.com,2014,Hyundai,i30,181000,Dizel,Otomatik,1120000,gercek,scrape_edilmis
+1322423334,sahibinden.com,2006,Renault,Clio,286000,Dizel,Manuel,289999,gercek,scrape_edilmis
+1318454781,sahibinden.com,2020,Ford,Focus,163000,Benzin,Manuel,1080000,gercek,scrape_edilmis
+1290246447,sahibinden.com,2023,Fiat,Egea,100000,Dizel,Manuel,985000,gercek,scrape_edilmis
+1322417947,sahibinden.com,2015,Skoda,Superb,160250,Dizel,Otomatik,1260000,gercek,scrape_edilmis
+1322414020,sahibinden.com,2019,Ford,Focus,94000,Dizel,Otomatik,1360000,gercek,scrape_edilmis
+1322413794,sahibinden.com,2008,Nissan,Micra,203000,Benzin,Otomatik,550000,gercek,scrape_edilmis
+1322412168,sahibinden.com,2013,BMW,3 Serisi,244930,Benzin,Otomatik,1099999,gercek,scrape_edilmis
+1322417030,sahibinden.com,1999,Skoda,Felicia,174000,Benzin,Manuel,205000,gercek,scrape_edilmis
+1322412000,sahibinden.com,2023,Mercedes-Benz,E Serisi E 200 d,52800,Dizel,Otomatik,4850000,gercek,scrape_edilmis
+1322410155,sahibinden.com,2024,Hyundai,i20,24900,Benzin,Otomatik,1419000,gercek,scrape_edilmis
+1305790278,sahibinden.com,2016,Mercedes-Benz,C Serisi,170000,Dizel,Otomatik,1950000,gercek,scrape_edilmis
+1322411052,sahibinden.com,2021,BMW,3 Serisi,148000,Benzin,Otomatik,2695000,gercek,scrape_edilmis
+1322410753,sahibinden.com,2013,Ford,Focus,315000,Dizel,Manuel,590000,gercek,scrape_edilmis
+1322409693,sahibinden.com,2011,Renault,Fluence,241000,Dizel,Manuel,590000,gercek,scrape_edilmis
+1322407188,sahibinden.com,2017,Volkswagen,Golf,357000,Dizel,Manuel,915000,gercek,scrape_edilmis
+1322332422,sahibinden.com,2015,Seat,Leon,237000,Dizel,Otomatik,895000,gercek,scrape_edilmis
+1310475583,sahibinden.com,2011,Volkswagen,Jetta,198500,Dizel,Otomatik,785000,gercek,scrape_edilmis
+1322403717,sahibinden.com,2014,Volkswagen,Jetta,201000,Dizel,Otomatik,965000,gercek,scrape_edilmis
+1321094133,sahibinden.com,2022,BMW,3 Serisi,68700,Benzin,Otomatik,3990000,gercek,scrape_edilmis
+1322398097,sahibinden.com,2016,Renault,Clio,212000,Dizel,Manuel,649000,gercek,scrape_edilmis
+1322389999,sahibinden.com,2025,Tesla,Model Y,6001,Elektrik,Otomatik,3025000,gercek,scrape_edilmis
+1315202101,sahibinden.com,2024,Fiat,Egea,25000,Benzin,Manuel,1240000,gercek,scrape_edilmis
+1322388628,sahibinden.com,2010,Toyota,Auris,198000,Dizel,Manuel,694750,gercek,scrape_edilmis
+1322042708,sahibinden.com,2024,Renault,Clio,33000,Benzin,Otomatik,1485000,gercek,scrape_edilmis
+1311250405,sahibinden.com,1994,Tofaş,Şahin,99000,Benzin,Manuel,195000,gercek,scrape_edilmis
+1321667256,sahibinden.com,2021,Mercedes-Benz,CLA,104000,Benzin,Otomatik,3015000,gercek,scrape_edilmis
+1321600155,sahibinden.com,2016,Ford,Focus,222000,Dizel,Otomatik,1035000,gercek,scrape_edilmis
+1322384943,sahibinden.com,2022,BMW,4 Serisi,78000,Benzin,Otomatik,4025000,gercek,scrape_edilmis
+1322365422,sahibinden.com,2004,Renault,Clio,219950,Benzin,Manuel,353000,gercek,scrape_edilmis
+1322374261,sahibinden.com,2023,Audi,A6,62000,Benzin,Otomatik,5350000,gercek,scrape_edilmis
+1321189412,sahibinden.com,2016,Volkswagen,Polo,129000,Benzin,Manuel,959000,gercek,scrape_edilmis
+1322376146,sahibinden.com,2016,BMW,3 Serisi,92000,Benzin,Otomatik,1935000,gercek,scrape_edilmis
+1322375864,sahibinden.com,2013,Renault,Clio,208000,Dizel,Manuel,714000,gercek,scrape_edilmis
+1322374661,sahibinden.com,2016,Audi,A4,233000,Dizel,Otomatik,1550000,gercek,scrape_edilmis
+1322372847,sahibinden.com,2018,Fiat,Egea,157000,Dizel,Manuel,819900,gercek,scrape_edilmis
+1312743216,sahibinden.com,2015,Opel,Astra,178000,Benzin,Otomatik,795000,gercek,scrape_edilmis
+1316902705,sahibinden.com,2024,Fiat,Egea,72000,Benzin,Manuel,947500,gercek,scrape_edilmis
+1321479489,sahibinden.com,2003,Volkswagen,Bora,259000,Benzin,Manuel,456000,gercek,scrape_edilmis
+1322336082,sahibinden.com,2012,Mercedes-Benz,C Serisi,387000,Benzin,Otomatik,1050000,gercek,scrape_edilmis
+1322337772,sahibinden.com,2014,Mercedes-Benz,C Serisi,173000,Benzin,Otomatik,2095000,gercek,scrape_edilmis
+1322329904,sahibinden.com,2021,Honda,Civic,64300,Benzin,Otomatik,1815000,gercek,scrape_edilmis
+1316142183,sahibinden.com,2010,BMW,3 Serisi,242500,Benzin,Otomatik,1630000,gercek,scrape_edilmis
+1289456548,sahibinden.com,2023,BMW,5 Serisi 520d xDrive,91000,Hibrit,Otomatik,5730000,gercek,scrape_edilmis
+1261763194,sahibinden.com,2014,Honda,Civic,255000,Benzin,Manuel,640000,gercek,scrape_edilmis
+1322330589,sahibinden.com,2019,Mercedes-Benz,CLA,94000,Benzin,Otomatik,2870000,gercek,scrape_edilmis
+1322324025,sahibinden.com,2016,Volkswagen,Passat,255000,Dizel,Otomatik,1265000,gercek,scrape_edilmis
+1322077736,sahibinden.com,1991,Toyota,Corolla,97000,Benzin,Manuel,345000,gercek,scrape_edilmis
+1322323481,sahibinden.com,1988,Renault,R 9,350000,Benzin,Manuel,125000,gercek,scrape_edilmis
+1322326773,sahibinden.com,2023,Renault,Megane,83000,Benzin,Otomatik,1235000,gercek,scrape_edilmis
+1322321545,sahibinden.com,2021,Renault,Clio,149000,Benzin,Otomatik,975000,gercek,scrape_edilmis
+1322322791,sahibinden.com,2017,Renault,Megane,179850,Dizel,Otomatik,1395000,gercek,scrape_edilmis
+1316876076,sahibinden.com,2017,Skoda,Superb,155000,Dizel,Otomatik,1355000,gercek,scrape_edilmis
+1322271975,sahibinden.com,2016,Audi,A3,165000,Benzin,Otomatik,1375000,gercek,scrape_edilmis
+1321417728,sahibinden.com,2012,Citroen,C4,225000,Dizel,Otomatik,695000,gercek,scrape_edilmis
+1322073465,sahibinden.com,2016,BMW,5 Serisi,215000,Benzin,Otomatik,1649999,gercek,scrape_edilmis
+1322313323,sahibinden.com,2006,Volkswagen,Jetta,261000,Benzin,Manuel,619000,gercek,scrape_edilmis
+1317004019,sahibinden.com,2022,BMW,3 Serisi,126500,Benzin,Otomatik,2600000,gercek,scrape_edilmis
+1322207855,sahibinden.com,2025,Tesla,Model Y,21120,Elektrik,Otomatik,3200000,gercek,scrape_edilmis
+1322309129,sahibinden.com,2024,Citroen,C3 1.2 PureTech,11000,Benzin,Otomatik,1285000,gercek,scrape_edilmis
+1322309564,sahibinden.com,2016,BMW,1 Serisi,186000,Dizel,Otomatik,1268000,gercek,scrape_edilmis
+1322305747,sahibinden.com,2023,Fiat,Egea,23000,Benzin,Manuel,1050000,gercek,scrape_edilmis
+1309528187,sahibinden.com,2021,Honda,City,90000,Benzin,Otomatik,1305000,gercek,scrape_edilmis
+1319131526,sahibinden.com,2024,Skoda,Superb,51500,Hibrit,Otomatik,3015000,gercek,scrape_edilmis
+1322305205,sahibinden.com,2025,BMW,i Serisi i5,6002,Elektrik,Otomatik,6180000,gercek,scrape_edilmis
+1319773918,sahibinden.com,1998,Mercedes-Benz,C Serisi,196000,Benzin,Otomatik,1265000,gercek,scrape_edilmis
+1322304477,sahibinden.com,2025,Renault,Megane,23850,Benzin,Otomatik,2020000,gercek,scrape_edilmis
+1313168955,sahibinden.com,2025,Volkswagen,Golf,33450,Hibrit,Otomatik,2345000,gercek,scrape_edilmis
+1322304506,sahibinden.com,2021,Renault,Megane,114000,Dizel,Otomatik,1430000,gercek,scrape_edilmis
+1312937491,sahibinden.com,2015,Honda,Civic,220895,Benzin,Manuel,965000,gercek,scrape_edilmis
+1322303492,sahibinden.com,2016,Volkswagen,Passat,173000,Dizel,Otomatik,1785000,gercek,scrape_edilmis
+1322301477,sahibinden.com,2014,Seat,Leon,220000,Benzin,Otomatik,1050000,gercek,scrape_edilmis
+1322093377,sahibinden.com,2022,Toyota,Corolla,78000,Benzin,Otomatik,1449000,gercek,scrape_edilmis
+1318976205,sahibinden.com,1998,Renault,Megane,422000,Benzin,Manuel,275000,gercek,scrape_edilmis
+1322296976,sahibinden.com,2020,Honda,Civic,65300,Benzin,Otomatik,1870000,gercek,scrape_edilmis
+1322222301,sahibinden.com,2015,Mercedes-Benz,CLA,175000,Dizel,Otomatik,1659000,gercek,scrape_edilmis
+1322268937,sahibinden.com,2014,Volkswagen,Golf,164500,Dizel,Otomatik,1415000,gercek,scrape_edilmis
+1322287874,sahibinden.com,2005,Renault,Megane,195000,Dizel,Manuel,489500,gercek,scrape_edilmis
+1322288024,sahibinden.com,2015,Seat,Leon,187000,Benzin,Manuel,1075000,gercek,scrape_edilmis
+1322284506,sahibinden.com,2016,BMW,1 Serisi,160000,Benzin,Otomatik,1265000,gercek,scrape_edilmis
+1322034179,sahibinden.com,2011,Ford,Fiesta,239000,Dizel,Manuel,620000,gercek,scrape_edilmis
+1322281268,sahibinden.com,2018,Toyota,Corolla,255000,Benzin,Otomatik,1160000,gercek,scrape_edilmis
+1290871873,sahibinden.com,2010,Volkswagen,Polo,282000,Dizel,Manuel,747000,gercek,scrape_edilmis
+1315455718,sahibinden.com,2012,Skoda,Superb,308000,Dizel,Manuel,800000,gercek,scrape_edilmis
+1316740294,sahibinden.com,2017,Mercedes-Benz,C Serisi,233000,Dizel,Otomatik,1600000,gercek,scrape_edilmis
+1316880871,sahibinden.com,2015,Opel,Corsa,100000,Dizel,Manuel,875000,gercek,scrape_edilmis
+1322256886,sahibinden.com,2008,Renault,Megane,281000,Dizel,Manuel,497000,gercek,scrape_edilmis
+1316940246,sahibinden.com,2016,Hyundai,Accent Blue,226000,Dizel,Otomatik,684000,gercek,scrape_edilmis
+1322271773,sahibinden.com,2023,Mercedes-Benz,CLA,55000,Benzin,Otomatik,3370000,gercek,scrape_edilmis
+1322263743,sahibinden.com,2007,Opel,Astra,401500,Benzin,Manuel,390000,gercek,scrape_edilmis
+1316983295,sahibinden.com,2008,Toyota,Auris,244000,Dizel,Manuel,565000,gercek,scrape_edilmis
+1322214991,sahibinden.com,2013,Volkswagen,Golf,233000,Dizel,Otomatik,975000,gercek,scrape_edilmis
+1322262535,sahibinden.com,2020,Dacia,Sandero,97000,Benzin,Manuel,580000,gercek,scrape_edilmis
+1322260516,sahibinden.com,2015,Seat,Leon,212000,Benzin,Otomatik,1109000,gercek,scrape_edilmis
+1322257696,sahibinden.com,2013,Renault,Fluence,278000,Dizel,Manuel,630000,gercek,scrape_edilmis
+1322259526,sahibinden.com,2023,Fiat,Egea,28000,Dizel,Otomatik,1174000,gercek,scrape_edilmis
+1313864061,sahibinden.com,2019,Volkswagen,Passat,150000,Dizel,Otomatik,1700000,gercek,scrape_edilmis
+1316287581,sahibinden.com,2017,Renault,Megane,202000,Dizel,Otomatik,1150000,gercek,scrape_edilmis
+1322255332,sahibinden.com,2010,Chevrolet,Cruze,192000,Benzin,Manuel,465000,gercek,scrape_edilmis
+1322249025,sahibinden.com,2011,Ford,Focus,225000,Dizel,Manuel,515000,gercek,scrape_edilmis
+1322250005,sahibinden.com,2012,Renault,Clio,171000,Benzin,Otomatik,705000,gercek,scrape_edilmis
+1317184428,sahibinden.com,2020,Renault,Clio,140000,Benzin,Manuel,950000,gercek,scrape_edilmis
+1322239524,sahibinden.com,2004,Renault,Megane,268000,Benzin,Otomatik,421500,gercek,scrape_edilmis
+1322244846,sahibinden.com,2007,Hyundai,Getz,370000,Benzin,Otomatik,459000,gercek,scrape_edilmis
+1321223602,sahibinden.com,2019,Toyota,Corolla,87000,Benzin,Otomatik,1319000,gercek,scrape_edilmis
+1322241274,sahibinden.com,2021,Toyota,Corolla,182500,Hibrit,Otomatik,1265000,gercek,scrape_edilmis
+1322240703,sahibinden.com,2012,Citroen,C4,229000,Dizel,Otomatik,669000,gercek,scrape_edilmis
+1322235803,sahibinden.com,2011,Ford,Focus,207000,Dizel,Manuel,560000,gercek,scrape_edilmis
+1322236128,sahibinden.com,2025,Tesla,Model Y,6001,Elektrik,Otomatik,3150000,gercek,scrape_edilmis
+1322230231,sahibinden.com,2011,BMW,5 Serisi,367500,Dizel,Otomatik,1365000,gercek,scrape_edilmis
+1322225934,sahibinden.com,2021,Seat,Ibiza 1.0 EcoTSI,11360,Benzin,Otomatik,1290000,gercek,scrape_edilmis
+1322231652,sahibinden.com,2014,Mercedes-Benz,C Serisi,153000,Benzin,Otomatik,2090000,gercek,scrape_edilmis
+1318548312,sahibinden.com,2015,BMW,3 Serisi,170000,Benzin,Otomatik,1950000,gercek,scrape_edilmis
+1321646106,sahibinden.com,2022,Renault,Megane,74000,Dizel,Otomatik,1420000,gercek,scrape_edilmis
+1322222997,sahibinden.com,2008,Ford,Focus,172000,Dizel,Manuel,649900,gercek,scrape_edilmis
+1322091355,sahibinden.com,2019,Citroen,C3 1.2 PureTech,163000,Benzin,Otomatik,840000,gercek,scrape_edilmis
+1322218787,sahibinden.com,2015,Volkswagen,Passat,276500,Dizel,Otomatik,1565000,gercek,scrape_edilmis
+1322217232,sahibinden.com,2017,Seat,Ibiza 1.0,225000,Benzin,Manuel,698000,gercek,scrape_edilmis
+1322221665,sahibinden.com,2022,Mercedes-Benz,C Serisi,56500,Hibrit,Otomatik,4050000,gercek,scrape_edilmis
+1322221612,sahibinden.com,2012,Audi,A6,247000,Dizel,Otomatik,1870000,gercek,scrape_edilmis
+1322086040,sahibinden.com,2006,Peugeot,407,317000,Dizel,Manuel,250000,gercek,scrape_edilmis
+1322067168,sahibinden.com,2020,Audi,A6,65000,Dizel,Otomatik,5175750,gercek,scrape_edilmis
+1322216530,sahibinden.com,2013,Mercedes-Benz,E Serisi,309500,Dizel,Otomatik,2350000,gercek,scrape_edilmis
+1315159058,sahibinden.com,2014,Ford,Focus,152000,Dizel,Manuel,1095000,gercek,scrape_edilmis
+1321882425,sahibinden.com,2021,Mercedes-Benz,C Serisi,119000,Dizel,Otomatik,2850000,gercek,scrape_edilmis
+1321629147,sahibinden.com,2023,Renault,Clio,49000,Benzin,Manuel,889000,gercek,scrape_edilmis
+1322202602,sahibinden.com,2019,BMW,3 Serisi,189000,Benzin,Otomatik,2225000,gercek,scrape_edilmis
+1322206496,sahibinden.com,2013,Ford,Focus,81000,Dizel,Manuel,977500,gercek,scrape_edilmis
+1322200011,sahibinden.com,2015,Opel,Corsa,114000,Benzin,Manuel,679500,gercek,scrape_edilmis
+1322201617,sahibinden.com,2015,Volkswagen,Polo,240000,Dizel,Manuel,680000,gercek,scrape_edilmis
+1322202229,sahibinden.com,2012,BMW,1 Serisi,121000,Benzin,Otomatik,1245000,gercek,scrape_edilmis
+1322195081,sahibinden.com,2025,Ford,Focus,19000,Dizel,Otomatik,1870000,gercek,scrape_edilmis
+1322188397,sahibinden.com,2009,Ford,Fiesta,117350,Benzin,Otomatik,835000,gercek,scrape_edilmis
+1322191424,sahibinden.com,2013,Audi,A3,249000,Dizel,Otomatik,847000,gercek,scrape_edilmis
+1322180024,sahibinden.com,2016,BMW,1 Serisi,235000,Dizel,Otomatik,955000,gercek,scrape_edilmis
+1322188733,sahibinden.com,2000,Nissan,Micra,264800,Benzin,Otomatik,325000,gercek,scrape_edilmis
+1322185095,sahibinden.com,1996,Ford,Escort,210000,Benzin,Manuel,195000,gercek,scrape_edilmis
+1322174688,sahibinden.com,1993,Opel,Vectra,386583,Benzin,Manuel,295000,gercek,scrape_edilmis
+1322162259,sahibinden.com,2011,Renault,Clio,248000,Dizel,Manuel,530000,gercek,scrape_edilmis
+1322182627,sahibinden.com,2020,Skoda,Superb,140000,Dizel,Otomatik,1550000,gercek,scrape_edilmis
+1322139317,sahibinden.com,2019,Skoda,Octavia,152000,Dizel,Otomatik,1545000,gercek,scrape_edilmis
+1322181901,sahibinden.com,2008,Toyota,Auris,146000,Benzin,Otomatik,790000,gercek,scrape_edilmis
+1322148926,sahibinden.com,2021,Volvo,S90,103000,Dizel,Otomatik,3875000,gercek,scrape_edilmis
+1313027183,sahibinden.com,2011,Ford,Mondeo,308500,Dizel,Otomatik,620000,gercek,scrape_edilmis
+1298026975,sahibinden.com,2024,Renault,Clio,30000,Benzin,Otomatik,1390000,gercek,scrape_edilmis
+1322174772,sahibinden.com,2003,Ford,Focus,224000,Benzin,Manuel,470000,gercek,scrape_edilmis
+1320687208,sahibinden.com,2016,BMW,3 Serisi,159000,Benzin,Otomatik,1745000,gercek,scrape_edilmis
+1286977376,sahibinden.com,2018,Mercedes-Benz,C Serisi,175000,Dizel,Otomatik,2150000,gercek,scrape_edilmis
+1322166887,sahibinden.com,2016,Volkswagen,Passat,300000,Dizel,Otomatik,1345000,gercek,scrape_edilmis
+1304704245,sahibinden.com,2025,Opel,Corsa,14000,Benzin,Otomatik,999000,gercek,scrape_edilmis
+1322164700,sahibinden.com,2023,Mercedes-Benz,A Serisi,33571,Hibrit,Otomatik,2850000,gercek,scrape_edilmis
+1322166768,sahibinden.com,2004,Volkswagen,Polo,292000,Dizel,Manuel,250000,gercek,scrape_edilmis
+1313035486,sahibinden.com,2015,Renault,Symbol,159200,Dizel,Manuel,705000,gercek,scrape_edilmis
+1322163294,sahibinden.com,2014,Mercedes-Benz,C Serisi,224000,Benzin,Otomatik,1875000,gercek,scrape_edilmis
+1322154573,sahibinden.com,2017,Volkswagen,Passat,175000,Benzin,Otomatik,1665000,gercek,scrape_edilmis
+1320738001,sahibinden.com,2016,Opel,Insignia,147903,Dizel,Otomatik,1125000,gercek,scrape_edilmis
+1315379146,sahibinden.com,2007,Honda,Civic,298350,Benzin,Otomatik,739000,gercek,scrape_edilmis
+1322150210,sahibinden.com,2012,Ford,Focus,185000,Dizel,Manuel,917000,gercek,scrape_edilmis
+1322144536,sahibinden.com,2016,Opel,Astra,86000,Benzin,Otomatik,1385000,gercek,scrape_edilmis
+1322144227,sahibinden.com,2012,Maserati,GranTurismo,115000,Benzin,Otomatik,6100000,gercek,scrape_edilmis
+1322141997,sahibinden.com,2012,BMW,3 Serisi,325000,Benzin,Otomatik,1189000,gercek,scrape_edilmis
+1322142601,sahibinden.com,2021,Opel,Insignia,59000,Dizel,Otomatik,1390000,gercek,scrape_edilmis
+1322139676,sahibinden.com,2004,Renault,Clio,242000,Benzin,Manuel,368000,gercek,scrape_edilmis
+1321879948,sahibinden.com,2016,Audi,A6,257000,Dizel,Otomatik,2430000,gercek,scrape_edilmis
+1315415530,sahibinden.com,2020,Volkswagen,Golf,65000,Benzin,Otomatik,1725000,gercek,scrape_edilmis
+1322135673,sahibinden.com,2006,Ford,Focus,121000,Benzin,Manuel,755750,gercek,scrape_edilmis
+1305237545,sahibinden.com,2024,Audi,A3,38000,Benzin,Otomatik,2420000,gercek,scrape_edilmis
+1321125629,sahibinden.com,2006,BMW,3 Serisi,244000,Benzin,Manuel,820000,gercek,scrape_edilmis
+1322135579,sahibinden.com,2014,BMW,5 Serisi,299000,Benzin,Otomatik,1410000,gercek,scrape_edilmis
+1322130006,sahibinden.com,2023,Fiat,Egea,77000,Dizel,Manuel,1120000,gercek,scrape_edilmis
+1322074160,sahibinden.com,2025,Tesla,Model Y,34000,Elektrik,Otomatik,2690000,gercek,scrape_edilmis
+1319983985,sahibinden.com,2025,Fiat,Egea,87900,Dizel,Manuel,1160000,gercek,scrape_edilmis
+1322130189,sahibinden.com,2012,Fiat,Punto,195000,Benzin,Otomatik,630000,gercek,scrape_edilmis
+1322127472,sahibinden.com,2012,Hyundai,Accent Era,930000,Benzin,Manuel,375000,gercek,scrape_edilmis
+1322120519,sahibinden.com,2016,Audi,A6,213000,Dizel,Otomatik,2700000,gercek,scrape_edilmis
+1322118710,sahibinden.com,2006,Volkswagen,Passat,206000,Benzin,Otomatik,750000,gercek,scrape_edilmis
+1322118300,sahibinden.com,2016,Mercedes-Benz,E Serisi,207000,Benzin,Otomatik,2740000,gercek,scrape_edilmis
+1322118114,sahibinden.com,2019,Fiat,Egea,119700,Dizel,Otomatik,930000,gercek,scrape_edilmis
+1313582343,sahibinden.com,2024,Renault,Megane,21000,Benzin,Otomatik,1670000,gercek,scrape_edilmis
+1300224846,sahibinden.com,1994,Renault,R 9,395000,Benzin,Manuel,195000,gercek,scrape_edilmis
+1322114480,sahibinden.com,2016,Skoda,Octavia,117500,Dizel,Otomatik,1620000,gercek,scrape_edilmis
+1322112430,sahibinden.com,2017,BMW,3 Serisi,116000,Benzin,Otomatik,1885000,gercek,scrape_edilmis
+1322108190,sahibinden.com,2017,BMW,5 Serisi,160000,Benzin,Otomatik,2550000,gercek,scrape_edilmis
+1322107614,sahibinden.com,2010,Peugeot,308,165800,Dizel,Otomatik,670000,gercek,scrape_edilmis
+1316573812,sahibinden.com,2017,Peugeot,301,180000,Dizel,Manuel,694500,gercek,scrape_edilmis
+1322100226,sahibinden.com,2012,Ford,Fiesta,253000,Dizel,Manuel,468000,gercek,scrape_edilmis
+1321861754,sahibinden.com,2012,Renault,Fluence,205000,Benzin,Otomatik,499000,gercek,scrape_edilmis
+1322104910,sahibinden.com,2022,Volkswagen,Passat,223000,Benzin,Otomatik,2150000,gercek,scrape_edilmis
+1322101628,sahibinden.com,2022,Renault,Clio,48000,Benzin,Otomatik,1189000,gercek,scrape_edilmis
+1322092137,sahibinden.com,2020,Volkswagen,Passat,183000,Benzin,Otomatik,1900000,gercek,scrape_edilmis
+1298756548,sahibinden.com,2006,Fiat,Stilo,323000,Benzin,Manuel,279000,gercek,scrape_edilmis
+1322096978,sahibinden.com,2016,Volkswagen,Passat,153000,Dizel,Otomatik,1489000,gercek,scrape_edilmis
+1316214179,sahibinden.com,2014,Audi,A4,70000,Dizel,Otomatik,1865000,gercek,scrape_edilmis
+1321400976,sahibinden.com,2012,Audi,A4,264000,Dizel,Otomatik,1595000,gercek,scrape_edilmis
+1322086885,sahibinden.com,2015,Opel,Corsa,173700,Benzin,Otomatik,619900,gercek,scrape_edilmis
+1322089095,sahibinden.com,2016,Opel,Astra,213500,Dizel,Otomatik,865000,gercek,scrape_edilmis
+1322077933,sahibinden.com,2019,Volkswagen,Golf,94325,Benzin,Manuel,1185500,gercek,scrape_edilmis
+1322088240,sahibinden.com,2016,Seat,Leon,130000,Dizel,Otomatik,1380000,gercek,scrape_edilmis
+1316792332,sahibinden.com,2007,Mercedes-Benz,S Serisi,240000,Benzin,Otomatik,1750000,gercek,scrape_edilmis
+1322083279,sahibinden.com,2016,Toyota,Auris,160000,Benzin,Manuel,848750,gercek,scrape_edilmis
+1322079907,sahibinden.com,2017,Honda,Civic,113000,Benzin,Otomatik,1610000,gercek,scrape_edilmis
+1321783736,sahibinden.com,2011,Renault,Latitude,275000,Dizel,Manuel,690000,gercek,scrape_edilmis
+1322075999,sahibinden.com,2000,BMW,5 Serisi,338500,Benzin,Otomatik,560000,gercek,scrape_edilmis
+1322074112,sahibinden.com,2012,Volkswagen,VW CC 1.4 TSI,276000,Benzin,Otomatik,875000,gercek,scrape_edilmis
+1314461058,sahibinden.com,1995,Fiat,Tempra,309500,Benzin,Manuel,175000,gercek,scrape_edilmis
+1322072932,sahibinden.com,2014,BMW,3 Serisi,163000,Benzin,Otomatik,1660000,gercek,scrape_edilmis
+1322057365,sahibinden.com,2014,Volkswagen,Golf,68256,Benzin,Manuel,1125000,gercek,scrape_edilmis
+1302475374,sahibinden.com,2022,BMW,5 Serisi,45000,Benzin,Otomatik,4195900,gercek,scrape_edilmis
+1316017053,sahibinden.com,2015,Mercedes-Benz,B Serisi,140000,Benzin,Otomatik,1500000,gercek,scrape_edilmis
+1320385457,sahibinden.com,2020,Seat,Leon,83000,Benzin,Otomatik,1725000,gercek,scrape_edilmis
+1321873099,sahibinden.com,2025,Tesla,Model Y,42100,Elektrik,Otomatik,2770000,gercek,scrape_edilmis
+1322066579,sahibinden.com,2017,Hyundai,Accent Blue,235000,Dizel,Otomatik,835000,gercek,scrape_edilmis
+1322068715,sahibinden.com,2005,Ford,Focus,317000,Benzin,Manuel,430000,gercek,scrape_edilmis
+1312847391,sahibinden.com,2023,Fiat,Egea,72000,Dizel,Otomatik,1115000,gercek,scrape_edilmis
+1322064442,sahibinden.com,2012,Ford,Focus,156000,Benzin,Otomatik,925000,gercek,scrape_edilmis
+1322055487,sahibinden.com,2023,Renault,Clio,119000,Benzin,Otomatik,1034000,gercek,scrape_edilmis
+1322063810,sahibinden.com,2006,Peugeot,206,199000,Benzin,Otomatik,390000,gercek,scrape_edilmis
+1313351808,sahibinden.com,2014,Volkswagen,Golf,174000,Benzin,Manuel,1300000,gercek,scrape_edilmis
+1322059036,sahibinden.com,2012,Volkswagen,Jetta,313000,Dizel,Otomatik,689000,gercek,scrape_edilmis
+1322061714,sahibinden.com,2021,Toyota,Corolla,210000,Benzin,Otomatik,935000,gercek,scrape_edilmis
+1322058579,sahibinden.com,2017,Mercedes-Benz,E Serisi,135000,Benzin,Otomatik,3975000,gercek,scrape_edilmis
+1176671584,sahibinden.com,2023,Fiat,Egea,83000,Dizel,Manuel,1100000,gercek,scrape_edilmis
+1322058357,sahibinden.com,2012,Renault,Fluence,248000,Dizel,Otomatik,618500,gercek,scrape_edilmis
+1322057065,sahibinden.com,2009,Citroen,C5,195000,Dizel,Manuel,615000,gercek,scrape_edilmis
+1322057370,sahibinden.com,2008,Mercedes-Benz,S Serisi,259000,Dizel,Otomatik,3798000,gercek,scrape_edilmis
+1320727670,sahibinden.com,1993,Toyota,Corolla,257000,Benzin,Manuel,295000,gercek,scrape_edilmis
+1312089234,sahibinden.com,2008,BMW,3 Serisi,229300,Benzin,Manuel,700000,gercek,scrape_edilmis
+1322046680,sahibinden.com,2011,Ford,Focus,142000,Benzin,Otomatik,705000,gercek,scrape_edilmis
+1322048580,sahibinden.com,2009,Honda,Civic,301000,Benzin,Otomatik,775000,gercek,scrape_edilmis
+1322052533,sahibinden.com,2006,Opel,Astra,320000,Dizel,Manuel,410000,gercek,scrape_edilmis
+1321415047,sahibinden.com,2008,Honda,City,235000,Benzin,Otomatik,585000,gercek,scrape_edilmis
+1321857183,sahibinden.com,2015,BMW,4 Serisi,163000,Dizel,Otomatik,2690000,gercek,scrape_edilmis
+1322037211,sahibinden.com,2012,Citroen,C4,174700,Dizel,Otomatik,709900,gercek,scrape_edilmis
+1322044963,sahibinden.com,2019,Toyota,Corolla,165000,Hibrit,Otomatik,1265000,gercek,scrape_edilmis
+1322039802,sahibinden.com,2010,Volkswagen,Passat,226000,Benzin,Manuel,879000,gercek,scrape_edilmis
+1316414699,sahibinden.com,2025,Mercedes-Benz,C Serisi,6100,Hibrit,Otomatik,5350000,gercek,scrape_edilmis
+1261053939,sahibinden.com,2010,Opel,Astra,160000,Benzin,Manuel,545000,gercek,scrape_edilmis
+1322029749,sahibinden.com,2020,Renault,Megane,86750,Dizel,Otomatik,1359000,gercek,scrape_edilmis
+1322031544,sahibinden.com,2022,BMW,4 Serisi,89000,Benzin,Otomatik,3590000,gercek,scrape_edilmis
+1322031990,sahibinden.com,2012,Chevrolet,Cruze,222000,Benzin,Manuel,555000,gercek,scrape_edilmis
+1322031181,sahibinden.com,2015,Volkswagen,Passat,182000,Dizel,Otomatik,1365000,gercek,scrape_edilmis
+1321508769,sahibinden.com,2007,Nissan,Note,138000,Benzin,Otomatik,529500,gercek,scrape_edilmis
+1322022520,sahibinden.com,2005,Skoda,Fabia,327000,Dizel,Manuel,320000,gercek,scrape_edilmis
+1322024637,sahibinden.com,2006,BMW,3 Serisi,318000,Benzin,Manuel,595000,gercek,scrape_edilmis
+1322022937,sahibinden.com,2019,Renault,Megane,148000,Benzin,Manuel,1089000,gercek,scrape_edilmis
+1310772437,sahibinden.com,2023,Peugeot,508,48000,Dizel,Otomatik,1600000,gercek,scrape_edilmis
+1322017148,sahibinden.com,2003,BMW,5 Serisi,360000,Benzin,Otomatik,810000,gercek,scrape_edilmis
+1316460443,sahibinden.com,2024,Mercedes-Benz,E Serisi,31137,Hibrit,Otomatik,6550000,gercek,scrape_edilmis
+1316440798,sahibinden.com,2015,Peugeot,208 1.2 PureTech,119000,Benzin,Otomatik,700000,gercek,scrape_edilmis
+1320193054,sahibinden.com,2020,Mercedes-Benz,E Serisi E 200 d,125000,Dizel,Otomatik,4800000,gercek,scrape_edilmis
+1322003700,sahibinden.com,2011,Audi,A4,360250,Dizel,Otomatik,940000,gercek,scrape_edilmis
+1322009102,sahibinden.com,2020,BMW,3 Serisi,131000,Benzin,Otomatik,2650000,gercek,scrape_edilmis
+1321998534,sahibinden.com,2020,Fiat,Egea,185000,Dizel,Manuel,759000,gercek,scrape_edilmis
+1322003898,sahibinden.com,2025,Kia,Picanto,6001,Benzin,Otomatik,1295000,gercek,scrape_edilmis
+1322003300,sahibinden.com,2015,Volkswagen,Golf,233000,Benzin,Otomatik,1150000,gercek,scrape_edilmis
+1321999695,sahibinden.com,2016,Mercedes-Benz,CLA,190000,Benzin,Otomatik,1850000,gercek,scrape_edilmis
+1321404485,sahibinden.com,2021,Honda,Civic,136000,Benzin,Otomatik,1665000,gercek,scrape_edilmis
+1321975535,sahibinden.com,2017,Fiat,Egea,152000,Benzin,Manuel,625000,gercek,scrape_edilmis
+1321990029,sahibinden.com,2007,Citroen,C5,232000,Dizel,Manuel,550000,gercek,scrape_edilmis
+1269341789,sahibinden.com,2024,Renault,Clio,22000,Benzin,Otomatik,1295000,gercek,scrape_edilmis
+1321942826,sahibinden.com,2010,Renault,Fluence,122000,Benzin,Manuel,745000,gercek,scrape_edilmis
+1299235172,sahibinden.com,2016,Renault,Megane,77000,Benzin,Otomatik,2049000,gercek,scrape_edilmis
+1321976909,sahibinden.com,2022,Volkswagen,Passat,114000,Benzin,Otomatik,2315000,gercek,scrape_edilmis
+1316116732,sahibinden.com,2016,Volkswagen,Polo,122000,Dizel,Manuel,1074950,gercek,scrape_edilmis
+1306159709,sahibinden.com,2013,Mercedes-Benz,C Serisi,210000,Benzin,Otomatik,1150000,gercek,scrape_edilmis
+1321837244,sahibinden.com,2021,BMW,5 Serisi,85000,Benzin,Otomatik,3675000,gercek,scrape_edilmis
+1321966356,sahibinden.com,2006,Opel,Corsa,250000,Benzin,Manuel,400000,gercek,scrape_edilmis
+1321973540,sahibinden.com,2023,Renault,Clio,43500,Benzin,Manuel,935000,gercek,scrape_edilmis
+1321865862,sahibinden.com,2014,BMW,4 Serisi,167000,Dizel,Otomatik,1870000,gercek,scrape_edilmis
+1274655991,sahibinden.com,2021,Renault,Megane,181000,Benzin,Otomatik,1150000,gercek,scrape_edilmis
+1321963602,sahibinden.com,1997,Opel,Vectra,340000,Benzin,Manuel,325000,gercek,scrape_edilmis
+1321953722,sahibinden.com,2017,Renault,Megane,195000,Dizel,Otomatik,1315000,gercek,scrape_edilmis
+1321656998,sahibinden.com,2017,Opel,Astra,148000,Benzin,Manuel,675000,gercek,scrape_edilmis
+1321802140,sahibinden.com,2020,BMW,5 Serisi,113000,Benzin,Otomatik,3490000,gercek,scrape_edilmis
+1320613391,sahibinden.com,2015,Hyundai,i20,123000,Benzin,Otomatik,1065000,gercek,scrape_edilmis
+1321961316,sahibinden.com,2017,Honda,Civic,80500,Benzin,Otomatik,1575000,gercek,scrape_edilmis
+1321957665,sahibinden.com,2015,Fiat,Linea,41250,Dizel,Manuel,664999,gercek,scrape_edilmis
+1321955402,sahibinden.com,2023,Toyota,Corolla,10300,Benzin,Otomatik,1570000,gercek,scrape_edilmis
+1321630838,sahibinden.com,2013,Renault,Fluence,267500,Dizel,Otomatik,637500,gercek,scrape_edilmis
+1321946173,sahibinden.com,2016,Volkswagen,VW CC 1.4 TSI,185000,Benzin,Otomatik,1197500,gercek,scrape_edilmis
+1321950023,sahibinden.com,2013,BMW,3 Serisi,235000,Benzin,Otomatik,1450000,gercek,scrape_edilmis
+1321952194,sahibinden.com,2020,Ford,Focus,170000,Dizel,Otomatik,1349999,gercek,scrape_edilmis
+1321947166,sahibinden.com,2014,Seat,Leon,258000,Dizel,Otomatik,849500,gercek,scrape_edilmis
+1321947097,sahibinden.com,2022,Renault,Taliant,145000,Benzin,Otomatik,820000,gercek,scrape_edilmis
+1320785260,sahibinden.com,2020,Renault,Megane,172000,Dizel,Otomatik,1100000,gercek,scrape_edilmis
+1304765119,sahibinden.com,2000,Hyundai,Accent,268000,Benzin,Manuel,195000,gercek,scrape_edilmis
+1321934118,sahibinden.com,1998,Mercedes-Benz,E Serisi,212000,Benzin,Otomatik,1200000,gercek,scrape_edilmis
+1321937974,sahibinden.com,2025,BYD,Seal,16450,Elektrik,Otomatik,2220000,gercek,scrape_edilmis
+1321937765,sahibinden.com,2016,Skoda,Superb,250000,Dizel,Otomatik,1430000,gercek,scrape_edilmis
+1321879364,sahibinden.com,2004,Mercedes-Benz,E Serisi,150000,Dizel,Otomatik,1470000,gercek,scrape_edilmis
+1314200277,sahibinden.com,2010,Volkswagen,Jetta,294575,Benzin,Otomatik,625000,gercek,scrape_edilmis
+1321732266,sahibinden.com,2015,Volkswagen,Golf,120000,Benzin,Manuel,1165000,gercek,scrape_edilmis
+1315403831,sahibinden.com,1996,Renault,R 12,250000,Benzin,Manuel,174900,gercek,scrape_edilmis
+1299680950,sahibinden.com,2023,Volkswagen,Polo,6001,Benzin,Otomatik,1505000,gercek,scrape_edilmis
+1321921284,sahibinden.com,2011,Volkswagen,Golf,80000,Benzin,Otomatik,1085000,gercek,scrape_edilmis
+1321923264,sahibinden.com,2012,Ford,Focus,248000,Dizel,Manuel,758000,gercek,scrape_edilmis
+1321917598,sahibinden.com,2021,Toyota,Corolla,53800,Benzin,Otomatik,1475000,gercek,scrape_edilmis
+1304444115,sahibinden.com,2024,Ford,Focus,24000,Dizel,Otomatik,1779000,gercek,scrape_edilmis
+1308818255,sahibinden.com,2021,Mitsubishi,Space Star,61000,Benzin,Otomatik,649000,gercek,scrape_edilmis
+1321918640,sahibinden.com,2023,BMW,7 Serisi,35000,Dizel,Otomatik,12650000,gercek,scrape_edilmis
+1321917920,sahibinden.com,2015,BMW,1 Serisi,151000,Dizel,Otomatik,1255000,gercek,scrape_edilmis
+1321915697,sahibinden.com,2020,Honda,Civic 1.6i DTEC,140000,Dizel,Otomatik,1220000,gercek,scrape_edilmis
+1321888927,sahibinden.com,2024,Citroen,C4 1.2 PureTech,17000,Benzin,Otomatik,1440000,gercek,scrape_edilmis
+1321913492,sahibinden.com,2017,Volkswagen,Passat,275000,Dizel,Otomatik,1858000,gercek,scrape_edilmis
+1321346143,sahibinden.com,2023,Fiat,Egea,121000,Dizel,Manuel,839000,gercek,scrape_edilmis
+1315732797,sahibinden.com,2004,Fiat,Marea,330000,Benzin,Manuel,265000,gercek,scrape_edilmis
+1321840869,sahibinden.com,2025,Opel,Corsa,6005,Benzin,Otomatik,1579900,gercek,scrape_edilmis
+1321450549,sahibinden.com,2004,Chevrolet,Lacetti,165000,Benzin,Manuel,348000,gercek,scrape_edilmis
+1318530354,sahibinden.com,2015,Fiat,Linea,281000,Dizel,Manuel,500000,gercek,scrape_edilmis
+1318172472,sahibinden.com,2023,Renault,Clio,61500,Benzin,Manuel,1199000,gercek,scrape_edilmis
+1320742275,sahibinden.com,2014,Volkswagen,Jetta,238000,Dizel,Otomatik,1125000,gercek,scrape_edilmis
+1321901510,sahibinden.com,2014,Fiat,500 Ailesi,225000,Dizel,Otomatik,705000,gercek,scrape_edilmis
+1321900396,sahibinden.com,2013,Renault,Fluence,265000,Dizel,Otomatik,675000,gercek,scrape_edilmis
+1321899475,sahibinden.com,2009,Hyundai,i30,75800,Benzin,Manuel,747000,gercek,scrape_edilmis
+1321870695,sahibinden.com,2013,Volkswagen,Passat,306000,Dizel,Manuel,975000,gercek,scrape_edilmis
+1321892845,sahibinden.com,2010,Ford,Fiesta,153000,Dizel,Manuel,785400,gercek,scrape_edilmis
+1321897843,sahibinden.com,1998,Volkswagen,Polo,250000,Benzin,Manuel,235000,gercek,scrape_edilmis
+1319192462,sahibinden.com,2007,Hyundai,Getz,307120,Benzin,Manuel,330000,gercek,scrape_edilmis
+1321895932,sahibinden.com,2020,Audi,A6,130000,Dizel,Otomatik,4425000,gercek,scrape_edilmis
+1321822232,sahibinden.com,2014,Volkswagen,Golf,160000,Dizel,Otomatik,1470000,gercek,scrape_edilmis
+1321884111,sahibinden.com,2020,Opel,Corsa,140000,Dizel,Manuel,785000,gercek,scrape_edilmis
+1321879721,sahibinden.com,2020,Audi,A3,128000,Benzin,Otomatik,1890000,gercek,scrape_edilmis
+1321872397,sahibinden.com,2003,Volkswagen,Golf,202850,Dizel,Manuel,800000,gercek,scrape_edilmis
+1298772536,sahibinden.com,2016,Mercedes-Benz,C Serisi,170000,Dizel,Otomatik,2350000,gercek,scrape_edilmis
+1321876795,sahibinden.com,2023,Honda,Civic,40000,Benzin,Otomatik,2050000,gercek,scrape_edilmis
+1286088348,sahibinden.com,2014,BMW,5 Serisi,245800,Dizel,Otomatik,1645000,gercek,scrape_edilmis
+1321869061,sahibinden.com,2012,BMW,5 Serisi,312000,Dizel,Otomatik,1680000,gercek,scrape_edilmis
+1321877438,sahibinden.com,2016,Renault,Talisman,249000,Dizel,Otomatik,1000000,gercek,scrape_edilmis
+1321877531,sahibinden.com,2020,Porsche,Taycan Elektrik,105000,Elektrik,Otomatik,7080000,gercek,scrape_edilmis
+1321871565,sahibinden.com,2006,Renault,Megane,355000,Dizel,Manuel,495000,gercek,scrape_edilmis
+1321873191,sahibinden.com,2025,Citroen,e-C3,6990,Elektrik,Otomatik,1325000,gercek,scrape_edilmis
+1321873571,sahibinden.com,2020,Citroen,C3 1.2 PureTech,150000,Benzin,Otomatik,1050000,gercek,scrape_edilmis
+1282356159,sahibinden.com,1994,BMW,3 Serisi,435000,Benzin,Manuel,564999,gercek,scrape_edilmis
+1321872705,sahibinden.com,2023,Mercedes-Benz,E Serisi E 200 d,98500,Dizel,Otomatik,4650000,gercek,scrape_edilmis
+1321873250,sahibinden.com,2021,Volkswagen,Golf,101500,Hibrit,Otomatik,1435000,gercek,scrape_edilmis
+1321873454,sahibinden.com,1997,Ford,Escort,99000,Benzin,Manuel,118000,gercek,scrape_edilmis
+1272422997,sahibinden.com,2013,Renault,Megane,255000,Dizel,Manuel,388000,gercek,scrape_edilmis
+1321818424,sahibinden.com,2014,Renault,Fluence,384000,Dizel,Manuel,799000,gercek,scrape_edilmis
+1321869491,sahibinden.com,1998,Ford,Escort,200000,Benzin,Manuel,185000,gercek,scrape_edilmis
+1321032201,sahibinden.com,2001,Opel,Astra,296000,Benzin,Manuel,260000,gercek,scrape_edilmis
+1321861151,sahibinden.com,2015,Ford,Focus,79000,Dizel,Manuel,1350000,gercek,scrape_edilmis
+1276945210,sahibinden.com,2011,Volvo,V70,427000,Dizel,Otomatik,789000,gercek,scrape_edilmis
+1321859081,sahibinden.com,2018,Fiat,Egea,332000,Dizel,Manuel,595000,gercek,scrape_edilmis
+1313132114,sahibinden.com,2014,Hyundai,i20,130000,Benzin,Manuel,655000,gercek,scrape_edilmis
+1321795574,sahibinden.com,2025,Skoda,Superb,8900,Hibrit,Otomatik,3495000,gercek,scrape_edilmis
+1321859504,sahibinden.com,2012,Audi,A1,217000,Dizel,Otomatik,959000,gercek,scrape_edilmis
+1321858697,sahibinden.com,2011,Toyota,Corolla,307000,Dizel,Otomatik,655000,gercek,scrape_edilmis
+1321854240,sahibinden.com,2013,BMW,1 Serisi,67000,Benzin,Otomatik,975000,gercek,scrape_edilmis
+1321838879,sahibinden.com,2018,Volkswagen,Passat,162300,Dizel,Otomatik,1425000,gercek,scrape_edilmis
+1321855038,sahibinden.com,2019,Renault,Clio,188000,Dizel,Otomatik,965000,gercek,scrape_edilmis
+1321835839,sahibinden.com,2014,Fiat,Linea,107000,Dizel,Manuel,659000,gercek,scrape_edilmis
+1321537564,sahibinden.com,2024,Ford,Focus,9700,Dizel,Otomatik,1840000,gercek,scrape_edilmis
+1321845642,sahibinden.com,2004,Peugeot,307,307052,Dizel,Manuel,315000,gercek,scrape_edilmis
+1321843059,sahibinden.com,2022,Renault,Megane,65000,Benzin,Manuel,1350000,gercek,scrape_edilmis
+1321847804,sahibinden.com,2016,Seat,Ibiza 1.0,208000,Benzin,Manuel,485000,gercek,scrape_edilmis
+1321652832,sahibinden.com,2006,Renault,Megane,294000,Benzin,Otomatik,380000,gercek,scrape_edilmis
+1321846103,sahibinden.com,2005,Renault,Megane,285000,Benzin,Manuel,494750,gercek,scrape_edilmis
+1321847274,sahibinden.com,2000,Kia,Carnival,307000,Benzin,Otomatik,325000,gercek,scrape_edilmis
+1321843854,sahibinden.com,2019,Volkswagen,Passat,173000,Dizel,Otomatik,1394000,gercek,scrape_edilmis
+1320057533,sahibinden.com,2019,Renault,Megane,220000,Dizel,Otomatik,959000,gercek,scrape_edilmis
+1320665312,sahibinden.com,2015,Fiat,Linea,214150,Dizel,Manuel,550000,gercek,scrape_edilmis
+1316117517,sahibinden.com,2006,Mercedes-Benz,C Serisi,420000,Benzin,Otomatik,815000,gercek,scrape_edilmis
+1321819628,sahibinden.com,2014,Volkswagen,Passat,217000,Dizel,Otomatik,1240000,gercek,scrape_edilmis
+1320992759,sahibinden.com,2009,Hyundai,Getz,153000,Dizel,Manuel,487999,gercek,scrape_edilmis
+1316508369,sahibinden.com,2020,BMW,2 Serisi,59500,Dizel,Otomatik,2075000,gercek,scrape_edilmis
+1321835433,sahibinden.com,2017,Seat,Leon,155000,Dizel,Otomatik,1170000,gercek,scrape_edilmis
+1316077517,sahibinden.com,2015,Volkswagen,Passat,270000,Dizel,Otomatik,1080000,gercek,scrape_edilmis
+1321824861,sahibinden.com,2021,Porsche,Taycan Elektrik,58500,Elektrik,Otomatik,8580000,gercek,scrape_edilmis
+1321823621,sahibinden.com,2022,Renault,Taliant,60000,Benzin,Otomatik,965000,gercek,scrape_edilmis
+1321826664,sahibinden.com,2013,Renault,Fluence,200000,Dizel,Manuel,679500,gercek,scrape_edilmis
+1321821673,sahibinden.com,2017,Fiat,Egea,174100,Dizel,Manuel,830000,gercek,scrape_edilmis
+1321817078,sahibinden.com,2025,Tesla,Model Y,10800,Elektrik,Otomatik,3150000,gercek,scrape_edilmis
+1316432558,sahibinden.com,2011,Ford,Fiesta,177750,Benzin,Manuel,547000,gercek,scrape_edilmis
+1321804668,sahibinden.com,2015,Mercedes-Benz,E Serisi,215000,Benzin,Otomatik,2300000,gercek,scrape_edilmis
+1311176217,sahibinden.com,2025,Volkswagen,Golf,6100,Benzin,Otomatik,2195000,gercek,scrape_edilmis
+1316157468,sahibinden.com,2018,Volkswagen,Golf,187000,Dizel,Otomatik,1370000,gercek,scrape_edilmis
+1315918655,sahibinden.com,2014,Volkswagen,Polo,135000,Dizel,Otomatik,835000,gercek,scrape_edilmis
+1321802019,sahibinden.com,2007,Toyota,Corolla,512000,Dizel,Manuel,405000,gercek,scrape_edilmis
+1321573507,sahibinden.com,2018,Toyota,Corolla,143000,Dizel,Otomatik,1270000,gercek,scrape_edilmis
+1312277723,sahibinden.com,2018,Renault,Megane,174000,Dizel,Otomatik,982500,gercek,scrape_edilmis
+1316685254,sahibinden.com,2012,Volkswagen,Jetta,179000,Dizel,Manuel,1030000,gercek,scrape_edilmis
+1300650363,sahibinden.com,2016,Opel,Astra,125000,Dizel,Otomatik,1150000,gercek,scrape_edilmis
+1316356218,sahibinden.com,2023,Hyundai,i20,73000,Benzin,Otomatik,1325000,gercek,scrape_edilmis
+1321778602,sahibinden.com,2021,Audi,A3,138500,Hibrit,Otomatik,2520000,gercek,scrape_edilmis
+1321785615,sahibinden.com,2011,Volkswagen,Polo,225000,Benzin,Manuel,565000,gercek,scrape_edilmis
+1321715641,sahibinden.com,2017,Volkswagen,Passat,155000,Dizel,Otomatik,1620000,gercek,scrape_edilmis
+1321777553,sahibinden.com,2005,Honda,Civic,210436,Benzin,Manuel,610000,gercek,scrape_edilmis
+1321783002,sahibinden.com,2008,Opel,Corsa,200000,Benzin,Manuel,412000,gercek,scrape_edilmis
+1316189128,sahibinden.com,2024,Mercedes-Benz,E Serisi,8000,Benzin,Otomatik,6590000,gercek,scrape_edilmis
+1321772118,sahibinden.com,2017,Mazda,MX,90000,Benzin,Manuel,2650000,gercek,scrape_edilmis
+1294524756,sahibinden.com,2008,Toyota,Corolla,272000,Dizel,Manuel,465500,gercek,scrape_edilmis
+1316463993,sahibinden.com,2012,Volkswagen,Golf,203000,Dizel,Otomatik,955000,gercek,scrape_edilmis
+1319297219,sahibinden.com,2019,Audi,A3,104000,Dizel,Otomatik,2110000,gercek,scrape_edilmis
+1321772369,sahibinden.com,2016,Audi,A3,100000,Benzin,Otomatik,2050000,gercek,scrape_edilmis
+1310554629,sahibinden.com,2020,Mercedes-Benz,E Serisi E 200 d,170000,Dizel,Otomatik,3650000,gercek,scrape_edilmis
+1305168692,sahibinden.com,2020,Renault,Clio,53000,Benzin,Otomatik,1160000,gercek,scrape_edilmis
+1321770028,sahibinden.com,2021,Renault,Taliant,135000,Benzin,Otomatik,778000,gercek,scrape_edilmis
+1321764538,sahibinden.com,2012,Mercedes-Benz,C Serisi,186000,Benzin,Otomatik,1620000,gercek,scrape_edilmis
+1320965814,sahibinden.com,2025,Renault,Megane,34000,Dizel,Otomatik,2225000,gercek,scrape_edilmis
+1312215920,sahibinden.com,2015,Skoda,Superb,146000,Dizel,Otomatik,1739500,gercek,scrape_edilmis
+1321766029,sahibinden.com,2004,Seat,Cordoba,208000,Benzin,Manuel,365000,gercek,scrape_edilmis
+1321757827,sahibinden.com,2016,Hyundai,Elantra,106000,Benzin,Otomatik,1170000,gercek,scrape_edilmis
+1321739909,sahibinden.com,2015,Mercedes-Benz,C Serisi,220000,Benzin,Otomatik,1595000,gercek,scrape_edilmis
+1321756326,sahibinden.com,2007,Chevrolet,Aveo,219000,Benzin,Manuel,360000,gercek,scrape_edilmis
+1316010228,sahibinden.com,1996,Renault,R 19,220000,Benzin,Manuel,285000,gercek,scrape_edilmis
+1319930544,sahibinden.com,2019,Dacia,Sandero,206000,Benzin,Manuel,590000,gercek,scrape_edilmis
+1319952337,sahibinden.com,2003,Mercedes-Benz,E Serisi,504000,Benzin,Otomatik,950000,gercek,scrape_edilmis
+1321652150,sahibinden.com,2023,Renault,Megane,50000,Benzin,Otomatik,1850000,gercek,scrape_edilmis
+1321746055,sahibinden.com,2011,Mercedes-Benz,C Serisi,280000,Benzin,Otomatik,1149999,gercek,scrape_edilmis
+1318382988,sahibinden.com,2017,Opel,Astra,65000,Benzin,Otomatik,1260000,gercek,scrape_edilmis
+1290491501,sahibinden.com,2016,Mercedes-Benz,C Serisi,132500,Benzin,Otomatik,2625000,gercek,scrape_edilmis
+1321727211,sahibinden.com,2025,Mercedes-Benz,S Serisi,39000,Dizel,Otomatik,18500000,gercek,scrape_edilmis
+1321743816,sahibinden.com,2014,Volkswagen,Passat Variant,226000,Dizel,Otomatik,1530000,gercek,scrape_edilmis
+1321720356,sahibinden.com,2005,Renault,Clio,310000,Dizel,Manuel,335000,gercek,scrape_edilmis
+1321730123,sahibinden.com,2013,Volkswagen,Polo,258000,Benzin,Manuel,650000,gercek,scrape_edilmis
+1279823556,sahibinden.com,2021,Honda,Civic,80000,Benzin,Otomatik,1569000,gercek,scrape_edilmis
+1294890997,sahibinden.com,2019,Skoda,Superb,140000,Dizel,Otomatik,2070000,gercek,scrape_edilmis
+1321587337,sahibinden.com,2024,Hyundai,i20,42000,Benzin,Otomatik,1447500,gercek,scrape_edilmis
+1316263852,sahibinden.com,2022,Fiat,Egea,66000,Dizel,Otomatik,1157500,gercek,scrape_edilmis
+1313180235,sahibinden.com,2008,Hyundai,Accent Era,263000,Benzin,Manuel,565000,gercek,scrape_edilmis
+1311383551,sahibinden.com,2024,Skoda,Superb,28666,Benzin,Otomatik,2745000,gercek,scrape_edilmis
+1320441988,sahibinden.com,2017,Volkswagen,Passat,181000,Dizel,Otomatik,1540000,gercek,scrape_edilmis
+1321715531,sahibinden.com,2022,Renault,Megane,57000,Benzin,Otomatik,1394000,gercek,scrape_edilmis
+1321710982,sahibinden.com,2006,BMW,5 Serisi,435000,Dizel,Otomatik,825000,gercek,scrape_edilmis
+1298829196,sahibinden.com,2017,Opel,Astra,160000,Benzin,Otomatik,1075000,gercek,scrape_edilmis
+1321698792,sahibinden.com,2017,Audi,A4,107000,Benzin,Otomatik,2315000,gercek,scrape_edilmis
+1309600014,sahibinden.com,2015,Volkswagen,Passat,98000,Benzin,Manuel,1350000,gercek,scrape_edilmis
+1298643380,sahibinden.com,2005,Opel,Meriva,206500,Benzin,Manuel,389000,gercek,scrape_edilmis
+1316319758,sahibinden.com,2017,Ford,Focus,199000,Dizel,Otomatik,1030000,gercek,scrape_edilmis
+1321696596,sahibinden.com,2017,Volkswagen,Passat,202000,Dizel,Otomatik,1480000,gercek,scrape_edilmis
+1321698993,sahibinden.com,2015,Volkswagen,Polo,105000,Benzin,Otomatik,1090000,gercek,scrape_edilmis
+1319822845,sahibinden.com,2013,Opel,Astra,304000,Dizel,Manuel,710000,gercek,scrape_edilmis
+1298634400,sahibinden.com,2014,BMW,7 Serisi,116000,Dizel,Otomatik,3750000,gercek,scrape_edilmis
+1321677251,sahibinden.com,2013,Opel,Insignia,260000,Benzin,Otomatik,825000,gercek,scrape_edilmis
+1300143727,sahibinden.com,2014,Mercedes-Benz,C Serisi,270000,Benzin,Otomatik,1730000,gercek,scrape_edilmis
+1321695484,sahibinden.com,2001,BMW,Z Serisi,93400,Benzin,Manuel,42500000,gercek,scrape_edilmis
+1321692948,sahibinden.com,2018,Skoda,Superb,102000,Dizel,Otomatik,1940000,gercek,scrape_edilmis
+1321693546,sahibinden.com,2017,Volkswagen,Polo,98000,Benzin,Otomatik,1160000,gercek,scrape_edilmis
+1321692298,sahibinden.com,2018,Seat,Leon,117000,Dizel,Otomatik,1310000,gercek,scrape_edilmis
+1054506253,sahibinden.com,2003,Mercedes-Benz,SL,176000,Benzin,Otomatik,4650000,gercek,scrape_edilmis
+1321691865,sahibinden.com,2003,Renault,Clio,399000,Benzin,Manuel,295000,gercek,scrape_edilmis
+1321691271,sahibinden.com,2008,BMW,5 Serisi,315000,Dizel,Otomatik,1100000,gercek,scrape_edilmis
+1321688890,sahibinden.com,2022,BMW,Z Serisi,53000,Benzin,Otomatik,5350000,gercek,scrape_edilmis
+1321688660,sahibinden.com,2017,Toyota,Corolla,105000,Benzin,Manuel,1120000,gercek,scrape_edilmis
+1321388065,sahibinden.com,2020,Mercedes-Benz,C Serisi,90800,Dizel,Otomatik,2920000,gercek,scrape_edilmis
+1321685032,sahibinden.com,2001,Tofaş,Doğan,100000,Benzin,Manuel,285000,gercek,scrape_edilmis
+1321682569,sahibinden.com,2014,Volkswagen,Golf,276000,Dizel,Otomatik,1235000,gercek,scrape_edilmis
+1321682836,sahibinden.com,2015,Volkswagen,Scirocco,197000,Benzin,Otomatik,955000,gercek,scrape_edilmis
+1300247393,sahibinden.com,2022,Hyundai,i20,112000,Benzin,Otomatik,990000,gercek,scrape_edilmis
+1303951422,sahibinden.com,2005,Opel,Corsa,347000,Dizel,Manuel,305000,gercek,scrape_edilmis
+1312513613,sahibinden.com,2015,Volkswagen,Scirocco,165000,Benzin,Otomatik,1050000,gercek,scrape_edilmis
+1321640204,sahibinden.com,2017,Mercedes-Benz,C Serisi,209000,Benzin,Otomatik,2450000,gercek,scrape_edilmis
+1321671928,sahibinden.com,2003,Peugeot,406,374000,Dizel,Manuel,375000,gercek,scrape_edilmis
+1321671234,sahibinden.com,2020,Mercedes-Benz,C Serisi,88500,Hibrit,Otomatik,3500000,gercek,scrape_edilmis
+1316175571,sahibinden.com,2023,Tesla,Model Y,49000,Elektrik,Otomatik,2275000,gercek,scrape_edilmis
+1310133609,sahibinden.com,2008,BMW,3 Serisi,345000,Dizel,Otomatik,755000,gercek,scrape_edilmis
+1315925791,sahibinden.com,2022,BMW,i Serisi,34480,Elektrik,Otomatik,3325000,gercek,scrape_edilmis
+1321661156,sahibinden.com,2024,BMW,1 Serisi,41000,Benzin,Otomatik,2825000,gercek,scrape_edilmis
+1321660663,sahibinden.com,2001,Honda,Civic,320000,Benzin,Manuel,460000,gercek,scrape_edilmis
+1321658791,sahibinden.com,2017,BMW,5 Serisi,236000,Benzin,Otomatik,2000000,gercek,scrape_edilmis
+1320334649,sahibinden.com,2013,Audi,A3,120000,Benzin,Otomatik,1320000,gercek,scrape_edilmis
+1321653090,sahibinden.com,2019,Volkswagen,Passat,70850,Dizel,Otomatik,1915500,gercek,scrape_edilmis
+1321253976,sahibinden.com,2008,Opel,Astra,304000,Dizel,Manuel,497500,gercek,scrape_edilmis
+1321653744,sahibinden.com,2017,Renault,Megane,129000,Dizel,Manuel,955000,gercek,scrape_edilmis
+1321642446,sahibinden.com,1999,Honda,Civic,330000,Benzin,Otomatik,389000,gercek,scrape_edilmis
+1310112478,sahibinden.com,2014,Volkswagen,Golf,120000,Benzin,Manuel,1035000,gercek,scrape_edilmis
+1321650214,sahibinden.com,2001,Renault,Scenic,335000,Benzin,Otomatik,370000,gercek,scrape_edilmis
+1321642787,sahibinden.com,2023,Volvo,V90 Cross Country 2.0 D B5,46000,Dizel,Otomatik,4250000,gercek,scrape_edilmis
+1321640168,sahibinden.com,2011,Renault,Fluence,248000,Dizel,Manuel,615000,gercek,scrape_edilmis
+1321636263,sahibinden.com,2017,Dacia,Sandero,138000,Dizel,Manuel,849000,gercek,scrape_edilmis
+1321641402,sahibinden.com,2017,Mercedes-Benz,E Serisi,175000,Benzin,Otomatik,2900000,gercek,scrape_edilmis
+1303801245,sahibinden.com,2017,Seat,Leon,145000,Dizel,Otomatik,1435000,gercek,scrape_edilmis
+1321642920,sahibinden.com,2019,Renault,Clio,167000,Dizel,Manuel,785000,gercek,scrape_edilmis
+1321642209,sahibinden.com,2018,Hyundai,i20,89194,Benzin,Otomatik,1095000,gercek,scrape_edilmis
+1321631333,sahibinden.com,2006,Kia,Picanto,233000,Benzin,Manuel,239000,gercek,scrape_edilmis
+1321638319,sahibinden.com,2024,Peugeot,308,11000,Benzin,Otomatik,1870000,gercek,scrape_edilmis
+1321639518,sahibinden.com,2017,Volkswagen,Polo,51000,Benzin,Otomatik,1190000,gercek,scrape_edilmis
+1321638782,sahibinden.com,2010,Hyundai,i30,220000,Dizel,Otomatik,619000,gercek,scrape_edilmis
+1280183264,sahibinden.com,2011,BMW,3 Serisi,260000,Benzin,Otomatik,860000,gercek,scrape_edilmis
+1321630996,sahibinden.com,2016,Ford,Focus,266000,Dizel,Otomatik,820000,gercek,scrape_edilmis
+1321624296,sahibinden.com,2011,Opel,Astra,128000,Dizel,Manuel,620000,gercek,scrape_edilmis
+1311922186,sahibinden.com,2020,Renault,Megane,125000,Dizel,Otomatik,1110000,gercek,scrape_edilmis
+1321628866,sahibinden.com,2009,Ford,Fiesta,270000,Dizel,Manuel,448500,gercek,scrape_edilmis
+1321628836,sahibinden.com,2017,Renault,Megane,133000,Dizel,Otomatik,1359000,gercek,scrape_edilmis
+1321627212,sahibinden.com,2015,Citroen,C-Elysée,160000,Dizel,Manuel,518000,gercek,scrape_edilmis
+1321625166,sahibinden.com,2019,Toyota,Corolla,82000,Hibrit,Otomatik,1350000,gercek,scrape_edilmis
+1321622250,sahibinden.com,2015,Hyundai,i20,131000,Benzin,Manuel,845000,gercek,scrape_edilmis
+1321619111,sahibinden.com,2005,Audi,A3,345000,Benzin,Otomatik,540000,gercek,scrape_edilmis
+1321618695,sahibinden.com,1994,Fiat,Tipo,360000,Benzin,Manuel,187000,gercek,scrape_edilmis
+1321596104,sahibinden.com,2015,BMW,3 Serisi,205000,Benzin,Otomatik,1545000,gercek,scrape_edilmis
+1295483028,sahibinden.com,2013,BMW,3 Serisi,172000,Benzin,Otomatik,1355000,gercek,scrape_edilmis
+1319898976,sahibinden.com,2013,Seat,Leon,174000,Dizel,Otomatik,995000,gercek,scrape_edilmis
+1321610367,sahibinden.com,2017,Renault,Megane,118000,Dizel,Otomatik,1205000,gercek,scrape_edilmis
+1321610356,sahibinden.com,2011,BMW,Z Serisi,156000,Benzin,Otomatik,2250000,gercek,scrape_edilmis
+1321607888,sahibinden.com,2001,Volvo,S40,320000,Benzin,Otomatik,288000,gercek,scrape_edilmis
+1321599183,sahibinden.com,2016,Audi,A3,261000,Dizel,Otomatik,1270000,gercek,scrape_edilmis
+1321589624,sahibinden.com,2013,Volkswagen,Golf,27200,Benzin,Otomatik,1470000,gercek,scrape_edilmis
+1321597905,sahibinden.com,2015,Citroen,C-Elysée,252000,Dizel,Manuel,399000,gercek,scrape_edilmis
+1321599413,sahibinden.com,2016,Renault,Fluence,355000,Dizel,Otomatik,660000,gercek,scrape_edilmis
+1321598531,sahibinden.com,2019,BMW,3 Serisi,109000,Benzin,Otomatik,2710000,gercek,scrape_edilmis
+1321564207,sahibinden.com,2016,Renault,Clio,338000,Dizel,Otomatik,785000,gercek,scrape_edilmis
+1310372891,sahibinden.com,2020,BMW,3 Serisi,125000,Benzin,Otomatik,2599999,gercek,scrape_edilmis
+1321590918,sahibinden.com,2019,Mercedes-Benz,CLA,99000,Benzin,Otomatik,2720000,gercek,scrape_edilmis
+1321569846,sahibinden.com,2008,Audi,S Serisi,83000,Benzin,Manuel,2690000,gercek,scrape_edilmis
+1321590495,sahibinden.com,2003,Renault,Clio,327000,Dizel,Manuel,355000,gercek,scrape_edilmis
+1321592022,sahibinden.com,2015,Hyundai,i20,142000,Benzin,Otomatik,1099000,gercek,scrape_edilmis
+1306678827,sahibinden.com,2024,BMW,M Serisi,15500,Benzin,Otomatik,14900000,gercek,scrape_edilmis
+1308517445,sahibinden.com,2022,Mercedes-Benz,C Serisi,115000,Hibrit,Otomatik,3295000,gercek,scrape_edilmis
+1321004990,sahibinden.com,2024,Opel,Corsa,24800,Benzin,Otomatik,1420000,gercek,scrape_edilmis
+1316664121,sahibinden.com,2024,Renault,Megane,40000,Benzin,Otomatik,1725000,gercek,scrape_edilmis
+1291296632,sahibinden.com,2016,Volkswagen,Golf,215000,Dizel,Otomatik,1099999,gercek,scrape_edilmis
+1321577542,sahibinden.com,2021,Ford,Focus,176000,Dizel,Otomatik,1190000,gercek,scrape_edilmis
+1316293009,sahibinden.com,2012,BMW,1 Serisi,248000,Benzin,Otomatik,890000,gercek,scrape_edilmis
+1321575147,sahibinden.com,2011,Audi,A1,199000,Benzin,Otomatik,775000,gercek,scrape_edilmis
+1304606315,sahibinden.com,2012,Volkswagen,Scirocco,173000,Benzin,Otomatik,1090000,gercek,scrape_edilmis
+1321572061,sahibinden.com,2017,Volkswagen,Polo,91378,Dizel,Otomatik,1100000,gercek,scrape_edilmis
+1321570678,sahibinden.com,2016,Ford,Focus,66000,Benzin,Manuel,1390000,gercek,scrape_edilmis
+1296163520,sahibinden.com,2007,Mercedes-Benz,E Serisi,366000,Benzin,Otomatik,1385000,gercek,scrape_edilmis
+1276143746,sahibinden.com,2017,Mercedes-Benz,E Serisi,145000,Benzin,Otomatik,3250000,gercek,scrape_edilmis
+1321558953,sahibinden.com,1996,Fiat,Tempra,243000,Benzin,Manuel,255000,gercek,scrape_edilmis
+1321461069,sahibinden.com,2016,Mercedes-Benz,CLA,210000,Dizel,Otomatik,1560000,gercek,scrape_edilmis
+1321556666,sahibinden.com,2024,Ford,Focus,34000,Dizel,Otomatik,1830000,gercek,scrape_edilmis
+1313748428,sahibinden.com,2017,Fiat,Egea,315000,Dizel,Manuel,480000,gercek,scrape_edilmis
+1321561520,sahibinden.com,2023,BMW,3 Serisi,63000,Benzin,Otomatik,4150000,gercek,scrape_edilmis
+1321554111,sahibinden.com,2021,BMW,1 Serisi,119000,Dizel,Otomatik,1875000,gercek,scrape_edilmis
+1321546815,sahibinden.com,2011,Mercedes-Benz,C Serisi,120500,Benzin,Otomatik,1850000,gercek,scrape_edilmis
+1315639352,sahibinden.com,2021,Renault,Megane,71800,Dizel,Otomatik,1335000,gercek,scrape_edilmis
+1321552614,sahibinden.com,2017,Dacia,Sandero,135000,Benzin,Otomatik,805000,gercek,scrape_edilmis
+1319928173,sahibinden.com,2015,Mercedes-Benz,C Serisi,170000,Dizel,Otomatik,1870000,gercek,scrape_edilmis
+1321550552,sahibinden.com,2025,Citroen,C4 X,25000,Benzin,Otomatik,1610000,gercek,scrape_edilmis
+1316268364,sahibinden.com,1999,Volkswagen,Passat,303000,Benzin,Otomatik,400000,gercek,scrape_edilmis
+1317478946,sahibinden.com,2020,Volkswagen,Passat,180000,Dizel,Otomatik,2250000,gercek,scrape_edilmis
+1321542946,sahibinden.com,2021,Skoda,Octavia,67800,Hibrit,Otomatik,1740000,gercek,scrape_edilmis
+1321536025,sahibinden.com,2013,Dacia,Sandero,150000,Dizel,Manuel,740000,gercek,scrape_edilmis
+1312542607,sahibinden.com,2020,Renault,Megane,158000,Dizel,Otomatik,1160000,gercek,scrape_edilmis
+1321535436,sahibinden.com,2018,Mercedes-Benz,E Serisi,170000,Benzin,Otomatik,2425000,gercek,scrape_edilmis
+1321535812,sahibinden.com,2000,BMW,5 Serisi,274000,Benzin,Otomatik,680000,gercek,scrape_edilmis
+1310205801,sahibinden.com,2014,Mercedes-Benz,C Serisi,172500,Benzin,Otomatik,1989000,gercek,scrape_edilmis
+1321528826,sahibinden.com,2021,Honda,Civic,98000,Benzin,Otomatik,1725000,gercek,scrape_edilmis
+1321530652,sahibinden.com,2011,BMW,7 Serisi,275000,Dizel,Otomatik,2150000,gercek,scrape_edilmis
+1321529838,sahibinden.com,2012,BMW,5 Serisi,298000,Dizel,Otomatik,1550000,gercek,scrape_edilmis
+1321136558,sahibinden.com,2020,Toyota,Corolla,59000,Benzin,Otomatik,1450000,gercek,scrape_edilmis
+1321515806,sahibinden.com,2021,Volvo,S90,160000,Hibrit,Otomatik,3785000,gercek,scrape_edilmis
+1321511154,sahibinden.com,2015,Volkswagen,Golf,280000,Dizel,Manuel,945000,gercek,scrape_edilmis
+1321511406,sahibinden.com,2014,Renault,Clio,53000,Benzin,Otomatik,975000,gercek,scrape_edilmis
+1315039606,sahibinden.com,2019,Volkswagen,Passat,131000,Benzin,Otomatik,1975000,gercek,scrape_edilmis
+1315532929,sahibinden.com,2004,Ford,Fiesta,149500,Benzin,Manuel,389500,gercek,scrape_edilmis
+1321261342,sahibinden.com,2024,Peugeot,208 1.2 PureTech,24500,Benzin,Otomatik,1565000,gercek,scrape_edilmis
+1321491276,sahibinden.com,2021,Honda,Civic,24500,Benzin,Otomatik,2145000,gercek,scrape_edilmis
+1321494146,sahibinden.com,2011,BMW,5 Serisi,253000,Dizel,Otomatik,1565000,gercek,scrape_edilmis
+1307218149,sahibinden.com,2013,Audi,A6,306000,Dizel,Otomatik,1650000,gercek,scrape_edilmis
+1316890346,sahibinden.com,2025,Audi,A5 A5 Sedan,7000,Benzin,Otomatik,5100000,gercek,scrape_edilmis
+1316172017,sahibinden.com,2024,Renault,Clio,23000,Benzin,Otomatik,1375000,gercek,scrape_edilmis
+1321489586,sahibinden.com,2021,Honda,Civic,31000,Benzin,Otomatik,1570000,gercek,scrape_edilmis
+1321484785,sahibinden.com,2020,Renault,Clio,85000,Benzin,Otomatik,1330000,gercek,scrape_edilmis
+1310950200,sahibinden.com,2013,Opel,Corsa,299700,Dizel,Manuel,410000,gercek,scrape_edilmis
+1321477468,sahibinden.com,2012,Opel,Corsa,188000,Dizel,Manuel,565000,gercek,scrape_edilmis
+1312797172,sahibinden.com,2008,Peugeot,207,217000,Dizel,Manuel,475000,gercek,scrape_edilmis
+1321470744,sahibinden.com,2022,Toyota,Corolla,100000,Benzin,Otomatik,1410000,gercek,scrape_edilmis
+1321470560,sahibinden.com,2017,BMW,4 Serisi,183000,Benzin,Otomatik,2050000,gercek,scrape_edilmis
+1321470445,sahibinden.com,2024,Fiat,Egea,32000,Benzin,Manuel,1065000,gercek,scrape_edilmis
+1321464973,sahibinden.com,2021,Renault,Clio,64000,Benzin,Otomatik,1109000,gercek,scrape_edilmis
+1321457933,sahibinden.com,2014,Renault,Clio,225000,Dizel,Manuel,615000,gercek,scrape_edilmis
+1319888421,sahibinden.com,2009,Renault,Clio,218000,Benzin,Manuel,390000,gercek,scrape_edilmis
+1321239633,sahibinden.com,2005,Volkswagen,Polo,234000,Benzin,Manuel,615000,gercek,scrape_edilmis
+1321445074,sahibinden.com,2012,Fiat,Linea,248000,Dizel,Manuel,489000,gercek,scrape_edilmis
+1313047546,sahibinden.com,2013,Audi,A3,222000,Dizel,Otomatik,1150000,gercek,scrape_edilmis
+1321454076,sahibinden.com,2016,Volkswagen,Jetta,141000,Benzin,Otomatik,1265000,gercek,scrape_edilmis
+1321443733,sahibinden.com,2003,BMW,5 Serisi,460000,Dizel,Otomatik,1070000,gercek,scrape_edilmis
+1320060497,sahibinden.com,2025,BMW,3 Serisi,46000,Benzin,Otomatik,3750000,gercek,scrape_edilmis
+1321451531,sahibinden.com,2015,Mercedes-Benz,C Serisi,174000,Dizel,Otomatik,2000000,gercek,scrape_edilmis
+1310666316,sahibinden.com,2001,Opel,Astra,255000,Benzin,Manuel,339000,gercek,scrape_edilmis
+1310266886,sahibinden.com,2015,Mercedes-Benz,A Serisi,162000,Dizel,Otomatik,1485000,gercek,scrape_edilmis
+1321439673,sahibinden.com,2005,Honda,Accord,167000,Dizel,Manuel,560000,gercek,scrape_edilmis
+1304129827,sahibinden.com,2007,BMW,3 Serisi,192000,Benzin,Otomatik,1080000,gercek,scrape_edilmis
+1321438356,sahibinden.com,2013,Volkswagen,Passat,255000,Dizel,Otomatik,848000,gercek,scrape_edilmis
+1318721655,sahibinden.com,2014,Volkswagen,Golf,240000,Dizel,Manuel,900000,gercek,scrape_edilmis
+1321432640,sahibinden.com,2016,BMW,4 Serisi,128500,Benzin,Otomatik,2075000,gercek,scrape_edilmis
+1321433361,sahibinden.com,2019,Volkswagen,Passat,145000,Dizel,Otomatik,2038000,gercek,scrape_edilmis
+1310976565,sahibinden.com,2004,BMW,3 Serisi,246000,Dizel,Otomatik,655000,gercek,scrape_edilmis
+1315482450,sahibinden.com,2017,Audi,A5,146000,Benzin,Otomatik,2325000,gercek,scrape_edilmis
+1321425872,sahibinden.com,2012,Honda,Civic,245000,Benzin,Otomatik,859000,gercek,scrape_edilmis
+1321318195,sahibinden.com,2015,Volvo,V40 Cross Country,217000,Dizel,Otomatik,1140000,gercek,scrape_edilmis
+1321427906,sahibinden.com,2000,Volkswagen,Bora,265000,Benzin,Manuel,405000,gercek,scrape_edilmis
+1321409657,sahibinden.com,2010,Ford,Focus,330000,Dizel,Manuel,439000,gercek,scrape_edilmis
+1318071618,sahibinden.com,2014,Volkswagen,Passat,282653,Dizel,Otomatik,1595000,gercek,scrape_edilmis
+1321238121,sahibinden.com,2003,Fiat,Marea,220000,Benzin,Manuel,320000,gercek,scrape_edilmis
+1321423314,sahibinden.com,2025,BMW,i Serisi,18800,Elektrik,Otomatik,4700000,gercek,scrape_edilmis
+1321425353,sahibinden.com,2020,Audi,A3,148000,Benzin,Otomatik,1720000,gercek,scrape_edilmis
+1321409115,sahibinden.com,2010,BMW,3 Serisi,325000,Dizel,Otomatik,840000,gercek,scrape_edilmis
+1317516947,sahibinden.com,2011,Opel,Astra,175000,Dizel,Manuel,670000,gercek,scrape_edilmis
+1321415410,sahibinden.com,2020,Peugeot,208,104000,Dizel,Manuel,955000,gercek,scrape_edilmis
+1302671675,sahibinden.com,2014,Opel,Corsa,214000,Dizel,Manuel,560000,gercek,scrape_edilmis
+1321406194,sahibinden.com,2017,Audi,A3,169000,Dizel,Otomatik,1435000,gercek,scrape_edilmis
+1321413850,sahibinden.com,1992,Mercedes-Benz,200,440000,Benzin,Manuel,405000,gercek,scrape_edilmis
+1321416130,sahibinden.com,2007,Opel,Astra,332000,Dizel,Manuel,363000,gercek,scrape_edilmis
+1321410009,sahibinden.com,2006,Peugeot,206,250000,Dizel,Manuel,279750,gercek,scrape_edilmis
+1321407920,sahibinden.com,2015,Volkswagen,Jetta,73000,Benzin,Manuel,940000,gercek,scrape_edilmis
+1315595226,sahibinden.com,2015,Nissan,Micra,52000,Benzin,Otomatik,839000,gercek,scrape_edilmis
+1321396374,sahibinden.com,2015,BMW,5 Serisi,170000,Benzin,Otomatik,1750000,gercek,scrape_edilmis
+1321410779,sahibinden.com,2008,Audi,R8,115000,Benzin,Otomatik,8300000,gercek,scrape_edilmis
+1321408951,sahibinden.com,2015,Renault,Fluence,220000,Dizel,Otomatik,985000,gercek,scrape_edilmis
+1321408118,sahibinden.com,2021,Toyota,Corolla,52000,Benzin,Otomatik,1070000,gercek,scrape_edilmis
+1321196073,sahibinden.com,2022,BMW,5 Serisi,79500,Benzin,Otomatik,3435000,gercek,scrape_edilmis
+1321404119,sahibinden.com,2017,BMW,5 Serisi,228000,Benzin,Otomatik,2305000,gercek,scrape_edilmis
+1319708656,sahibinden.com,2022,Toyota,Yaris,37278,Benzin,Manuel,1150000,gercek,scrape_edilmis
+1320785099,sahibinden.com,2018,Volkswagen,Passat,59000,Benzin,Otomatik,2335000,gercek,scrape_edilmis
+1310856313,sahibinden.com,2011,BMW,5 Serisi,403000,Dizel,Otomatik,1250000,gercek,scrape_edilmis
+1321395768,sahibinden.com,2013,Volvo,S60,219000,Dizel,Otomatik,975000,gercek,scrape_edilmis
+1321384864,sahibinden.com,2018,Skoda,Superb,191000,Dizel,Otomatik,1255000,gercek,scrape_edilmis
+1321393716,sahibinden.com,2009,Fiat,Punto,181000,Benzin,Manuel,475000,gercek,scrape_edilmis
+1321391739,sahibinden.com,2017,Volkswagen,Passat,143000,Benzin,Otomatik,1475000,gercek,scrape_edilmis
+1321389549,sahibinden.com,2021,Volkswagen,Passat,152000,Benzin,Otomatik,1570000,gercek,scrape_edilmis
+1321389813,sahibinden.com,2009,BMW,5 Serisi,377000,Dizel,Otomatik,1080000,gercek,scrape_edilmis
+1321381130,sahibinden.com,2007,Peugeot,207,264000,Dizel,Manuel,465000,gercek,scrape_edilmis
+1321383208,sahibinden.com,1999,Renault,Clio,194000,Benzin,Manuel,320000,gercek,scrape_edilmis
+1321377642,sahibinden.com,2014,Volvo,S60,135000,Dizel,Otomatik,1299000,gercek,scrape_edilmis
+1321380907,sahibinden.com,2010,BMW,5 Serisi,340000,Dizel,Otomatik,1400000,gercek,scrape_edilmis
+1321379482,sahibinden.com,2019,Fiat,Egea,242000,Benzin,Manuel,600000,gercek,scrape_edilmis
+1321252125,sahibinden.com,2025,Renault,Clio,13000,Benzin,Otomatik,1500000,gercek,scrape_edilmis
+1321376530,sahibinden.com,2015,BMW,1 Serisi,149850,Dizel,Otomatik,1285000,gercek,scrape_edilmis
+1321276252,sahibinden.com,2008,Honda,Civic,208000,Benzin,Otomatik,818750,gercek,scrape_edilmis
+1321369285,sahibinden.com,2023,DS Automobiles,DS 4,68000,Dizel,Otomatik,1665000,gercek,scrape_edilmis
+1306571433,sahibinden.com,2006,Mercedes-Benz,E Serisi,159000,Benzin,Otomatik,1575000,gercek,scrape_edilmis
+1321189182,sahibinden.com,2025,Tesla,Model Y,14500,Elektrik,Otomatik,2800000,gercek,scrape_edilmis
+1321358063,sahibinden.com,2005,BMW,5 Serisi,226000,Benzin,Otomatik,937500,gercek,scrape_edilmis
+1321352781,sahibinden.com,2023,Skoda,Fabia,67000,Benzin,Manuel,1080000,gercek,scrape_edilmis
+1316103728,sahibinden.com,2013,Renault,Clio,178300,Dizel,Manuel,640000,gercek,scrape_edilmis
+1321351268,sahibinden.com,2021,Renault,Clio,64000,Benzin,Otomatik,1155000,gercek,scrape_edilmis
+1315599946,sahibinden.com,2017,Mercedes-Benz,C Serisi,192000,Dizel,Otomatik,1559000,gercek,scrape_edilmis
+1305994043,sahibinden.com,2015,Volkswagen,Jetta,277500,Dizel,Otomatik,775000,gercek,scrape_edilmis
+1321344553,sahibinden.com,2018,Volkswagen,Arteon,213000,Benzin,Otomatik,1879750,gercek,scrape_edilmis
+1321317945,sahibinden.com,2018,Mercedes-Benz,A Serisi,192000,Benzin,Otomatik,1960000,gercek,scrape_edilmis
+1318201864,sahibinden.com,2013,BMW,1 Serisi,268000,Dizel,Manuel,835000,gercek,scrape_edilmis
+1321335644,sahibinden.com,2014,BMW,5 Serisi,208000,Benzin,Otomatik,1750000,gercek,scrape_edilmis
+1312382871,sahibinden.com,2013,Volkswagen,Passat,297000,Dizel,Otomatik,885000,gercek,scrape_edilmis
+1321319752,sahibinden.com,2014,Volkswagen,Golf,225000,Dizel,Manuel,1140000,gercek,scrape_edilmis
+1321241602,sahibinden.com,2005,Renault,Megane,351000,Benzin,Manuel,420000,gercek,scrape_edilmis
+1321329186,sahibinden.com,2025,Hyundai,i20,6500,Benzin,Otomatik,1420000,gercek,scrape_edilmis
+1321149880,sahibinden.com,2023,Volkswagen,Passat Variant,59300,Benzin,Otomatik,1888000,gercek,scrape_edilmis
+1321325612,sahibinden.com,2000,Opel,Astra,345000,Benzin,Manuel,359000,gercek,scrape_edilmis
+1321304220,sahibinden.com,2022,Mercedes-Benz,C Serisi,60000,Benzin,Otomatik,3875000,gercek,scrape_edilmis
+1313825054,sahibinden.com,2017,Renault,Megane,181000,Dizel,Otomatik,1120000,gercek,scrape_edilmis
+1321274367,sahibinden.com,2013,BMW,5 Serisi,305000,Dizel,Otomatik,1460000,gercek,scrape_edilmis
+1321324161,sahibinden.com,2014,Seat,Ibiza,189700,Benzin,Manuel,670000,gercek,scrape_edilmis
+1321304366,sahibinden.com,2021,Mercedes-Benz,C Serisi,154000,Dizel,Otomatik,2780000,gercek,scrape_edilmis
+1314065729,sahibinden.com,2014,Mercedes-Benz,C Serisi,140000,Benzin,Otomatik,2380000,gercek,scrape_edilmis
+1321309018,sahibinden.com,2017,Audi,A5,155000,Benzin,Otomatik,2410000,gercek,scrape_edilmis
+1314334727,sahibinden.com,2017,Skoda,Octavia,235000,Dizel,Otomatik,1045000,gercek,scrape_edilmis
+1321306007,sahibinden.com,2023,Mercedes-Benz,CLA,62500,Hibrit,Otomatik,3280000,gercek,scrape_edilmis
+1321308649,sahibinden.com,2023,Fiat,Egea,23550,Dizel,Otomatik,1184000,gercek,scrape_edilmis
+1321303741,sahibinden.com,2006,Renault,Megane,269000,Dizel,Manuel,443000,gercek,scrape_edilmis
+1321303548,sahibinden.com,2019,Ford,Focus,140000,Dizel,Otomatik,1335000,gercek,scrape_edilmis
+1321298186,sahibinden.com,2021,BMW,1 Serisi,56929,Benzin,Otomatik,2040000,gercek,scrape_edilmis
+1321276174,sahibinden.com,2014,Dacia,Logan,270540,Dizel,Manuel,565000,gercek,scrape_edilmis
+1321301390,sahibinden.com,2023,Ford,Focus,24100,Dizel,Otomatik,1715000,gercek,scrape_edilmis
+1298492472,sahibinden.com,2020,Peugeot,508,138000,Dizel,Otomatik,1415000,gercek,scrape_edilmis
+1262661393,sahibinden.com,2010,Chevrolet,Aveo,308000,Benzin,Otomatik,460000,gercek,scrape_edilmis
+1321279572,sahibinden.com,2024,Skoda,Superb,6500,Hibrit,Otomatik,3185000,gercek,scrape_edilmis
+1321288394,sahibinden.com,2023,Renault,Megane,100000,Dizel,Otomatik,1565000,gercek,scrape_edilmis
+1321288531,sahibinden.com,2022,Toyota,Corolla,110000,Hibrit,Otomatik,1295000,gercek,scrape_edilmis
+1321292789,sahibinden.com,2011,Chevrolet,Cruze,182000,Benzin,Otomatik,530000,gercek,scrape_edilmis
+1318336349,sahibinden.com,2021,Renault,Megane,105000,Benzin,Manuel,950000,gercek,scrape_edilmis
+1321287383,sahibinden.com,2012,Seat,Ibiza,349000,Benzin,Otomatik,605000,gercek,scrape_edilmis
+1321202156,sahibinden.com,2018,Honda,Civic 1.6i DTEC,127000,Dizel,Manuel,1050000,gercek,scrape_edilmis
+1318644212,sahibinden.com,2025,BMW,Z Serisi,6001,Benzin,Otomatik,7150000,gercek,scrape_edilmis
+1321025497,sahibinden.com,2018,Fiat,Egea,190000,Benzin,Manuel,735000,gercek,scrape_edilmis
+1321276054,sahibinden.com,2022,Volkswagen,Golf,108000,Benzin,Otomatik,1680000,gercek,scrape_edilmis
+1321279136,sahibinden.com,2021,Renault,Clio,52875,Benzin,Otomatik,1115000,gercek,scrape_edilmis
+1321121769,sahibinden.com,2018,Honda,Civic,170000,Benzin,Otomatik,1388000,gercek,scrape_edilmis
+1320846112,sahibinden.com,2016,Volkswagen,Golf,155000,Dizel,Otomatik,1380000,gercek,scrape_edilmis
+1320933524,sahibinden.com,2014,Hyundai,i20,53000,Dizel,Manuel,945000,gercek,scrape_edilmis
+1321268057,sahibinden.com,2017,BMW,5 Serisi,190000,Benzin,Otomatik,2340000,gercek,scrape_edilmis
+1315952219,sahibinden.com,2014,Renault,Fluence,260000,Dizel,Manuel,660000,gercek,scrape_edilmis
+1321258800,sahibinden.com,2010,BMW,3 Serisi,308000,Dizel,Otomatik,863000,gercek,scrape_edilmis
+1319521191,sahibinden.com,2000,BMW,3 Serisi,317000,Benzin,Manuel,489000,gercek,scrape_edilmis
+1315823635,sahibinden.com,2014,BMW,3 Serisi,209000,Benzin,Otomatik,1525000,gercek,scrape_edilmis
+1315378544,sahibinden.com,2016,Honda,Jazz,136000,Benzin,Otomatik,1145000,gercek,scrape_edilmis
+1321007757,sahibinden.com,2014,Volvo,S60,232000,Dizel,Otomatik,950000,gercek,scrape_edilmis
+1321253773,sahibinden.com,2022,BMW,3 Serisi,34000,Benzin,Otomatik,3650000,gercek,scrape_edilmis
+1308822023,sahibinden.com,2024,Porsche,Taycan Elektrik,56000,Elektrik,Otomatik,11750000,gercek,scrape_edilmis
+1321249450,sahibinden.com,2018,Renault,Symbol,202000,Dizel,Manuel,685000,gercek,scrape_edilmis
+1321249183,sahibinden.com,2021,Volkswagen,Golf,80000,Benzin,Otomatik,1950000,gercek,scrape_edilmis
+1303410324,sahibinden.com,2021,Honda,Civic,221000,Benzin,Otomatik,1465000,gercek,scrape_edilmis
+1321245684,sahibinden.com,2013,Mercedes-Benz,E Serisi,230000,Benzin,Otomatik,1950000,gercek,scrape_edilmis
+1321242591,sahibinden.com,2008,Ford,Fiesta,79000,Benzin,Otomatik,695000,gercek,scrape_edilmis
+1321243338,sahibinden.com,2024,Volkswagen,Golf,37000,Hibrit,Otomatik,2365000,gercek,scrape_edilmis
+1321235904,sahibinden.com,2024,Fiat,Egea,21000,Dizel,Manuel,1295000,gercek,scrape_edilmis
+1321225849,sahibinden.com,2018,Mercedes-Benz,E Serisi,151000,Benzin,Otomatik,3490000,gercek,scrape_edilmis
+1309771344,sahibinden.com,2016,Honda,Civic,147450,Benzin,Otomatik,975000,gercek,scrape_edilmis
+1321224541,sahibinden.com,2015,Opel,Astra,142000,Benzin,Manuel,940000,gercek,scrape_edilmis
+1309859736,sahibinden.com,2005,Ford,Focus,315000,Dizel,Manuel,363000,gercek,scrape_edilmis
+1319733411,sahibinden.com,2009,BMW,7 Serisi,142000,Benzin,Otomatik,5500000,gercek,scrape_edilmis
+1321223923,sahibinden.com,2016,Skoda,Fabia,53000,Benzin,Otomatik,1095000,gercek,scrape_edilmis
+1315994543,sahibinden.com,2018,Fiat,Egea,162000,Dizel,Otomatik,854000,gercek,scrape_edilmis
+1317134662,sahibinden.com,2010,Volkswagen,Passat,278000,Benzin,Manuel,820000,gercek,scrape_edilmis
+1308444717,sahibinden.com,2014,BMW,3 Serisi,115000,Benzin,Otomatik,1750000,gercek,scrape_edilmis
+1321200557,sahibinden.com,2015,Renault,Fluence,167000,Dizel,Otomatik,895000,gercek,scrape_edilmis
+1179381955,sahibinden.com,2023,BMW,3 Serisi,10850,Benzin,Otomatik,4650000,gercek,scrape_edilmis
+1321205848,sahibinden.com,2018,Renault,Megane,287000,Dizel,Otomatik,890000,gercek,scrape_edilmis
+1321199661,sahibinden.com,2023,BMW,5 Serisi,85000,Benzin,Otomatik,3925000,gercek,scrape_edilmis
+1321199688,sahibinden.com,2012,Volkswagen,Golf,229500,Dizel,Otomatik,920000,gercek,scrape_edilmis
+1321136194,sahibinden.com,2023,BMW,i Serisi i5,35000,Elektrik,Otomatik,4750000,gercek,scrape_edilmis
+1321194473,sahibinden.com,2020,Volkswagen,Passat,174000,Benzin,Otomatik,2065000,gercek,scrape_edilmis
+1321189045,sahibinden.com,2016,BMW,3 Serisi,228000,Benzin,Otomatik,1475000,gercek,scrape_edilmis
+1321175709,sahibinden.com,2017,Fiat,Egea,92000,Benzin,Manuel,780000,gercek,scrape_edilmis
+1321075283,sahibinden.com,2022,Audi,A3,63000,Benzin,Otomatik,2380000,gercek,scrape_edilmis
+1321187227,sahibinden.com,2013,BMW,4 Serisi,260000,Dizel,Otomatik,1685000,gercek,scrape_edilmis
+1321187675,sahibinden.com,2021,Opel,Corsa,39000,Benzin,Manuel,955000,gercek,scrape_edilmis
+1321186857,sahibinden.com,2012,Opel,Insignia,139000,Benzin,Manuel,765000,gercek,scrape_edilmis
+1321186038,sahibinden.com,2008,Volkswagen,Passat,447000,Benzin,Manuel,630000,gercek,scrape_edilmis
+1321184649,sahibinden.com,2021,Mercedes-Benz,C Serisi,62000,Hibrit,Otomatik,3790000,gercek,scrape_edilmis
+1321182526,sahibinden.com,2012,Opel,Astra,173000,Dizel,Manuel,570000,gercek,scrape_edilmis
+1321131684,sahibinden.com,2011,Chevrolet,Aveo,196000,Benzin,Manuel,510000,gercek,scrape_edilmis
+1321180833,sahibinden.com,2017,BMW,5 Serisi,228000,Benzin,Otomatik,2550000,gercek,scrape_edilmis
+1321176415,sahibinden.com,1990,Tofaş,Doğan,1000000,Benzin,Manuel,160000,gercek,scrape_edilmis
+1321173026,sahibinden.com,2015,Volkswagen,Golf,149000,Dizel,Manuel,1085000,gercek,scrape_edilmis
+1320978108,sahibinden.com,2010,Mercedes-Benz,C Serisi,157000,Benzin,Otomatik,1335000,gercek,scrape_edilmis
+1320787953,sahibinden.com,2015,Mini,Cooper,117000,Benzin,Otomatik,1259750,gercek,scrape_edilmis
+1321166137,sahibinden.com,2015,BMW,4 Serisi,284500,Dizel,Otomatik,1745000,gercek,scrape_edilmis
+1321166587,sahibinden.com,2016,BMW,5 Serisi,186000,Benzin,Otomatik,1945000,gercek,scrape_edilmis
+1320672042,sahibinden.com,2006,Porsche,911,115000,Benzin,Otomatik,4090000,gercek,scrape_edilmis
+1321164300,sahibinden.com,2013,Skoda,Rapid,318650,Benzin,Manuel,467115,gercek,scrape_edilmis
+1308718060,sahibinden.com,2015,Volvo,S60,159000,Dizel,Otomatik,1390000,gercek,scrape_edilmis
+1308343510,sahibinden.com,1997,Subaru,Impreza,80000,Benzin,Manuel,5750000,gercek,scrape_edilmis
+1321162089,sahibinden.com,2011,Renault,Megane,296000,Dizel,Manuel,455000,gercek,scrape_edilmis
+1321157809,sahibinden.com,2014,Opel,Astra,100000,Dizel,Manuel,1245000,gercek,scrape_edilmis
+1321158275,sahibinden.com,2016,BMW,3 Serisi,179800,Benzin,Otomatik,1650000,gercek,scrape_edilmis
+1294253521,sahibinden.com,2025,Renault,Megane,10500,Benzin,Otomatik,1850000,gercek,scrape_edilmis
+1321155529,sahibinden.com,2017,BMW,3 Serisi,130000,Dizel,Otomatik,1850000,gercek,scrape_edilmis
+1307083694,sahibinden.com,2012,BMW,5 Serisi,104000,Dizel,Otomatik,1930000,gercek,scrape_edilmis
+1321153286,sahibinden.com,2010,Volkswagen,Scirocco,235000,Benzin,Manuel,625000,gercek,scrape_edilmis
+1321145362,sahibinden.com,1997,Mercedes-Benz,E Serisi,248000,Benzin,Otomatik,897000,gercek,scrape_edilmis
+1321139218,sahibinden.com,2011,Citroen,C3,62000,Benzin,Manuel,590000,gercek,scrape_edilmis
+1315752631,sahibinden.com,2023,Cupra,Leon,26500,Benzin,Otomatik,1650000,gercek,scrape_edilmis
+1321142470,sahibinden.com,1992,Tofaş,Şahin,45020,Benzin,Manuel,575000,gercek,scrape_edilmis
+1321142964,sahibinden.com,2003,Peugeot,206,198000,Benzin,Otomatik,330000,gercek,scrape_edilmis
+1311163918,sahibinden.com,2023,Mercedes-Benz,E Serisi E 200 d,8300,Dizel,Otomatik,5600000,gercek,scrape_edilmis
+1309992596,sahibinden.com,2011,Porsche,Panamera,86200,Benzin,Otomatik,5375000,gercek,scrape_edilmis
+1321125698,sahibinden.com,2023,Fiat,Egea,35000,Benzin,Manuel,820000,gercek,scrape_edilmis
+1321139711,sahibinden.com,2009,Mercedes-Benz,C Serisi,348000,Benzin,Otomatik,925000,gercek,scrape_edilmis
+1321136999,sahibinden.com,2025,Kia,Picanto,6100,Benzin,Otomatik,1325000,gercek,scrape_edilmis
+1304084782,sahibinden.com,2025,Audi,A3,35000,Benzin,Otomatik,2990000,gercek,scrape_edilmis
+1321137248,sahibinden.com,2012,Renault,Clio,270000,Dizel,Manuel,614000,gercek,scrape_edilmis
+1321134755,sahibinden.com,2022,Volkswagen,Golf,36000,Benzin,Manuel,1380000,gercek,scrape_edilmis
+1321136478,sahibinden.com,2015,Mercedes-Benz,CLA,243000,Dizel,Otomatik,1440000,gercek,scrape_edilmis
+1321129646,sahibinden.com,2013,Alfa Romeo,Giulietta,182000,Dizel,Manuel,835000,gercek,scrape_edilmis
+1321129659,sahibinden.com,2011,Kia,Picanto,83000,Benzin,Otomatik,670000,gercek,scrape_edilmis
+1321131336,sahibinden.com,2022,Mercedes-Benz,CLA,105000,Benzin,Otomatik,5000000,gercek,scrape_edilmis
+1321127170,sahibinden.com,2022,Mercedes-Benz,E Serisi E 200 d,131000,Dizel,Otomatik,4300000,gercek,scrape_edilmis
+1321122181,sahibinden.com,2022,Volkswagen,Passat Variant,75500,Benzin,Otomatik,2020000,gercek,scrape_edilmis
+1321110903,sahibinden.com,2013,Volkswagen,Jetta,285000,Dizel,Otomatik,785000,gercek,scrape_edilmis
+1311172732,sahibinden.com,2015,Volkswagen,Polo,188000,Benzin,Manuel,760000,gercek,scrape_edilmis
+1321104528,sahibinden.com,2021,Dacia,Sandero,173000,Benzin,Otomatik,867500,gercek,scrape_edilmis
+1321119033,sahibinden.com,2016,Volkswagen,Golf,140500,Benzin,Manuel,1375000,gercek,scrape_edilmis
+1321103607,sahibinden.com,2011,BMW,3 Serisi,228000,Dizel,Otomatik,2030000,gercek,scrape_edilmis
+1321107354,sahibinden.com,2017,Volkswagen,Arteon,119000,Dizel,Otomatik,2430000,gercek,scrape_edilmis
+1321113972,sahibinden.com,2017,Opel,Astra,200000,Dizel,Otomatik,810000,gercek,scrape_edilmis
+1320127254,sahibinden.com,2016,Opel,Insignia,169000,Dizel,Otomatik,1250000,gercek,scrape_edilmis
+1321106645,sahibinden.com,2011,BMW,3 Serisi,216000,Benzin,Otomatik,774000,gercek,scrape_edilmis
+1321103229,sahibinden.com,2023,Skoda,Octavia,86000,Hibrit,Otomatik,1520000,gercek,scrape_edilmis
+1321100833,sahibinden.com,2011,Kia,Picanto,117000,Benzin,Otomatik,675000,gercek,scrape_edilmis
+1321106337,sahibinden.com,2015,Hyundai,Accent Blue,322000,Dizel,Otomatik,650000,gercek,scrape_edilmis
+1321097841,sahibinden.com,2013,Citroen,C-Elysée,280000,Dizel,Manuel,478000,gercek,scrape_edilmis
+1321102561,sahibinden.com,1988,Mercedes-Benz,200,307000,Benzin,Manuel,350000,gercek,scrape_edilmis
+1321103896,sahibinden.com,2019,Skoda,Superb,70000,Benzin,Otomatik,2250000,gercek,scrape_edilmis
+1321100374,sahibinden.com,2020,Mercedes-Benz,E Serisi E 200 d,137000,Dizel,Otomatik,3850000,gercek,scrape_edilmis
+1304396409,sahibinden.com,2016,BMW,3 Serisi,189000,Benzin,Otomatik,1820000,gercek,scrape_edilmis
+1321087409,sahibinden.com,2008,Toyota,Corolla,462000,Dizel,Manuel,595000,gercek,scrape_edilmis
+1315751814,sahibinden.com,2024,Volkswagen,Polo,46300,Benzin,Otomatik,1465000,gercek,scrape_edilmis
+1318413990,sahibinden.com,2006,Hyundai,Accent,238000,Benzin,Manuel,340000,gercek,scrape_edilmis
+1321077274,sahibinden.com,2024,Volkswagen,Polo,15000,Benzin,Otomatik,1545000,gercek,scrape_edilmis
+1321086698,sahibinden.com,2023,BMW,5 Serisi,105000,Benzin,Otomatik,4100000,gercek,scrape_edilmis
+1321086177,sahibinden.com,2013,BMW,3 Serisi,224000,Dizel,Otomatik,1135000,gercek,scrape_edilmis
+1320965197,sahibinden.com,2009,Opel,Astra,143000,Dizel,Manuel,736000,gercek,scrape_edilmis
+1321079151,sahibinden.com,2017,Honda,Civic,123000,Benzin,Otomatik,1200000,gercek,scrape_edilmis
+1321067996,sahibinden.com,2018,BMW,3 Serisi,180100,Dizel,Otomatik,1665000,gercek,scrape_edilmis
+1321067994,sahibinden.com,2017,Peugeot,301,155000,Dizel,Manuel,715000,gercek,scrape_edilmis
+1321067636,sahibinden.com,2018,Renault,Megane,224000,Dizel,Otomatik,1038000,gercek,scrape_edilmis
+1321066788,sahibinden.com,2017,Volkswagen,Passat,110000,Dizel,Manuel,1810000,gercek,scrape_edilmis
+1315792599,sahibinden.com,2014,Mercedes-Benz,A Serisi,91000,Benzin,Otomatik,1600000,gercek,scrape_edilmis
+1320408679,sahibinden.com,2014,Citroen,C4 Picasso,330000,Dizel,Otomatik,850000,gercek,scrape_edilmis
+1321037791,sahibinden.com,2016,Renault,Megane,144000,Dizel,Otomatik,1165000,gercek,scrape_edilmis
+1321042711,sahibinden.com,2001,Toyota,Corolla,235000,Benzin,Manuel,480000,gercek,scrape_edilmis
+1315522369,sahibinden.com,2014,Volkswagen,Passat,74000,Dizel,Otomatik,1443000,gercek,scrape_edilmis
+1284309053,sahibinden.com,2017,Renault,Clio,160000,Dizel,Manuel,857500,gercek,scrape_edilmis
+1321037580,sahibinden.com,2024,Audi,A4,33800,Benzin,Otomatik,4300000,gercek,scrape_edilmis
+1321035558,sahibinden.com,2014,BMW,1 Serisi,291000,Dizel,Manuel,765000,gercek,scrape_edilmis
+1283621955,sahibinden.com,2015,Mercedes-Benz,C Serisi,194000,Dizel,Otomatik,1510000,gercek,scrape_edilmis
+1286359807,sahibinden.com,2016,Volkswagen,Golf,128000,Benzin,Otomatik,1485000,gercek,scrape_edilmis
+1321031963,sahibinden.com,2000,Audi,A4,278000,Benzin,Otomatik,420000,gercek,scrape_edilmis
+1321030010,sahibinden.com,2006,Mini,John Cooper,186000,Benzin,Manuel,1100000,gercek,scrape_edilmis
+1321025546,sahibinden.com,2021,Fiat,Egea,135000,Dizel,Manuel,878000,gercek,scrape_edilmis
+1321026893,sahibinden.com,2022,Fiat,Egea,107000,Dizel,Otomatik,1010000,gercek,scrape_edilmis
+1321021969,sahibinden.com,1992,Mercedes-Benz,SL,176000,Benzin,Otomatik,2875000,gercek,scrape_edilmis
+1321020125,sahibinden.com,2021,Renault,Clio,104000,Benzin,Manuel,770000,gercek,scrape_edilmis
+1317884247,sahibinden.com,2010,Peugeot,207,162000,Benzin,Manuel,625000,gercek,scrape_edilmis
+1315643837,sahibinden.com,2011,Audi,A6,344225,Dizel,Otomatik,1055000,gercek,scrape_edilmis
+1320916542,sahibinden.com,2019,BMW,3 Serisi,103000,Benzin,Otomatik,2665000,gercek,scrape_edilmis
+1320966630,sahibinden.com,2000,Renault,Megane,315000,Benzin,Manuel,310000,gercek,scrape_edilmis
+1320832668,sahibinden.com,1999,Opel,Astra,182200,Benzin,Manuel,435000,gercek,scrape_edilmis
+1304274690,sahibinden.com,2012,BMW,3 Serisi,90000,Benzin,Otomatik,1480000,gercek,scrape_edilmis
+1320640810,sahibinden.com,2021,Renault,Clio,71000,Benzin,Otomatik,879500,gercek,scrape_edilmis
+1303334307,sahibinden.com,2020,Volkswagen,Passat,59500,Benzin,Otomatik,1965000,gercek,scrape_edilmis
+1320595971,sahibinden.com,2007,Audi,A4,325794,Benzin,Manuel,655000,gercek,scrape_edilmis
+1303543499,sahibinden.com,2023,Audi,A3,63000,Hibrit,Otomatik,2425000,gercek,scrape_edilmis
+1315032077,sahibinden.com,2024,Ford,Focus,23576,Dizel,Otomatik,2450000,gercek,scrape_edilmis
+1281507938,sahibinden.com,2023,Tesla,Model X,7915,Elektrik,Otomatik,15250000,gercek,scrape_edilmis
+1319329386,sahibinden.com,1997,Ford,Mondeo,284400,Benzin,Manuel,212500,gercek,scrape_edilmis
+1313592877,sahibinden.com,2016,Volkswagen,Golf,127104,Benzin,Otomatik,1310000,gercek,scrape_edilmis
+1313045300,sahibinden.com,2003,Mercedes-Benz,C Serisi,270000,Dizel,Otomatik,795000,gercek,scrape_edilmis
+1319759385,sahibinden.com,2015,BMW,3 Serisi,225000,Benzin,Otomatik,1495000,gercek,scrape_edilmis
+1314163535,sahibinden.com,2023,Volkswagen,Passat Variant,22202,Benzin,Otomatik,2540000,gercek,scrape_edilmis
+1312378732,sahibinden.com,2022,Citroen,C4 1.2 PureTech,43594,Benzin,Otomatik,1370000,gercek,scrape_edilmis
+1321988091,sahibinden.com,2004,Ford,Fiesta,207000,Benzin,Manuel,430000,gercek,scrape_edilmis
+1322450729,sahibinden.com,2013,BMW,3 Serisi,289000,Benzin,Otomatik,1200000,gercek,scrape_edilmis
+1321975795,sahibinden.com,2016,Volkswagen,Golf,181000,Dizel,Manuel,750000,gercek,scrape_edilmis
+1322446375,sahibinden.com,2011,Chevrolet,Aveo,64000,Benzin,Otomatik,760000,gercek,scrape_edilmis
+1322449247,sahibinden.com,2011,Peugeot,207,226000,Dizel,Manuel,575000,gercek,scrape_edilmis
+1322449029,sahibinden.com,2014,Audi,A3,315000,Dizel,Otomatik,885000,gercek,scrape_edilmis
+1322448344,sahibinden.com,2009,Subaru,Impreza,207000,Benzin,Otomatik,745000,gercek,scrape_edilmis
+1322046838,sahibinden.com,2008,Ford,Fusion,195000,Dizel,Manuel,565999,gercek,scrape_edilmis
+1322429533,sahibinden.com,1998,Peugeot,106,205000,Benzin,Manuel,465000,gercek,scrape_edilmis
+1322415579,sahibinden.com,2008,BMW,5 Serisi,329131,Dizel,Otomatik,1190000,gercek,scrape_edilmis
+1313665679,sahibinden.com,2015,BMW,5 Serisi,126000,Benzin,Otomatik,2065000,gercek,scrape_edilmis
+1322443749,sahibinden.com,1995,Toyota,Corolla,370000,Benzin,Manuel,347500,gercek,scrape_edilmis
+1298704799,sahibinden.com,2025,Tesla,Model Y,25000,Elektrik,Otomatik,2820000,gercek,scrape_edilmis
+1317004178,sahibinden.com,2022,Peugeot,208 1.2 PureTech,65000,Benzin,Manuel,895000,gercek,scrape_edilmis
+1322443709,sahibinden.com,2015,Volkswagen,VW CC 2.0 TDI,193000,Dizel,Otomatik,1265000,gercek,scrape_edilmis
+1322295103,sahibinden.com,2017,Audi,A5,147238,Benzin,Otomatik,2770000,gercek,scrape_edilmis
+1322439886,sahibinden.com,2014,Volkswagen,Passat,283000,Dizel,Otomatik,1545000,gercek,scrape_edilmis
+1315671023,sahibinden.com,2018,Fiat,Egea,170000,Dizel,Otomatik,835000,gercek,scrape_edilmis
+1318200151,sahibinden.com,1994,Tofaş,Doğan,100000,Benzin,Manuel,215000,gercek,scrape_edilmis
+1322441633,sahibinden.com,1994,Mercedes-Benz,E Serisi,470000,Benzin,Otomatik,900000,gercek,scrape_edilmis
+1322441416,sahibinden.com,2021,Skoda,Octavia,153000,Hibrit,Otomatik,1435000,gercek,scrape_edilmis
+1322266099,sahibinden.com,2004,Renault,Megane,270000,Benzin,Manuel,450000,gercek,scrape_edilmis
+1322358156,sahibinden.com,2011,Ford,Focus,196000,Benzin,Otomatik,770000,gercek,scrape_edilmis
+1322439333,sahibinden.com,2023,Ford,Focus,27000,Dizel,Otomatik,1350000,gercek,scrape_edilmis
+1322440654,sahibinden.com,2016,Fiat,Egea,179500,Dizel,Manuel,715500,gercek,scrape_edilmis
+1322436970,sahibinden.com,2019,Renault,Clio,215000,Benzin,Manuel,699750,gercek,scrape_edilmis
+1304642394,sahibinden.com,1994,Fiat,Tipo,205000,Benzin,Manuel,205000,gercek,scrape_edilmis
+1322293644,sahibinden.com,2005,Citroen,C3,135000,Benzin,Otomatik,520000,gercek,scrape_edilmis
+1321651225,sahibinden.com,2024,Renault,Taliant,45000,Benzin,Otomatik,895250,gercek,scrape_edilmis
+1322299014,sahibinden.com,2015,Renault,Fluence,170000,Dizel,Otomatik,980000,gercek,scrape_edilmis
+1320864385,sahibinden.com,2017,Volkswagen,Passat,244000,Dizel,Otomatik,1499000,gercek,scrape_edilmis
+1322435050,sahibinden.com,2000,Honda,Civic,222000,Benzin,Manuel,465000,gercek,scrape_edilmis
+1318864424,sahibinden.com,2008,Peugeot,207,217000,Dizel,Manuel,510000,gercek,scrape_edilmis
+1322433877,sahibinden.com,2014,Renault,Fluence,335000,Dizel,Otomatik,515000,gercek,scrape_edilmis
+1322432907,sahibinden.com,2013,Honda,Civic,275000,Benzin,Otomatik,780000,gercek,scrape_edilmis
+1321282316,sahibinden.com,2005,Fiat,Stilo,205000,Benzin,Manuel,389999,gercek,scrape_edilmis
+1322044421,sahibinden.com,2016,Volkswagen,Passat,220000,Benzin,Otomatik,1410000,gercek,scrape_edilmis
+1316921201,sahibinden.com,2015,Volkswagen,Golf,58750,Benzin,Otomatik,1369000,gercek,scrape_edilmis
+1322432373,sahibinden.com,2024,Skoda,Fabia,38500,Benzin,Otomatik,1465000,gercek,scrape_edilmis
+1309760663,sahibinden.com,2024,Mercedes-Benz,E Serisi,25000,Benzin,Otomatik,7300000,gercek,scrape_edilmis
+1322422014,sahibinden.com,2009,Peugeot,207,173863,Benzin,Manuel,560000,gercek,scrape_edilmis
+1322425713,sahibinden.com,2018,Mercedes-Benz,C Serisi,117000,Dizel,Otomatik,2445000,gercek,scrape_edilmis
+1322427484,sahibinden.com,2013,Fiat,Linea,590000,Dizel,Manuel,290000,gercek,scrape_edilmis
+1322426370,sahibinden.com,2016,Volkswagen,Golf,172000,Benzin,Manuel,1420000,gercek,scrape_edilmis
+1317153978,sahibinden.com,2015,Ford,Focus,209000,Benzin,Manuel,1000000,gercek,scrape_edilmis
+1322425449,sahibinden.com,2013,Mercedes-Benz,A Serisi,305000,Dizel,Manuel,930000,gercek,scrape_edilmis
+1322424656,sahibinden.com,2019,Volkswagen,Passat,50000,Dizel,Otomatik,2320000,gercek,scrape_edilmis
+1322421697,sahibinden.com,2015,Volkswagen,Polo,229000,Dizel,Manuel,570000,gercek,scrape_edilmis
+1321407790,sahibinden.com,2007,Opel,Corsa,237500,Benzin,Manuel,415000,gercek,scrape_edilmis
+1322421258,sahibinden.com,2012,Volkswagen,Jetta,268000,Dizel,Otomatik,860000,gercek,scrape_edilmis
+1316022866,sahibinden.com,2017,Fiat,Egea,152000,Dizel,Manuel,763000,gercek,scrape_edilmis
+1322409260,sahibinden.com,2004,Ford,Fiesta,246000,Benzin,Manuel,433000,gercek,scrape_edilmis
+1322408389,sahibinden.com,2024,Opel,Corsa,13700,Benzin,Otomatik,1395000,gercek,scrape_edilmis
+1321849849,sahibinden.com,2011,Opel,Astra,276000,Dizel,Otomatik,585000,gercek,scrape_edilmis
+1322422760,sahibinden.com,2021,Renault,Clio,96000,Benzin,Otomatik,785000,gercek,scrape_edilmis
+1321168536,sahibinden.com,2001,Ford,Focus,340000,Benzin,Manuel,365000,gercek,scrape_edilmis
+1322413133,sahibinden.com,2003,Renault,Megane,328000,Benzin,Manuel,365000,gercek,scrape_edilmis
+1322418808,sahibinden.com,2004,Nissan,Micra,187500,Benzin,Otomatik,545000,gercek,scrape_edilmis
+1322416342,sahibinden.com,2014,Volkswagen,Beetle,201000,Benzin,Otomatik,1150000,gercek,scrape_edilmis
+1322417785,sahibinden.com,2005,Toyota,Yaris,155750,Benzin,Otomatik,329000,gercek,scrape_edilmis
+1322394262,sahibinden.com,2000,Renault,Clio,400000,Benzin,Manuel,250000,gercek,scrape_edilmis
+1294198806,sahibinden.com,2016,Renault,Fluence,279000,Dizel,Otomatik,670000,gercek,scrape_edilmis
+1322416994,sahibinden.com,2016,Volvo,S60 1.5 T3,182000,Benzin,Otomatik,1440000,gercek,scrape_edilmis
+1322418078,sahibinden.com,2010,Mercedes-Benz,C Serisi,228000,Benzin,Otomatik,1165000,gercek,scrape_edilmis
+1321873811,sahibinden.com,2017,Volkswagen,Golf,89000,Dizel,Otomatik,1520000,gercek,scrape_edilmis
+1321452226,sahibinden.com,2009,Audi,A3,414000,Benzin,Manuel,515000,gercek,scrape_edilmis
+1322413669,sahibinden.com,2023,Renault,Megane E-Tech,41890,Elektrik,Otomatik,1695000,gercek,scrape_edilmis
+1322064306,sahibinden.com,2016,Fiat,Egea,184000,Dizel,Otomatik,940000,gercek,scrape_edilmis
+1322014223,sahibinden.com,2023,Volkswagen,Polo,25000,Benzin,Otomatik,1510000,gercek,scrape_edilmis
+1322415438,sahibinden.com,2023,Skoda,Fabia,14855,Benzin,Manuel,1185000,gercek,scrape_edilmis
+1322414519,sahibinden.com,2017,Volkswagen,Jetta,50150,Benzin,Otomatik,1700000,gercek,scrape_edilmis
+1322410665,sahibinden.com,2010,Volkswagen,Passat,224500,Benzin,Otomatik,869000,gercek,scrape_edilmis
+1322411444,sahibinden.com,2015,Fiat,Linea,348000,Dizel,Manuel,370000,gercek,scrape_edilmis
+1322413521,sahibinden.com,2022,Toyota,Corolla,77000,Benzin,Otomatik,1625000,gercek,scrape_edilmis
+1322232468,sahibinden.com,2020,Renault,Megane,150000,Dizel,Otomatik,1253000,gercek,scrape_edilmis
+1302079956,sahibinden.com,2021,Volkswagen,Passat,45000,Benzin,Otomatik,2530000,gercek,scrape_edilmis
+1303596179,sahibinden.com,2014,BMW,3 Serisi,220000,Benzin,Otomatik,1370000,gercek,scrape_edilmis
+1321218178,sahibinden.com,2005,Fiat,Panda,243000,Benzin,Manuel,310000,gercek,scrape_edilmis
+1322411945,sahibinden.com,2021,Toyota,Corolla,35000,Benzin,Otomatik,1200000,gercek,scrape_edilmis
+1321460141,sahibinden.com,1994,Tofaş,Şahin,200000,Benzin,Manuel,210000,gercek,scrape_edilmis
+1322410623,sahibinden.com,2006,Renault,Megane,31000,Dizel,Manuel,367000,gercek,scrape_edilmis
+1319110299,sahibinden.com,2016,Seat,Leon,210000,Benzin,Otomatik,1255000,gercek,scrape_edilmis
+1322407235,sahibinden.com,2004,Ford,Focus,28400,Benzin,Manuel,595000,gercek,scrape_edilmis
+1322402329,sahibinden.com,2018,Volkswagen,Passat,172000,Benzin,Otomatik,1400000,gercek,scrape_edilmis
+1322402507,sahibinden.com,2024,BMW,3 Serisi,6400,Benzin,Otomatik,4835000,gercek,scrape_edilmis
+1322410648,sahibinden.com,2012,Ford,Fiesta,240000,Dizel,Manuel,542350,gercek,scrape_edilmis
+1317473471,sahibinden.com,1998,Opel,Astra,249000,Benzin,Manuel,319000,gercek,scrape_edilmis
+1318184655,sahibinden.com,2021,Honda,Civic,82000,Benzin,Otomatik,1600000,gercek,scrape_edilmis
+1322408116,sahibinden.com,1998,Mercedes-Benz,E Serisi,420000,Dizel,Otomatik,610000,gercek,scrape_edilmis
+1317074867,sahibinden.com,2016,BMW,3 Serisi,138800,Benzin,Otomatik,1565000,gercek,scrape_edilmis
+1322408040,sahibinden.com,2005,Renault,Megane,272000,Benzin,Manuel,289750,gercek,scrape_edilmis
+1322405458,sahibinden.com,2018,Renault,Megane,164000,Dizel,Otomatik,835000,gercek,scrape_edilmis
+1322406445,sahibinden.com,2001,Opel,Corsa,269000,Benzin,Manuel,295000,gercek,scrape_edilmis
+1317511112,sahibinden.com,2011,Volkswagen,Polo,220000,Dizel,Manuel,626000,gercek,scrape_edilmis
+1322402388,sahibinden.com,2017,Volkswagen,Polo,105000,Dizel,Otomatik,1070000,gercek,scrape_edilmis
+1322403889,sahibinden.com,2016,Renault,Clio,68732,Benzin,Manuel,760000,gercek,scrape_edilmis
+1313387194,sahibinden.com,2011,Mini,John Cooper,153500,Benzin,Manuel,1125000,gercek,scrape_edilmis
+1322358506,sahibinden.com,2015,Audi,A4,192000,Dizel,Otomatik,1175000,gercek,scrape_edilmis
+1306493168,sahibinden.com,2012,Volkswagen,Golf,162000,Dizel,Otomatik,1170000,gercek,scrape_edilmis
+1322377513,sahibinden.com,2012,Ford,Fiesta,213000,Dizel,Manuel,524000,gercek,scrape_edilmis
+1322364146,sahibinden.com,2016,Mercedes-Benz,A Serisi,133450,Dizel,Otomatik,1575000,gercek,scrape_edilmis
+1322396220,sahibinden.com,2016,Volvo,S60 1.5 T3,194500,Benzin,Otomatik,1279000,gercek,scrape_edilmis
+1316385460,sahibinden.com,2025,Audi,A3,23000,Benzin,Otomatik,3550000,gercek,scrape_edilmis
+1322400027,sahibinden.com,2017,Volkswagen,Jetta,119000,Benzin,Otomatik,1250000,gercek,scrape_edilmis
+1322403849,sahibinden.com,1997,BMW,3 Serisi,430000,Benzin,Manuel,1050000,gercek,scrape_edilmis
+1322402676,sahibinden.com,2004,Fiat,Punto,194000,Dizel,Manuel,329000,gercek,scrape_edilmis
+1299878854,sahibinden.com,2014,Volkswagen,Golf,83500,Benzin,Otomatik,1450000,gercek,scrape_edilmis
+1322403456,sahibinden.com,2009,Opel,Corsa,217000,Benzin,Manuel,460000,gercek,scrape_edilmis
+1322401600,sahibinden.com,2014,Renault,Clio,276000,Dizel,Manuel,650000,gercek,scrape_edilmis
+1322377484,sahibinden.com,2022,Renault,Clio,85000,Benzin,Otomatik,1100000,gercek,scrape_edilmis
+1308965202,sahibinden.com,2000,Fiat,Marea,265000,Benzin,Manuel,190000,gercek,scrape_edilmis
+1322253424,sahibinden.com,2014,BMW,3 Serisi,187000,Benzin,Otomatik,1520000,gercek,scrape_edilmis
+1322398786,sahibinden.com,2016,Volkswagen,Passat,132000,Dizel,Otomatik,1665000,gercek,scrape_edilmis
+1322399774,sahibinden.com,2006,Renault,Clio,196000,Benzin,Manuel,420000,gercek,scrape_edilmis
+1314351514,sahibinden.com,2011,Opel,Astra,230000,Benzin,Otomatik,675000,gercek,scrape_edilmis
+1307073464,sahibinden.com,2002,Skoda,Superb,280000,Benzin,Manuel,550000,gercek,scrape_edilmis
+1322165268,sahibinden.com,2011,Toyota,Corolla,230000,Benzin,Manuel,880000,gercek,scrape_edilmis
+1322397516,sahibinden.com,2007,Nissan,Note,349350,Benzin,Otomatik,450000,gercek,scrape_edilmis
+1322397264,sahibinden.com,2006,Renault,Clio,265000,Dizel,Manuel,405000,gercek,scrape_edilmis
+1322396242,sahibinden.com,2022,Volkswagen,Polo,158600,Benzin,Otomatik,1170000,gercek,scrape_edilmis
+1318809654,sahibinden.com,2004,Opel,Corsa,284500,Dizel,Otomatik,335000,gercek,scrape_edilmis
+1321450961,sahibinden.com,2014,Opel,Astra,250000,Dizel,Manuel,565000,gercek,scrape_edilmis
+1319527045,sahibinden.com,2020,Renault,Megane,185000,Dizel,Otomatik,925000,gercek,scrape_edilmis
+1322394970,sahibinden.com,1999,Opel,Vectra,196000,Benzin,Manuel,295000,gercek,scrape_edilmis
